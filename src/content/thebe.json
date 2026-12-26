@@ -6,8 +6,8 @@
   "size": "100 km",
   "summary": "People have lived in the bow for a century. Behind them, quarry crews are still carving the ship out of a moon.",
   "cover": {
-    "src": "/media/thebe/thebe-unbound.webp",
-    "alt": "A stone bow cut from the cratered surface of a moon above Jupiter."
+    "src": "/media/thebe/bow-passage.webp",
+    "alt": "Lantern of Ashgrove passes the stepped quarry at the foot of Thebe’s long stone bow."
   },
   "facts": [
     {
@@ -49,7 +49,8 @@
       "paragraphs": [
         "The last four seconds cover eight years. Watch the pale wall move aft and new windows come on along the freshly cut strip."
       ],
-      "kind": "film"
+      "kind": "film",
+      "poster": "/media/thebe/thebe-unbound.webp"
     },
     {
       "heading": "Where the stone goes",
@@ -60,6 +61,16 @@
       "image": {
         "src": "/media/thebe/terraces.webp",
         "alt": "Lines of work lamps and convoys of small haulers cross the pale steps of the quarry."
+      }
+    },
+    {
+      "heading": "Eight years of stone",
+      "paragraphs": [
+        "The ship passing the lower terraces is Lantern of Ashgrove. At two hundred metres a year, the crews take eight years to cut back the length of her 1.6-kilometre hull."
+      ],
+      "image": {
+        "src": "/media/thebe/eight-years.webp",
+        "alt": "Lantern against the dark walls of the quarry, beside the cut edge of the bow."
       }
     },
     {
@@ -145,10 +156,22 @@
   "original": "/media/thebe/original-side.webp",
   "comparison": "The keel carries the grain of the bow beneath the terraces. At the top, the gallery roofs step up toward the quarry roads. The last ledges follow the broken edge of the moon, meeting its old surface between 61 and 69 kilometres from the bow.",
   "concept": "/media/thebe/art-direction.webp",
-  "thumbnail": "/media/thebe/thumb.webp",
+  "thumbnail": "/media/thebe/bow-passage-thumb.webp",
   "related": [
     "collimator",
     "lantern",
     "physalia"
+  ],
+  "studies": [
+    {
+      "src": "/media/thebe/anchorages.webp",
+      "alt": "Three blue drives cast long shadows across the cratered stern above Jupiter.",
+      "label": "The engine anchors"
+    },
+    {
+      "src": "/media/thebe/thebe-unbound.webp",
+      "alt": "A stone bow cut from the cratered surface of a moon above Jupiter.",
+      "label": "The whole moon"
+    }
   ]
 }

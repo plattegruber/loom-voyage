@@ -6,8 +6,8 @@
   "size": "100 km",
   "summary": "Five rings are working. At the throat of the unfinished horn, the forge crews kindle the fleet’s captive stars.",
   "cover": {
-    "src": "/media/collimator/ashgrove.webp",
-    "alt": "The forge and its concentric rings across the face of Jupiter."
+    "src": "/media/collimator/long-axis.webp",
+    "alt": "Lantern of Ashgrove crosses the open rings above Jupiter. The forge burns at the far end of the beam."
   },
   "facts": [
     {
@@ -44,9 +44,20 @@
       }
     },
     {
+      "heading": "Across the mouth",
+      "paragraphs": [
+        "The gold light between the blades of Lantern of Ashgrove is her captive sun. From bow to stern she measures 1.6 kilometres. Thirty-seven Lanterns could lie end to end across the mouth and leave eight hundred metres to spare."
+      ],
+      "image": {
+        "src": "/media/collimator/rim-passage.webp",
+        "alt": "Lantern passing the unfinished rim, with the smaller rings visible through the gap."
+      }
+    },
+    {
       "heading": "A working lifetime",
       "paragraphs": [],
-      "kind": "film"
+      "kind": "film",
+      "poster": "/media/collimator/ashgrove.webp"
     },
     {
       "heading": "Old town",
@@ -129,10 +140,27 @@
       "Closure"
     ]
   ],
-  "thumbnail": "/media/collimator/thumb.webp",
+  "thumbnail": "/media/collimator/long-axis-thumb.webp",
   "related": [
     "lantern",
     "thebe",
     "welder"
+  ],
+  "studies": [
+    {
+      "src": "/media/collimator/pilot-cable.webp",
+      "alt": "A cable runs out of the unfinished lattice between two red beacons.",
+      "label": "The pilot cable"
+    },
+    {
+      "src": "/media/collimator/throat.webp",
+      "alt": "Lantern alongside the forge, framed by the innermost ring and the next span.",
+      "label": "Inside the throat"
+    },
+    {
+      "src": "/media/collimator/ashgrove.webp",
+      "alt": "The forge and its concentric rings across the face of Jupiter.",
+      "label": "The full span"
+    }
   ]
 }

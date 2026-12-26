@@ -11,6 +11,7 @@ export const anchor = s => s.kind || s.heading.toLowerCase().replace(/[^a-z0-9]+
 export const gallery = entries.flatMap(e=> [
   {...e.cover, label:e.title},
   ...e.sections.filter(s=>s.image).map(s=>({...s.image,label:s.heading})),
+  ...(e.studies||[]),
   ...e.plans, ...(e.stages||[]),
   ...(e.concept ? [{src:e.concept,alt:'Thebe above Jupiter',label:'Original concept'}]:[])
 ].map(image=>({...image,entry:e})));

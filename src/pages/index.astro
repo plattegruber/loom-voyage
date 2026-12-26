@@ -8,7 +8,7 @@ const features=['physalia','collimator','thebe','astronaut'].map(get);
 <Layout title="The Jovian fleet">
   <section class="hero" aria-label="Featured entries" aria-roledescription="carousel">
     <div aria-live="polite">
-      {features.map((e,i)=><div class="slide" hidden={i>0}>
+      {features.map((e,i)=><div class:list={["slide",{megastructure:e.category==="Megastructures"}]} hidden={i>0}>
         <img class="backdrop" src={e.cover.src} alt={e.cover.alt} loading={i?'lazy':'eager'} fetchpriority={i?'low':'high'}/>
         <div class="wrap"><div class="intro">
           <div class="mono kicker">Featured entry <b> / </b> {e.role}</div>
