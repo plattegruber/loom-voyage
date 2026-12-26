@@ -3,12 +3,14 @@ import Layout from '../components/Layout.astro';
 import {entries} from '../wiki.js';
 import Card from '../components/Card.astro';
 const feature = {
-  id:'argosy', title:'Between Arrivals', film:'/films/argosy-watch.mp4',
+  id:'argosy', title:'Between Arrivals', film:'/films/between-arrivals.mp4',
   category:'Short film', role:'Argosy', size:'1 min',
-  cover:{src:'/media/inspector/signal-three.webp',alt:'Three Inspectors crossing the gold arch of Argosy.'},
+  cover:{src:'/media/bunker/inspectors.webp',alt:'Three Inspectors crossing the gold arch of Argosy.'},
   summary:'A Dredger sights home. Three Inspectors cross a hot seam. At Post 02, five kilometres of silver unfold in the distance.'
 };
-const films=[feature,...entries.filter(e=>e.film)];
+const tanker = entries.find(e=>e.id==='bunker');
+const films=[{...tanker,title:'The Second Queue',role:'Bunker 0028',size:'1 min 56 s',cover:tanker.cover},
+  feature,...entries.filter(e=>e.film && e!==tanker)];
 ---
 <Layout title="Films">
   <div class="wrap library"><div class="kicker mono">The Jovian fleet</div>

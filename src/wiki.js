@@ -1,4 +1,4 @@
-const order = ['lantern','tithe','carillon','physalia','skate','welder','dredger','argosy','inspector','test-sled','skiff','astronaut','collimator','thebe'];
+const order = ['lantern','tithe','carillon','physalia','skate','welder','dredger','argosy','bunker','inspector','test-sled','skiff','astronaut','collimator','thebe'];
 const files = import.meta.glob('./content/*.json',{ eager:true, import:'default' });
 export const entries = Object.values(files).sort((a,b) =>
   (order.indexOf(a.id)+1 || Infinity) - (order.indexOf(b.id)+1 || Infinity));

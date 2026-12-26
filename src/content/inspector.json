@@ -57,14 +57,15 @@
     {
       "heading": "Three passes over one seam",
       "paragraphs": [
-        "The joint is still hot when the first Inspector comes across. Its two companions follow round the far side, looking back along the weld. A lip that hides in the glare from one direction throws a thin shadow from the other."
+        "The joint is still hot when the first Inspector comes across. Its two companions follow round the far side, looking back along the weld. A lip that hides in the glare from one direction throws a thin shadow from the other.",
+        "Look along the outside of a turn. The violet exhaust points away from the bend. As each lens tips to keep the seam in view, the work passes from one set of jets to the next."
       ],
       "image": {
-        "src": "/media/inspector/signal-three.webp",
-        "alt": "Three Inspectors bank over a newly joined panel with the gold arch of Argosy behind them."
+        "src": "/media/bunker/inspectors.webp",
+        "alt": "Violet jets fire around the rims of the Inspectors as they turn over the seam."
       },
       "clip": {
-        "src": "/films/argosy-watch.mp4",
+        "src": "/films/between-arrivals.mp4",
         "label": "Watch Between Arrivals · 1 min"
       }
     },

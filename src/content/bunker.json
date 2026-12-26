@@ -1,0 +1,116 @@
+{
+  "id": "bunker",
+  "title": "Bunker",
+  "aliases": [
+    "Bunker 0028"
+  ],
+  "category": "Work vessels",
+  "role": "Delivery tanker",
+  "size": "30 m",
+  "summary": "One tanker serves the ships too large to call at Argosy. Its number is painted on the door of the berth.",
+  "cover": {
+    "src": "/media/bunker/outbound.webp",
+    "alt": "Bunker 0028 reversing out of its berth, beside the number painted on Argosy’s hull."
+  },
+  "facts": [
+    {
+      "key": "Fleet number",
+      "value": "0028"
+    },
+    {
+      "key": "Length",
+      "value": "30 m"
+    },
+    {
+      "key": "Beam",
+      "value": "11.4 m"
+    },
+    {
+      "key": "Home berth",
+      "value": "Argosy"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "The Second Queue",
+      "paragraphs": [
+        "Four boats can fill up together at Argosy. Round the other side of the tanks is a fifth berth with a number over the door. If you can see straight through to the rails, somebody else has the tanker."
+      ],
+      "kind": "film",
+      "poster": "/media/bunker/queue.webp"
+    },
+    {
+      "heading": "The last sixty centimetres",
+      "paragraphs": [
+        "There’s a point on the way in where the tanker has to stop twice. First the four bells at the bow kill the last of its forward speed. The fitting under its belly is now over the socket, with sixty centimetres of daylight left between them.",
+        "A short puff from the upper jets starts the descent. The lower jets check it. Both runners settle onto the rails as the silver rim touches the seal."
+      ],
+      "image": {
+        "src": "/media/bunker/seat.webp",
+        "alt": "A narrow strip of darkness separates the silver face under Bunker from Argosy’s fixed socket."
+      }
+    },
+    {
+      "heading": "A flag under the tanks",
+      "paragraphs": [
+        "From the gallery you can see the tip of the lever. Down means the line is closed. When the tip turns towards the bow, the line is open. Which way the fuel goes depends on where the ship is."
+      ],
+      "image": {
+        "src": "/media/bunker/witness.webp",
+        "alt": "The white-tipped valve handle on the side of the fuel receiver turned forward."
+      }
+    },
+    {
+      "heading": "The other end comes to meet it",
+      "paragraphs": [
+        "Winter’s Tithe carries its own berth folded against the hull. Bunker holds still while the elbow straightens and the wrist comes up between the runners. The hooks close over the same flange that rested on Argosy’s socket.",
+        "By the time the arm folds away, a Skiff may have filled up and gone back to work. The next station on the list still has to wait for 0028 to fly home and fill both tanks again."
+      ],
+      "image": {
+        "src": "/media/bunker/wrist.webp",
+        "alt": "The outstretched arm of Winter’s Tithe meets the receiver between Bunker’s runners."
+      }
+    }
+  ],
+  "plans": [],
+  "film": "/films/second-queue.mp4",
+  "chapters": [
+    [
+      0,
+      "The queue"
+    ],
+    [
+      336,
+      "Braking"
+    ],
+    [
+      792,
+      "The seat"
+    ],
+    [
+      1512,
+      "Departure"
+    ],
+    [
+      1872,
+      "Winter’s Tithe"
+    ]
+  ],
+  "related": [
+    "argosy",
+    "economy",
+    "tithe"
+  ],
+  "studies": [
+    {
+      "src": "/media/bunker/braking.webp",
+      "alt": "The four brake nozzles firing against Jupiter as the tanker approaches Argosy.",
+      "label": "Four brakes"
+    },
+    {
+      "src": "/media/bunker/contact.webp",
+      "alt": "Two hooks on the wrist capture the lip of the receiver above the illuminated seal.",
+      "label": "The catch"
+    }
+  ]
+}

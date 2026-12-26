@@ -47,6 +47,20 @@
       "poster": "/media/argosy/beam-shift.webp"
     },
     {
+      "heading": "Four posts and a door",
+      "paragraphs": [
+        "Watch the Welder drift past the row of tanks. The Skiff at the nearest post has to clear the line before another ship can come alongside. Over on the far side, Bunker has a door to itself."
+      ],
+      "image": {
+        "src": "/media/bunker/queue.webp",
+        "alt": "A Welder waits above the storage tanks while small ships take on fuel along Argosy’s quay."
+      },
+      "clip": {
+        "src": "/films/second-queue.mp4",
+        "label": "Watch The Second Queue · 1 min 56 s"
+      }
+    },
+    {
       "heading": "Between arrivals",
       "paragraphs": [
         "It’s possible to spend a whole watch up on the Bow without seeing a boat. At this distance a change of course out in the dark looks like a small turn of the projector in front of you. The light from that turn may still be on its way when the watch changes."
@@ -56,7 +70,7 @@
         "alt": "A single projector turns in its gold mounting, with the bright ring of the aperture in close view."
       },
       "clip": {
-        "src": "/films/argosy-watch.mp4",
+        "src": "/films/between-arrivals.mp4",
         "label": "Watch Between Arrivals · 1 min"
       }
     },
@@ -137,8 +151,8 @@
         "alt": "Dredger 07 and the extended carriage grip opposite shoulders of the same fragment outside the intake."
       },
       "clip": {
-        "src": "/films/argosy-works.mp4",
-        "label": "Watch the handoff, the worker quay and Bunker’s fuel stop"
+        "src": "/films/argosy-return.mp4",
+        "label": "Watch a Dredger bring in the ice"
       },
       "technical": {
         "kind": "Intake · shared fit",
@@ -184,10 +198,6 @@
       "image": {
         "src": "/media/argosy/tank-district.webp",
         "alt": "Teal bands run around the storage spheres beneath the trusses and fuel lines."
-      },
-      "clip": {
-        "src": "/films/argosy-return.mp4",
-        "label": "Watch a Dredger return, unload and leave again"
       }
     },
     {
@@ -214,26 +224,26 @@
         "At Winter’s Tithe the same fitting faces down towards a moving arm. That end of the run can reach up to the tanker. Here the connection stays fixed inside the hull."
       ],
       "image": {
-        "src": "/media/argosy/bunker.webp",
-        "alt": "A twin-tank fitting model of Bunker partly inside the opening cut into Argosy’s stern."
+        "src": "/media/bunker/inbound.webp",
+        "alt": "Bunker’s twin engines push the tanker towards the opening marked 0028."
       },
       "technical": {
         "kind": "Berth 0028 · fit study",
         "title": "Seventy centimetres on each side",
         "intro": "A 12.8 m slot takes an 11.4 m wide hull. The tanker enters lengthways, with its widest points already aligned before it crosses the lip.",
         "notes": [
-          "The film uses a 30 m stand-in with Bunker’s specified receiver. The final hull will need its own clearance check."
+          "The two runners sit 4.45 m either side of the centreline. The receiver projects 555 mm below them. Its seal and the two rail tops meet the ship together."
         ]
       }
     },
     {
       "heading": "Under the keel",
       "paragraphs": [
-        "From the end of the berth the last movement is almost invisible. Here the silver rim on the tanker is still clear of the dark seal. The orange bar on the right shows the position of the shutoff."
+        "Look down the rails. The bright rim between the runners belongs to the ship. The dark ring beneath it stays in the floor when the tanker leaves."
       ],
       "image": {
-        "src": "/media/argosy/seal.webp",
-        "alt": "Under Bunker’s keel with a gap between the two circular fittings and the valve witness visible on the right."
+        "src": "/media/bunker/seat.webp",
+        "alt": "A narrow strip of darkness separates the silver face under Bunker from Argosy’s fixed socket."
       }
     }
   ],
@@ -261,6 +271,7 @@
   ],
   "thumbnail": "/media/argosy/bow-over-jupiter-thumb.webp",
   "related": [
+    "bunker",
     "dredger",
     "economy",
     "tithe"

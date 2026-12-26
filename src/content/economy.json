@@ -18,7 +18,15 @@
         "Watch long enough from the fuel quay and you’ll see a Skiff come in for a top-up. A Welder leaves its job to come here too. So does a Skate. Each trip takes a working boat away from the people waiting for it.",
         "You can spend years on that quay without seeing Winter’s Tithe pull in. A research station the size of Tithe would have to bring its captive comet along for the ride. Instead, Bunker 0028 loads at Argosy and takes the fuel out to the station.",
         "That’s the first distinction to make when following a delivery through Loom. Who can afford to leave their post, and who can get a tanker sent to them?"
-      ]
+      ],
+      "clip": {
+        "src": "/films/second-queue.mp4",
+        "label": "Watch The Second Queue · 1 min 56 s"
+      },
+      "image": {
+        "src": "/media/bunker/queue.webp",
+        "alt": "A Welder waits above the storage tanks while small ships take on fuel along Argosy’s quay."
+      }
     },
     {
       "heading": "Who owns the catch?",
@@ -48,8 +56,8 @@
         "You can see the delay from the refinery. Look into the narrow opening below the deck. An empty berth means the tanker is somewhere else."
       ],
       "image": {
-        "src": "/media/argosy/approach.webp",
-        "alt": "View out of the loading slot over the unoccupied seal as the tanker comes back into sight."
+        "src": "/media/bunker/outbound.webp",
+        "alt": "Bunker 0028 reversing out of its berth, beside the number painted on Argosy’s hull."
       }
     },
     {
@@ -59,8 +67,8 @@
         "A second tanker could shorten the wait for deliveries. Another processing chamber could help when the intake backs up. Neither would help much in a lean year for ice. To understand a shortage, first find out where the wait began."
       ],
       "image": {
-        "src": "/media/argosy/seated.webp",
-        "alt": "Bunker seated in its close-fitting port, with the two guide rails visible beneath the tanker."
+        "src": "/media/bunker/wrist.webp",
+        "alt": "The outstretched arm of Winter’s Tithe meets the receiver between Bunker’s runners."
       }
     },
     {
@@ -74,6 +82,7 @@
   "plans": [],
   "film": null,
   "related": [
+    "bunker",
     "argosy",
     "dredger",
     "tithe"
