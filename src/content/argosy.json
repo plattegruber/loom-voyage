@@ -160,17 +160,26 @@
       "image": {
         "src": "/media/argosy/stores.webp",
         "alt": "Large spherical tanks with teal bands flank smaller bronze-banded reserves beneath the process lines."
+      },
+      "clip": {
+        "src": "/films/argosy-return.mp4",
+        "label": "Watch a Dredger return, unload and leave again"
       }
     },
     {
       "heading": "The worker quay",
       "paragraphs": [
         "The Dredger has delivered enough ice to dwarf its own hull. It still has to fold its grapple, take a place in the queue and draw propellant from finished stock. The entry on Economy follows the fuel from the Dredger fleet to the ships that use it.",
-        "A Skiff pulls up to one of four independent posts along the open quay. Each short filling head crosses the last few metres to the visiting ship. Follow the painted line past the work lamps and you can see which berth will be free next."
+        "A Skiff pulls up to one of four independent posts along the open quay. Each short filling head crosses the last few metres to the visiting ship. Follow the painted line past the work lamps and you can see which berth will be free next.",
+        "Two green bands come on at the coupling. The first means the collar has locked. The second means fuel is moving. On departure they go dark in reverse order."
       ],
       "image": {
         "src": "/media/argosy/queue.webp",
         "alt": "Dredger at the near post with a red Skiff farther along the illuminated service row."
+      },
+      "clip": {
+        "src": "/films/argosy-post-01.mp4",
+        "label": "Follow one Skiff through Post 01"
       }
     },
     {
