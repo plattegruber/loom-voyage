@@ -155,6 +155,15 @@ aside a:last-child{display:flex;gap:6px;align-items:center;color:var(--gold);mar
 .keys button{font:14px 'IBM Plex Mono',monospace;background:#12171d;padding:10px 0;border:1px solid #2d353d;border-radius:4px;color:#a3ecfe}
 .keys .home{color:#ffbad8}
 .reader .note{font-size:14px;color:var(--dim)}
+.technical{margin-top:26px;padding:clamp(16px,2.5vw,32px);background:var(--panel);border-top:2px solid #9b7857}
+.technical .mono{font-size:11px;letter-spacing:.14em}
+.technical h3{font-size:clamp(21px,2vw,28px);margin:8px 0 12px;line-height:1.2}
+.reader .technical p{font-size:clamp(15px,1.1vw,17px);line-height:1.65;max-width:75ch}
+.technical p:last-child{margin-bottom:0}
+.technical table{border-collapse:collapse;width:100%;margin:20px 0;font-size:clamp(13px,1.24vw,17px);line-height:1.4;font-variant-numeric:tabular-nums}
+.technical th,.technical td{text-align:right;border-bottom:1px solid #343841;padding:10px 0 10px 6px;font-weight:450}
+.technical th:first-child{text-align:left;padding-left:0}
+.technical thead th{color:var(--gold);font-size:.92em}
 @media(min-width:2050px){.backdrop{object-fit:contain;right:2%;width:62%}.slide:before{background:linear-gradient(90deg,#07090c 38%,transparent 53%)}}
 @media(max-width:1050px){
   :root{--gutter:4vw}

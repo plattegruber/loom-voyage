@@ -9,7 +9,9 @@ const {title,description='An illustrated wiki of the Jovian fleet, its crews, an
 const path=Astro.url.pathname;
 const nav=[['Home','/'],['Fleet index','/#fleet'],['Gallery','/gallery/'],['Films','/films/']];
 const search=entries.map(e=>({title:e.title,role:e.role,url:link(e),img:thumb(e),
-  text:[e.title,e.category,e.role,e.summary,e.size,...e.facts.flatMap(f=>[f.key,f.value]),...e.sections.flatMap(s=>[s.heading,...s.paragraphs])].join(' ')}));
+  text:[e.title,e.category,e.role,e.summary,e.size,...e.facts.flatMap(f=>[f.key,f.value]),...e.sections.flatMap(s=>[
+    s.heading,...s.paragraphs,...(s.technical?[s.technical.title,s.technical.intro,...s.technical.notes,...(s.technical.rows||[]).flat()]:[])
+  ])].join(' ')}));
 ---
 <!doctype html>
 <html lang="en">

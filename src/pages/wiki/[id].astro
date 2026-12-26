@@ -44,6 +44,19 @@ const mention=t=>terms.find(([term])=>term===t)?.[1];
             {e.id==='thebe'&&<label class="reading">Excavation <input id="years" type="range" min="0" max="8" value="0"/><output id="cut">Year 0</output></label>}
           </>}
           {s.clip&&<p><a class="film" data-film data-label={s.clip.label} href={s.clip.src}><span><Icon name="play" size={14}/></span>{s.clip.label}</a></p>}
+          {s.technical&&<div class="technical">
+            <div class="mono">{s.technical.kind}</div>
+            <h3>{s.technical.title}</h3>
+            <p>{s.technical.intro}</p>
+            {s.technical.rows&&<table aria-label={s.technical.title}>
+              <thead><tr>{s.technical.columns.map(c=><th scope="col">{c}</th>)}</tr></thead>
+              <tbody>{s.technical.rows.map(([name,...values])=><tr>
+                <th scope="row">{name}</th>{values.map(v=><td>{v}</td>)}
+              </tr>)}</tbody>
+            </table>}
+            {s.technical.notes.map(t=><p>{t}</p>)}
+            {s.technical.source&&<p class="note"><a href={s.technical.source[1]}>{s.technical.source[0]}</a></p>}
+          </div>}
           {s.kind==='fleet'&&<Register image={e.cover.src}/>}
           {s.kind==='reach'&&<Plates items={e.stages}/>}
         </section>)}
