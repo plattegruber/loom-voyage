@@ -1,0 +1,109 @@
+{
+  "id": "liner",
+  "title": "Liner",
+  "category": "Couriers & crew",
+  "role": "Passenger ferry",
+  "size": "24 m",
+  "summary": "Harbour Line 27 brings the late shift home from Winter’s Tithe to the eleventh district of Carillon.",
+  "cover": {
+    "src": "/media/liner/broadside.webp",
+    "alt": "Two rows of passenger windows cross the lit face of a Carillon tower."
+  },
+  "facts": [
+    {
+      "key": "Line",
+      "value": "27 · Harbour"
+    },
+    {
+      "key": "Length",
+      "value": "24 m"
+    },
+    {
+      "key": "Seats",
+      "value": "32 upstairs, 20 below"
+    },
+    {
+      "key": "Berth",
+      "value": "Carillon · District 11"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Seat 01A",
+      "paragraphs": [
+        "The first person up the stairs usually takes 01A. There’s a narrow shelf for a cup and a view through the forward glass. On the way home you can see the whole city from here. A minute later you can see into somebody’s kitchen.",
+        "Regulars know which side to sit on to find their own window. The trick is to look for the bridge to Iris first, then count floors."
+      ],
+      "image": {
+        "src": "/media/liner/window.webp",
+        "alt": "The window ledge at seat 01A frames the towers on the approach to Harbour."
+      }
+    },
+    {
+      "heading": "The last ten centimetres",
+      "paragraphs": [
+        "The pilot turns the boat broadside and brakes until the berth can take her weight. Two shoes catch the bumpers. The last ten centimetres of travel squeeze the bumpers back into their housings.",
+        "From downstairs you can watch the black strip between boat and city disappear behind the walls of the gangway. The seals meet. Once the pressure matches, the platform doors slide apart and the doors on the boat follow."
+      ],
+      "image": {
+        "src": "/media/liner/shoes.webp",
+        "alt": "The ribbed gangway closes the last gap between the ferry and Harbour."
+      }
+    },
+    {
+      "heading": "A minute alongside",
+      "paragraphs": [
+        "The first passengers are through in just over twenty seconds. Anyone going on to Iris has a short walk and a flight of steps to the tram. From the landing, the ferry fills the windows. From the next tower it takes a moment to pick it out.",
+        "Two boats work the line. The second holds outside the stays while the first clears Harbour. Every so often one takes the long way round by Argosy to fill up."
+      ],
+      "image": {
+        "src": "/media/liner/platform.webp",
+        "alt": "A passenger crosses the tiled floor beneath the Harbour sign."
+      }
+    },
+    {
+      "heading": "Harbour Line 27",
+      "kind": "film",
+      "paragraphs": [],
+      "poster": "/media/liner/driver.webp"
+    }
+  ],
+  "plans": [],
+  "film": "/films/harbour-line-27.mp4",
+  "chapters": [
+    [
+      0,
+      "The late shift"
+    ],
+    [
+      168,
+      "Seat 01A"
+    ],
+    [
+      720,
+      "Harbour"
+    ],
+    [
+      936,
+      "Capture"
+    ],
+    [
+      1200,
+      "The doors"
+    ],
+    [
+      1392,
+      "Arrivals"
+    ],
+    [
+      1656,
+      "To Iris"
+    ]
+  ],
+  "thumbnail": "/media/liner/approach.webp",
+  "related": [
+    "carillon",
+    "tithe",
+    "argosy"
+  ]
+}
