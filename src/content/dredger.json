@@ -9,8 +9,8 @@
   "size": "21 m",
   "summary": "A Dredger leaves Loom under five kilometres of silver. Coming home, the first thing you see is the ice. Then two pale jets appear on either side of it.",
   "cover": {
-    "src": "/media/dredger/dredger.webp",
-    "alt": "Dredger 07 carries a blue-white fragment of comet ice between two articulated arms. Orange sail housings run the length of the hull."
+    "src": "/media/dredger/07-outbound.webp",
+    "alt": "Dredger 07 flies empty with the two capture arms folded in front of the winch and both orange sail housings closed."
   },
   "facts": [
     { "key": "Crew", "value": "Uncrewed" },
@@ -24,15 +24,15 @@
     {
       "heading": "Five kilometres of silver",
       "kind": "film",
-      "poster": "/media/dredger/sail.webp",
+      "poster": "/media/dredger/07-span.webp",
       "paragraphs": ["Keep an eye on the orange panel with the boat’s name on it. That whole side of the ship opens. By the time the sails are out, the name, the panel and the rest of the Dredger have dwindled to a single point between two mirrors.", "The film compresses the deployment into thirteen seconds."]
     },
     {
       "heading": "Where the sails go",
       "paragraphs": ["A long drum sits inside each orange housing. Ten strips of reflective foil share the drum. Each strip folds across its width before it winds onto the reel. That fold is how a wing two hundred metres wide fits down the side of a tug.", "The covers hinge down. A row of guides lifts the foil high enough to pass over the thruster pods. A narrow bar draws the folded strips out together. Watch the edges as the strips spread to their full width. A small change in the angle of one strip sends a flash of sunlight the length of it."],
       "image": {
-        "src": "/media/dredger/rollers.webp",
-        "alt": "Both orange covers are down. Parallel strips of silver pass from the drums up over the guides, clear of the outboard pods."
+        "src": "/media/dredger/07-guide.webp",
+        "alt": "Silver strips run out over the guide above a thruster pod as the sail begins to open."
       },
       "clip": {
         "src": "/films/dredger-cutaway.mp4",
@@ -56,8 +56,8 @@
       "heading": "Beam sailing",
       "paragraphs": ["The Dredger leaves broadside to the beam. Look at the plane of the open mirrors. The nose and the engine bells both lie in it. Aim a beam straight up the tail and almost all the light misses. To ride the beam, the boat turns its broad face towards Loom. Once the foil is in, it can turn the grapple into the direction of travel.", "A photon carries momentum. A mirror that sends it straight back gets twice the push of a surface that simply absorbs it. Tilt the mirror and some of the push goes sideways, a useful way to change an orbit. Tilt it too far and the beam sees little more than an edge.", "At Jupiter, sunlight has about a twenty-seventh of its intensity near Earth. An uncrewed Dredger can take that small push for months. Loom can give a departing boat a much stronger start. On the way home, the very same beam could help brake a boat coming towards the transmitter."],
       "image": {
-        "src": "/media/dredger/sail.webp",
-        "alt": "Two long rectangular wings catch bands of silver light. The tug is barely visible at the centre of the five-kilometre span."
+        "src": "/media/dredger/07-span.webp",
+        "alt": "Two foils catch bands of sunlight. The tug is a speck at the centre of the five-kilometre span."
       },
       "technical": {
         "kind": "Worked example · light pressure",
@@ -83,8 +83,8 @@
         "The two sensor pivots are 11.76 m apart. Looking straight ahead, each sightline passes 88 cm outside a centred ten-metre sphere, even before allowing for the height of the heads. The brake nozzles sit farther out again, 6.84 m off centre, and point about 22° outboard in plan. Fire them together and the sideways components cancel. That geometry buys the flight computer a clear view and keeps the hottest part of each plume away from the ice."
       ],
       "image": {
-        "src": "/media/dredger/top.webp",
-        "alt": "Viewed from above, the sensor heads and outward-canted braking outlets stand wider than the ice in the cradle."
+        "src": "/media/dredger/07-loaded.webp",
+        "alt": "Overhead view of the loaded tug. The sensor heads and braking outlets sit wider than the catch."
       },
       "technical": {
         "kind": "Worked example · porous ice",
@@ -96,13 +96,14 @@
           ["8 m", "143 t", "193 t"],
           ["10 m", "279 t", "329 t"]
         ],
-        "notes": ["The ten-metre limit at Argosy is a clearance gauge. A long shard can touch opposite sides of that sphere and leave most of it empty. A dense core can also put the centre of mass well away from the point the fingers aim for.", "Suppose the eight-metre catch is slipping past at just 0.1 m/s. Stopping it against a fixed cradle would take about 715 joules. At 1 m/s the figure is 71,500 joules. The final tenth of a metre per second is worth taking out with the jets before the shoes touch."],
+        "notes": ["The ten-metre limit at Argosy is a clearance gauge. The irregular fragment in 07’s grip occupies about 377 cubic metres. At the density used here it weighs 201 tonnes. A long shard can touch opposite sides of that sphere and leave most of it empty. A dense core can also put the centre of mass well away from the point the fingers aim for.", "Suppose the eight-metre catch is slipping past at just 0.1 m/s. Stopping it against a fixed cradle would take about 715 joules. At 1 m/s the figure is 71,500 joules. The final tenth of a metre per second is worth taking out with the jets before the shoes touch."],
         "source": ["ESA · Inside Rosetta’s comet", "https://www.esa.int/articles/about-us/directorates/science/rosetta/inside-rosetta-s-comet"]
       }
     },
     {
       "heading": "The long burn home",
-      "paragraphs": ["Once the ice is aboard, the Dredger wants a push it can point wherever it likes. A fission reactor supplies electricity. The electric drives spend it accelerating propellant out through the two main bells. The glowing banks between the orange housings carry heat away. The mirrors can stay safely on the reels.", "The long burn and the last few metres of the approach are different jobs. Look for six pairs of outlets on the boat. The main pair pushes it forward. The braking pair fires wide of the catch. Trim, lateral, dorsal and ventral jets can correct a drift or turn the boat without swinging the ice through a wide arc."],
+      "paragraphs": ["Once the ice is aboard, the Dredger wants a push it can point wherever it likes. A fission reactor supplies electricity. The electric drives spend it accelerating propellant out through the two main bells. The glowing banks between the orange housings carry heat away. The mirrors can stay safely on the reels.", "The long burn and the last few metres of the approach are different jobs. Look for seven pairs of outlets on 07. The main pair pushes it forward. The braking pair fires wide of the catch. The little jets on the pods trim the approach. Look just ahead of the main bells for the last pair, one above the hull and one below. A short puff at the stern keeps the nose from tipping under braking."],
+      "image": {"src": "/media/dredger/07-engines.webp", "alt": "Dredger 07 from astern, showing the two main drive bells and the heat radiators between the sail housings."},
       "technical": {
         "kind": "Worked example · nuclear electric drive",
         "title": "Why the tug still comes in for fuel",
@@ -114,6 +115,7 @@
     {
       "heading": "Holding on under braking",
       "paragraphs": ["The winch helps seat the ice against the two plates in front of the drum. When the drives push, the plates carry the load. When the boat brakes, the ice wants to keep going.", "The arms close a pair of sliding shoes into hollows in the near half of the ice. A shoulder of ice ahead of each shoe takes the braking load. On the way back, frost collects around the fittings. The faces that have been working against the ice come home scraped bright.", "The dangerous catch is the one that fits perfectly until the first hard stop. A smooth convex lump gives a side pad little to pull against. A deep hollow with a brittle lip may shear off. The machine needs a pair of sound shoulders and a path for the shoes to come out again."],
+      "image": {"src": "/media/dredger/07-contact.webp", "alt": "The near grapple shoe presses into a hollow in the ice, with the knuckle and slide visible behind it."},
       "technical": {
         "kind": "Worked example · braking",
         "title": "Fifty metres to stop",
@@ -123,10 +125,10 @@
     },
     {
       "heading": "Two hands on the ice",
-      "paragraphs": ["Winter’s Tithe keeps a comet at her bow and feeds from it through a borehole. A Dredger has to give its catch away whole. That explains the curious short reach of the arms. They stop well before the middle of the rock.", "At the Argosy intake, the refinery reaches in from the sides and grips the exposed half. A band of bare ice separates the two sets of fingers. For a moment, both machines hold the same rock.", "The Skiff does much the same thing with a sealed letter. Ice makes a more awkward parcel. First the shoes slide out of their hollows. Then the elbows swing wide and the Dredger backs straight out. You can see daylight through the cradle."],
+      "paragraphs": ["Winter’s Tithe keeps a comet at her bow. Her researchers draw samples through a borehole. A Dredger has to give its catch away whole. That explains the curious short reach of the arms. They stop well before the middle of the rock.", "At the Argosy intake, the refinery reaches in from the sides and grips the exposed half. A band of bare ice separates the two sets of fingers. For a moment, both machines hold the same rock.", "The Skiff does much the same thing with a sealed letter. Ice makes a more awkward parcel. First the shoes slide out of their hollows. Then the elbows swing wide and the Dredger backs straight out. You can see daylight through the cradle."],
       "image": {
-        "src": "/media/dredger/released.webp",
-        "alt": "The empty grapple opens away from the centreline, exposing the bright faces of its two shoes and the paired support plates."
+        "src": "/media/dredger/07-release.webp",
+        "alt": "The empty cradle with the knuckles swung wide and both sliding shoes drawn back."
       },
       "technical": {
         "kind": "Fit test · Dredger 07 and Argosy",
@@ -145,10 +147,10 @@
     },
     {
       "heading": "In the fuel queue",
-      "paragraphs": ["The reactor can supply electricity for the whole voyage. The engines still need something to throw overboard. After delivery, the Dredger folds its fingers in and joins the local queue for propellant.", "From astern, look for the two drive bells and the orange rails above them. On the starboard side, just ahead of the nearer bell, a small cover slides aside. The mark beside the socket turns with the shutoff.", "An empty 07 measures 20.10 m long, 15.05 m across and 4.21 m high. Centred in a sixteen-metre service lane it has less than half a metre to spare on either side. The widest parts are the outboard pods. Folding the grapple any tighter won’t buy another centimetre there."],
+      "paragraphs": ["The reactor can supply electricity for the whole voyage. The engines still need something to throw overboard. After delivery, the Dredger folds its fingers in and joins the local queue for propellant.", "From astern, look for the two drive bells and the orange rails above them. On the starboard side, just ahead of the nearer bell, a small cover slides aside. The mark beside the socket turns with the shutoff.", "An empty 07 measures 20.10 m long, 15.05 m across and 4.21 m high. A sixteen-metre lane leaves just 47.5 cm on either side. Widen the approach to eighteen metres and the pilot gets almost a metre and a half each way. The widest parts are the outboard pods. Folding the grapple any tighter won’t buy another centimetre there."],
       "image": {
-        "src": "/media/dredger/stowed.webp",
-        "alt": "Aft view of Dredger 07 with the grapple folded and the sliding orange cover open beside the starboard fuel socket."
+        "src": "/media/dredger/07-socket.webp",
+        "alt": "Dredger 07’s fuel cover has slid aside to expose a recessed circular fitting and the green shutoff indicator."
       }
     }
   ],
@@ -162,6 +164,6 @@
     [177, "Spread"],
     [290, "Full span"]
   ],
-  "thumbnail": "/media/dredger/thumb.webp",
+  "thumbnail": "/media/dredger/07-thumb.webp",
   "related": ["tithe", "skiff", "welder"]
 }
