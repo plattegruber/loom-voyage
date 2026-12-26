@@ -1,0 +1,77 @@
+{
+  "id": "economy",
+  "title": "Economy",
+  "section": "life",
+  "category": "Trade and transport",
+  "role": "Fuel and freight",
+  "size": "",
+  "summary": "The tanks at Argosy can be full and a ship can still be waiting for fuel. Loom has one tanker.",
+  "cover": {
+    "src": "/media/argosy/harbour.webp",
+    "alt": "Looking along the four service posts at Argosy, with small ships at the far end of the quay."
+  },
+  "facts": [],
+  "sections": [
+    {
+      "heading": "Who makes the trip?",
+      "paragraphs": [
+        "Watch long enough from the fuel quay and you’ll see a Skiff come in for a top-up. A Welder leaves its job to come here too. So does a Skate. Each trip takes a working boat away from the people waiting for it.",
+        "You can spend years on that quay without seeing Winter’s Tithe pull in. A research station the size of Tithe would have to bring its captive comet along for the ride. Instead, Bunker 0028 loads at Argosy and takes the fuel out to the station.",
+        "That’s the first distinction to make when following a delivery through Loom. Who can afford to leave their post, and who can get a tanker sent to them?"
+      ]
+    },
+    {
+      "heading": "Who owns the catch?",
+      "paragraphs": [
+        "Argosy owns the Dredgers. The refinery supplies the light that pushes an empty boat out into deep space, operates the fleet that finds the ice and takes the catch into its own works. Years can pass between paying the energy cost of departure and getting a useful load back.",
+        "The shortest journey out can turn into a very expensive journey home. A fragment that’s already moving in the right direction can be worth travelling farther to collect. After the grapple closes, every correction has to move the ice too.",
+        "For Argosy, a Dredger arriving with an empty cradle costs twice over. There’s a gap in the supply of ice, and a boat at the quay drawing propellant for the next trip."
+      ],
+      "technical": {
+        "kind": "Worked example · traffic",
+        "title": "Twenty thousand boats, one arrival every two hours",
+        "intro": "Imagine 20,000 boats away on five-year round trips, with departures spread evenly through the year. That gives roughly 4,000 returns a year, or eleven a day.",
+        "notes": [
+          "At the same fleet size, halving the round trip would double the number of arrivals. An empty grapple counts as a return too. The figures illustrate the arithmetic, with no fixed voyage length or catch yield assumed."
+        ]
+      }
+    },
+    {
+      "heading": "A full store and an empty berth",
+      "paragraphs": [
+        "Ice arrives one awkward lump at a time. The plant takes time to separate it into usable material and make chemical propellants. The tanks let Argosy keep serving customers while the next batch is still behind closed doors.",
+        "Now suppose Winter’s Tithe and a second primary ship both request fuel. There’s plenty for both. Bunker is already at Tithe. The second ship still has to wait for the tanker to finish unloading, cross back to Argosy, take on another load and fly out again.",
+        "You can see the delay from the refinery. Look into the narrow opening below the deck. An empty berth means the tanker is somewhere else."
+      ],
+      "image": {
+        "src": "/media/argosy/approach.webp",
+        "alt": "View out of the loading slot over the unoccupied seal as the tanker comes back into sight."
+      }
+    },
+    {
+      "heading": "The second queue",
+      "paragraphs": [
+        "Along one side of Argosy there’s a queue you can count from the windows. Four ships can take on fuel at once. On the other side there’s a single berth and a queue scattered across the Jovian system. Only one ship ever comes through that opening.",
+        "A second tanker could shorten the wait for deliveries. Another processing chamber could help when the intake backs up. Neither would help much in a lean year for ice. To understand a shortage, first find out where the wait began."
+      ],
+      "image": {
+        "src": "/media/argosy/seated.webp",
+        "alt": "Bunker seated in its close-fitting port, with the two guide rails visible beneath the tanker."
+      }
+    },
+    {
+      "heading": "Who goes first?",
+      "paragraphs": [
+        "An empty Skiff on mail duty and a Welder needed for a repair reach the last free post together. Does the order of arrival settle it? Can the crew waiting for the repair ask for priority?",
+        "The same question reaches much farther when two stations need Bunker. Whoever can change the tanker’s itinerary can decide which work continues and which work has to wait."
+      ]
+    }
+  ],
+  "plans": [],
+  "film": null,
+  "related": [
+    "argosy",
+    "dredger",
+    "tithe"
+  ]
+}

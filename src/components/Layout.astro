@@ -7,7 +7,8 @@ import Wordmark from './Wordmark.astro';
 import {entries,link,thumb,get} from '../wiki.js';
 const {title,description='An illustrated wiki of the Jovian fleet, its crews, and the megastructures they build above Jupiter.',image=get('physalia').cover.src}=Astro.props;
 const path=Astro.url.pathname;
-const nav=[['Home','/'],['Fleet index','/#fleet'],['Gallery','/gallery/'],['Films','/films/']];
+const nav=[['Home','/'],['Fleet index','/#fleet'],['Life in Loom','/#life'],['Gallery','/gallery/'],['Films','/films/']];
+const active=path.startsWith('/wiki/')?(entries.find(e=>link(e)===path)?.section==='life'?'/#life':'/#fleet'):path;
 const search=entries.map(e=>({title:e.title,role:e.role,url:link(e),img:thumb(e),
   text:[e.title,e.category,e.role,e.summary,e.size,...e.facts.flatMap(f=>[f.key,f.value]),...e.sections.flatMap(s=>[
     s.heading,...s.paragraphs,...(s.technical?[s.technical.title,s.technical.intro,...s.technical.notes,...(s.technical.rows||[]).flat()]:[])
@@ -28,7 +29,7 @@ const search=entries.map(e=>({title:e.title,role:e.role,url:link(e),img:thumb(e)
   <a class="skip" href="#main">Skip to content</a>
   <header class="topbar"><div class="wrap header">
     <Wordmark/>
-    <nav aria-label="Main">{nav.map(([label,url])=><a href={url} aria-current={path===url || (url==='/#fleet'&&path.startsWith('/wiki/'))?'page':undefined}>{label}</a>)}</nav>
+    <nav aria-label="Main">{nav.map(([label,url])=><a href={url} aria-current={active===url?'page':undefined}>{label}</a>)}</nav>
     <div class="tools">
       <button class="search" aria-label="Search the wiki" aria-haspopup="dialog"><Icon name="search" size={18}/><span>Search wiki</span><kbd>/</kbd></button>
       <button class="icon shuffle" aria-label="Random entry" title="Random entry"><Icon name="shuffle"/></button>
@@ -37,7 +38,7 @@ const search=entries.map(e=>({title:e.title,role:e.role,url:link(e),img:thumb(e)
   <main id="main"><slot/></main>
   <footer class="wrap"><Wordmark/><span class="mono">The Jovian fleet</span><a href="#top">Back to top ↑</a></footer>
   <dialog id="find" aria-label="Search wiki" data-entries={JSON.stringify(search)}>
-    <div class="searchline"><Icon name="search"/><input type="search" placeholder="Search ships, people, places…" aria-label="Search wiki" autocomplete="off" autofocus/><button class="icon exit" aria-label="Close search"><Icon name="close"/></button></div>
+    <div class="searchline"><Icon name="search"/><input type="search" placeholder="Search ships, people, topics…" aria-label="Search wiki" autocomplete="off" autofocus/><button class="icon exit" aria-label="Close search"><Icon name="close"/></button></div>
     <div id="results" aria-live="polite"></div>
   </dialog>
   <dialog id="viewer" aria-label="Media viewer">

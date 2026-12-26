@@ -1,8 +1,10 @@
-const order = ['lantern','tithe','carillon','physalia','skate','welder','dredger','inspector','test-sled','skiff','astronaut','collimator','thebe'];
+const order = ['lantern','tithe','carillon','physalia','skate','welder','dredger','argosy','inspector','test-sled','skiff','astronaut','collimator','thebe'];
 const files = import.meta.glob('./content/*.json',{ eager:true, import:'default' });
 export const entries = Object.values(files).sort((a,b) =>
   (order.indexOf(a.id)+1 || Infinity) - (order.indexOf(b.id)+1 || Infinity));
-export const groups = [...new Set(entries.map(e=>e.category))];
+export const life = entries.filter(e=>e.section==='life');
+export const fleet = entries.filter(e=>e.section!=='life');
+export const groups = [...new Set(fleet.map(e=>e.category))];
 export const get = id => entries.find(e=>e.id===id);
 export const link = e => '/wiki/'+e.id+'/';
 export const number = i => String(i).padStart(2,'0');

@@ -1,0 +1,235 @@
+{
+  "id": "argosy",
+  "title": "Argosy",
+  "aliases": [],
+  "category": "Work vessels",
+  "role": "Fuel works",
+  "size": "859 m",
+  "summary": "Argosy sends its own fleet of Dredgers out on beams of light. The boats bring home the ice that keeps Loom moving.",
+  "cover": {
+    "src": "/media/argosy/argosy.webp",
+    "alt": "A broad arch of gold hexagons rises above Argosy’s refinery. Two ranks of pale storage spheres hang below the pipes."
+  },
+  "facts": [
+    {
+      "key": "Hull length",
+      "value": "859 m"
+    },
+    {
+      "key": "Fleet",
+      "value": "Dredgers"
+    },
+    {
+      "key": "Projectors",
+      "value": "287"
+    },
+    {
+      "key": "Storage",
+      "value": "14 spheres"
+    },
+    {
+      "key": "Local posts",
+      "value": "4"
+    },
+    {
+      "key": "Tanker",
+      "value": "Bunker 0028"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Beam watch",
+      "paragraphs": [
+        "Watch the dark gaps between the gold faces. A whole stretch of the Bow tilts away, then catches the light again. Far out beyond the local traffic, another Dredger is presenting five kilometres of silver sail to the refinery.",
+        "Tens of thousands of Argosy’s boats can be away at once. Only some of them need the beam at any given time. The others are coasting, matching a fragment’s drift or bringing their catch home."
+      ],
+      "kind": "film",
+      "poster": "/media/argosy/gold.webp"
+    },
+    {
+      "heading": "An eye in every hexagon",
+      "paragraphs": [
+        "The blue circle at the centre of each gold hexagon is the mouth of a laser projector. Follow one as the surrounding faces tilt. The aperture turns with the gold plate, on a bearing of its own.",
+        "The long sweep across the Bow comes from a succession of small movements. One group picks up a departing boat while its neighbours finish with another. Viewed from the quay, the whole arch seems to ripple."
+      ],
+      "image": {
+        "src": "/media/argosy/gold.webp",
+        "alt": "A wave of tilted gold hexagons, each with a blue-white circular emitter and a dark pivot behind it."
+      },
+      "technical": {
+        "kind": "Optics · motion study",
+        "title": "How close can two faces pass?",
+        "intro": "The model groups 287 heads into twelve tracking sectors. The centres of adjacent heads are 22.42 m apart. The corners move sideways as each face turns about two axes.",
+        "notes": [
+          "Across 744 neighbouring pairs, the smallest measured gap between projected plate edges was just over 36 cm. The check used all 336 frames of the study. The film compresses the changes of target so the motion is easy to follow."
+        ]
+      }
+    },
+    {
+      "heading": "Behind the Bow",
+      "paragraphs": [
+        "From the other side, almost all the gold disappears. Two open towers rise out of the plant. The wide space between their slender rails gives each tower its depth. Fine stays run from the arch to the hull, and a ranging instrument hangs in the opening.",
+        "A projector has to start turning, settle and hold its aim. Each change of target puts a small twist into the frame. The long diagonal braces spread that load out along the arch so a neighbour can keep its beam on a different boat."
+      ],
+      "image": {
+        "src": "/media/argosy/reverse.webp",
+        "alt": "Rear view of the open trusses, cabinet banks and fine stays of the Bow, with the ranging instrument suspended in the middle."
+      },
+      "technical": {
+        "kind": "Structure · model dimensions",
+        "title": "Daylight through the towers",
+        "intro": "Look at the top of each tower where it meets the Bow. Four thin rails stand apart at the corners, tied together by diagonals. Most of the apparent width of the tower is empty space.",
+        "columns": [
+          "Member",
+          "Cross section"
+        ],
+        "rows": [
+          [
+            "Main rail",
+            "1.38 × 1.16 m"
+          ],
+          [
+            "Side brace",
+            "42 × 49 cm"
+          ],
+          [
+            "Suspended instrument stay",
+            "33 cm diameter"
+          ]
+        ],
+        "notes": [
+          "The dimensions describe the visual design. Actual pointing accuracy would depend on how much the structure flexes and how quickly vibration dies away."
+        ]
+      }
+    },
+    {
+      "heading": "The ice comes aboard",
+      "paragraphs": [
+        "Every few hours a Dredger brings a fragment to the dark end of the works. The carriage comes out to meet it. The tug keeps its grip while two shoes close on the other half of the ice.",
+        "Look for a stripe of untouched ice between the two machines. The tug’s fingers open away from it. Only when the boat has backed clear does the carriage take the fragment through the doors."
+      ],
+      "image": {
+        "src": "/media/argosy/intake.webp",
+        "alt": "Dredger 07 and the extended carriage hold opposite halves of a single irregular piece of ice."
+      },
+      "clip": {
+        "src": "/films/argosy-works.mp4",
+        "label": "Watch the handoff, the worker quay and Bunker’s fuel stop"
+      },
+      "technical": {
+        "kind": "Intake · shared fit",
+        "title": "Two hands on one catch",
+        "intro": "The carriage presents the centre of the ice 14 m beyond the lip. Even the largest ten-metre catch leaves nine metres between the ice and the doorway.",
+        "columns": [
+          "At the intake",
+          "Distance"
+        ],
+        "rows": [
+          [
+            "Clear throat",
+            "16 × 16 m"
+          ],
+          [
+            "Open carriage width",
+            "14.75 m"
+          ],
+          [
+            "Gap with both grips engaged",
+            "1.58 m"
+          ],
+          [
+            "Gap after release",
+            "2.13 m"
+          ],
+          [
+            "Carriage travel",
+            "39 m"
+          ]
+        ],
+        "notes": [
+          "The gaps were measured along the approach axis with Dredger 07 and the same test fragment throughout the exchange. The contact faces have to suit the shoulders of each new catch."
+        ]
+      }
+    },
+    {
+      "heading": "The store below",
+      "paragraphs": [
+        "A boat can leave the quay with a full tank while the last catch is still behind the intake doors. The plant separates usable material from each fragment and turns it into chemical propellants. The spheres beneath the works hold finished stock between deliveries.",
+        "Ten large vessels hang in two ranks. Look underneath to see four smaller ones tucked between them. Trace the insulated pipes aft along the spine. The smaller branch runs down the worker quay. The heavy lines turn across the ship and drop through the deck."
+      ],
+      "image": {
+        "src": "/media/argosy/stores.webp",
+        "alt": "Large spherical tanks with teal bands flank smaller bronze-banded reserves beneath the process lines."
+      }
+    },
+    {
+      "heading": "The worker quay",
+      "paragraphs": [
+        "The Dredger has delivered enough ice to dwarf its own hull. It still has to fold its grapple, take a place in the queue and draw propellant from finished stock. The entry on Economy follows the fuel from the Dredger fleet to the ships that use it.",
+        "A Skiff pulls up to one of four independent posts along the open quay. Each short filling head crosses the last few metres to the visiting ship. Follow the painted line past the work lamps and you can see which berth will be free next."
+      ],
+      "image": {
+        "src": "/media/argosy/queue.webp",
+        "alt": "Dredger at the near post with a red Skiff farther along the illuminated service row."
+      }
+    },
+    {
+      "heading": "A berth for one ship",
+      "paragraphs": [
+        "The number painted beside the opening belongs to the only tanker that fits it. Bunker 0028 slides straight into the side of the refinery, beneath an uninterrupted stretch of deck. The two runners on its keel line up with the bright rails on the floor.",
+        "The tanker pauses with its belly fitting sixty centimetres above the seat. It settles onto the seal, the orange witness turns and the fuel starts to flow. To leave, Bunker lifts just far enough to clear the fitting and reverses along the same rails.",
+        "At Winter’s Tithe the same fitting faces down towards a moving arm. That end of the run can reach up to the tanker. Here the connection stays fixed inside the hull."
+      ],
+      "image": {
+        "src": "/media/argosy/bunker.webp",
+        "alt": "A twin-tank fitting model of Bunker partly inside the opening cut into Argosy’s stern."
+      },
+      "technical": {
+        "kind": "Berth 0028 · fit study",
+        "title": "Seventy centimetres on each side",
+        "intro": "A 12.8 m slot takes an 11.4 m wide hull. The tanker enters lengthways, with its widest points already aligned before it crosses the lip.",
+        "notes": [
+          "The film uses a 30 m stand-in with Bunker’s specified receiver. The final hull will need its own clearance check."
+        ]
+      }
+    },
+    {
+      "heading": "Under the keel",
+      "paragraphs": [
+        "From the end of the berth the last movement is almost invisible. Here the silver rim on the tanker is still clear of the dark seal. The orange bar on the right shows the position of the shutoff."
+      ],
+      "image": {
+        "src": "/media/argosy/seal.webp",
+        "alt": "Under Bunker’s keel with a gap between the two circular fittings and the valve witness visible on the right."
+      }
+    }
+  ],
+  "plans": [
+    {
+      "src": "/media/argosy/elevation.webp",
+      "alt": "Argosy in elevation, looking across the worker quay towards the gold arch.",
+      "label": "Worker side"
+    }
+  ],
+  "film": "/films/argosy.mp4",
+  "chapters": [
+    [
+      0,
+      "Track"
+    ],
+    [
+      108,
+      "Retarget"
+    ],
+    [
+      204,
+      "Full arch"
+    ]
+  ],
+  "thumbnail": "/media/argosy/thumb.webp",
+  "related": [
+    "dredger",
+    "economy",
+    "tithe"
+  ]
+}

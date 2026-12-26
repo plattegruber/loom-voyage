@@ -17,15 +17,15 @@ const mention=t=>terms.find(([term])=>term===t)?.[1];
 ---
 <Layout title={e.title} description={e.summary} image={e.cover.src}>
   <div class="wrap">
-    <nav class="crumbs"><a href="/#fleet">Fleet index</a> / <span>{e.category}</span></nav>
+    <nav class="crumbs">{e.section==='life'?<a href="/#life">Life in Loom</a>:<a href="/#fleet">Fleet index</a>} / <span>{e.category}</span></nav>
     <div class="entryTitle">
-      <div><div class="kicker mono">{e.role} <b>/</b> {e.size}</div><h1>{e.title}</h1></div>
+      <div><div class="kicker mono">{e.role}{e.size&&<> <b>/</b> {e.size}</>}</div><h1>{e.title}</h1></div>
       <p>{e.summary}</p>
     </div>
     <a href={e.cover.src} data-photo data-label={e.title} class="mainArt">
       <img src={e.cover.src} alt={e.cover.alt} fetchpriority="high"/><span class="expand"><Icon name="expand"/></span>
     </a>
-    <dl>{e.facts.map(f=><div><dt class="mono">{f.key}</dt><dd>{f.value}</dd></div>)}</dl>
+    {e.facts.length>0&&<dl>{e.facts.map(f=><div><dt class="mono">{f.key}</dt><dd>{f.value}</dd></div>)}</dl>}
     <div class="reader">
       <aside><div class="mono">In this entry</div>
         {sections.map(([id,name])=><a href={'#'+id}>{name}</a>)}

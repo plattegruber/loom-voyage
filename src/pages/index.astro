@@ -2,7 +2,7 @@
 import Layout from '../components/Layout.astro';
 import Icon from '../components/Icon.astro';
 import Card from '../components/Card.astro';
-import {entries,groups,get,link,number} from '../wiki.js';
+import {fleet,life,groups,get,link,number} from '../wiki.js';
 const features=['physalia','collimator','thebe','astronaut'].map(get);
 ---
 <Layout title="The Jovian fleet">
@@ -27,13 +27,17 @@ const features=['physalia','collimator','thebe','astronaut'].map(get);
     </div>
   </section>
   <section id="fleet" class="wrap">
-    <div class="heading"><h2>Fleet index</h2><span class="mono" id="quantity" aria-live="polite">{entries.length} entries</span>
+    <div class="heading"><h2>Fleet index</h2><span class="mono" id="quantity" aria-live="polite">{fleet.length} entries</span>
       <div class="mode"><button aria-pressed="true" title="Grid view" aria-label="Grid view"><Icon name="grid" size={17}/></button><button aria-pressed="false" title="List view" aria-label="List view"><Icon name="list" size={18}/></button></div>
     </div>
     <div class="filters" role="group" aria-label="Category">
       {['All',...groups].map((name,i)=><button aria-pressed={i===0?'true':'false'}>{name}</button>)}
     </div>
-    <div class="cards">{entries.map(e=><Card entry={e}/>)}</div>
+    <div class="cards">{fleet.map(e=><Card entry={e}/>)}</div>
+  </section>
+  <section id="life" class="wrap">
+    <div class="heading"><h2>Life in Loom</h2></div>
+    <div class="cards list">{life.map(e=><Card entry={e}/>)}</div>
   </section>
 </Layout>
 <script>
@@ -44,7 +48,7 @@ const features=['physalia','collimator','thebe','astronaut'].map(get);
     slides.forEach((s,j)=>s.hidden=index!==j);
     document.querySelector('.pager b')!.textContent=String(index+1).padStart(2,'0');
   });
-  const cards=[...document.querySelectorAll<HTMLElement>('.card')];
+  const cards=[...document.querySelectorAll<HTMLElement>('#fleet .card')];
   const filters=[...document.querySelectorAll<HTMLButtonElement>('.filters button')];
   function filter(i:number){
     filters.forEach((b,j)=>b.setAttribute('aria-pressed',String(j===i)));
@@ -56,13 +60,15 @@ const features=['physalia','collimator','thebe','astronaut'].map(get);
   const modes=document.querySelectorAll<HTMLButtonElement>('.mode button');
   modes.forEach((b,i)=>b.onclick=()=>{
     modes.forEach((el,j)=>el.setAttribute('aria-pressed',String(i===j)));
-    document.querySelector('.cards')!.classList.toggle('list',i===1);
+    document.querySelector('#fleet .cards')!.classList.toggle('list',i===1);
   });
   document.querySelectorAll('a[href="/#fleet"]').forEach(a=>a.addEventListener('click',()=>filter(0)));
   function activeNav(){
-    const links=document.querySelectorAll('.header nav a');
-    links[0].removeAttribute('aria-current');links[1].removeAttribute('aria-current');
-    links[location.hash==='#fleet'?1:0].setAttribute('aria-current','page');
+    const current=['#fleet','#life'].includes(location.hash)?'/'+location.hash:'/';
+    document.querySelectorAll('.header nav a').forEach(a=>{
+      if(a.getAttribute('href')===current)a.setAttribute('aria-current','page');
+      else a.removeAttribute('aria-current');
+    });
   }
   window.addEventListener('hashchange',activeNav); activeNav();
 </script>
