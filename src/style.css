@@ -90,7 +90,15 @@ h3 svg{flex-shrink:0;color:#9da2ac}
 .list .info p{max-width:none}
 footer{margin-top:clamp(64px,7vw,120px);border-top:1px solid var(--line);color:var(--dim);padding:30px 0 45px;gap:24px;font-size:14px}
 footer .brand{width:118px}
-footer>a:last-child{margin-left:auto}
+footer>a[href="/world-rules/"]{margin-left:auto}
+footer a[aria-current]{color:var(--gold)}
+@media(max-width:480px){
+  footer{flex-wrap:wrap;gap:12px 22px}
+  footer .brand{flex-basis:100%}
+  footer .brand svg{width:118px}
+  footer>a[href="/world-rules/"]{margin-left:0}
+  footer>a:last-child{margin-left:auto}
+}
 .library{padding-top:64px}
 .library .heading{margin:16px 0 42px}
 .library h1{font-size:clamp(56px,6vw,92px);margin-bottom:16px}

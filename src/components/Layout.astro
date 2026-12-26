@@ -36,7 +36,11 @@ const search=entries.map(e=>({title:e.title,role:e.role,url:link(e),img:thumb(e)
     </div>
   </div></header>
   <main id="main"><slot/></main>
-  <footer class="wrap"><Wordmark/><span class="mono">The Jovian fleet</span><a href="#top">Back to top ↑</a></footer>
+  <footer class="wrap">
+    <Wordmark/><span class="mono">The Jovian fleet</span>
+    <a href="/world-rules/" aria-current={path==='/world-rules/'?'page':undefined}>World Rules</a>
+    <a href="#top">Back to top ↑</a>
+  </footer>
   <dialog id="find" aria-label="Search wiki" data-entries={JSON.stringify(search)}>
     <div class="searchline"><Icon name="search"/><input type="search" placeholder="Search ships, people, topics…" aria-label="Search wiki" autocomplete="off" autofocus/><button class="icon exit" aria-label="Close search"><Icon name="close"/></button></div>
     <div id="results" aria-live="polite"></div>

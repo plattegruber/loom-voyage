@@ -1,0 +1,62 @@
+---
+import Layout from '../components/Layout.astro';
+const still = '/media/inspector/signal-three.webp';
+---
+<Layout title="World Rules" description="The rules that keep Loom consistent across ships and films, from visible thruster burns to the passage of time." image={still}>
+  <article class="wrap library">
+    <div class="kicker mono">Loom · Continuity</div>
+    <div class="heading"><h1>World Rules</h1></div>
+
+    <section id="thrusters" aria-labelledby="burns">
+      <div>
+        <a class="mono" href="#thrusters">01 / Flight</a>
+        <h2 id="burns">Show the burn</h2>
+        <p class="lead">When a ship uses thrusters to speed up, brake, slide sideways or turn, the audience must see the jets fire. Even the smallest drone follows this rule.</p>
+        <p>A ship can coast with its engines dark. To move sideways from rest, it fires a short burst, drifts across the gap, then fires on the opposite side to stop. A thruster-driven turn needs a burst to start the rotation and another to arrest it.</p>
+        <p>If a <a href="/wiki/dredger/">Dredger</a> accelerates under beam power, show the sail taking the light. If a carriage pulls a load, keep the grip in view. The audience should be able to tell what moved it.</p>
+      </div>
+      <figure>
+        <img src={still} alt="Three disc-shaped Inspectors passing a seam beside Argosy’s gold array."/>
+        <figcaption>Between Arrivals · 00:14–00:30</figcaption>
+        <h3>The pass over the weld</h3>
+        <p>Three <a href="/wiki/inspector/">Inspectors</a> curve around the joint while keeping their lenses trained on it. The original shot misses the burns. On each bend, the jets should exhaust towards the outside of the curve, pushing the disc inwards. A straight drift between corrections can stay dark.</p>
+      </figure>
+    </section>
+
+    <section id="time" aria-labelledby="speed">
+      <div>
+        <a class="mono" href="#time">02 / Film</a>
+        <h2 id="speed">Mark every speed-up</h2>
+        <p class="lead">An unmarked shot plays in real time. If the film speeds up, keep a small multiplier in the corner for the entire accelerated passage.</p>
+        <p>Use <code>20x</code> when twenty seconds pass in Loom for every second on screen. Change the number as the rate changes. Keep it in the same corner across cuts and remove it as soon as the film returns to real time.</p>
+        <p>When the rate is unknown, keep the action at real speed. Cut ahead to the next manoeuvre if the journey takes too long.</p>
+      </div>
+      <figure>
+        <div class="example">
+          <img src="/media/dredger/signal-inbound.webp" alt="A loaded Dredger on its approach to Argosy."/>
+          <span class="mono">20x</span>
+        </div>
+        <figcaption>Example marker · Twenty times real speed</figcaption>
+        <h3>The approach to Argosy</h3>
+        <p>A distant approach can take minutes. Show the multiplier while the gap closes. Drop back to real time for the last few metres so we can feel the weight of the ice as the tug brakes.</p>
+      </figure>
+    </section>
+  </article>
+</Layout>
+
+<style>
+  section{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,7vw,112px);border-top:1px solid var(--line);padding-top:clamp(32px,4vw,62px)}
+  section+section{margin-top:clamp(48px,6vw,100px)}
+  .example{position:relative}
+  .example span{position:absolute;top:5%;right:3%;padding:2px 7px;background:#06080cba;color:white;border-radius:3px;text-transform:none;font-size:clamp(12px,1.1vw,18px);letter-spacing:.02em}
+  h2{margin:14px 0 24px}
+  h3{margin:24px 0 12px}
+  p{max-width:62ch;font-size:clamp(16px,1.19vw,19px);line-height:1.75}
+  p+p{margin-top:18px}
+  .lead{color:var(--fg);font-size:clamp(19px,1.5vw,24px);line-height:1.5}
+  a{color:var(--gold)}
+  p a{text-decoration:underline;text-underline-offset:.21em}
+  a:hover{color:var(--fg)}
+  img{width:100%;height:auto}
+  @media(max-width:850px){section{grid-template-columns:1fr}}
+</style>
