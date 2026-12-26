@@ -1,6 +1,6 @@
 ---
 import Layout from '../components/Layout.astro';
-const still = '/media/inspector/signal-three.webp';
+const still = '/media/inspector/coast.webp';
 ---
 <Layout title="World Rules" description="The rules that keep Loom consistent across ships and films, from visible thruster burns to the passage of time." image={still}>
   <article class="wrap library">
@@ -11,15 +11,16 @@ const still = '/media/inspector/signal-three.webp';
       <div>
         <a class="mono" href="#thrusters">01 / Flight</a>
         <h2 id="burns">Show the burn</h2>
-        <p class="lead">When a ship uses thrusters to speed up, brake, slide sideways or turn, the audience must see the jets fire. Even the smallest drone follows this rule.</p>
-        <p>A ship can coast with its engines dark. To move sideways from rest, it fires a short burst, drifts across the gap, then fires on the opposite side to stop. A thruster-driven turn needs a burst to start the rotation and another to arrest it.</p>
+        <p class="lead">Show the jets when thrust changes a ship’s momentum. That can mean a change in speed, direction or spin. Even the smallest drone follows this rule.</p>
+        <p>A ship can coast or keep spinning with its engines dark. Even at a steady speed, bending a flight path takes a force. To move sideways from rest, it fires a short burst, drifts across the gap, then fires on the opposite side to stop. A thruster-driven turn needs a burst to start the rotation and another to arrest it.</p>
         <p>If a <a href="/wiki/dredger/">Dredger</a> accelerates under beam power, show the sail taking the light. If a carriage pulls a load, keep the grip in view. The audience should be able to tell what moved it.</p>
       </div>
       <figure>
-        <img src={still} alt="Three disc-shaped Inspectors passing a seam beside Argosy’s gold array."/>
+        <video controls muted loop playsinline preload="none" poster={still} src="/films/inspector-pass.mp4" aria-label="Three Inspectors firing and coasting over a weld"></video>
         <figcaption>Between Arrivals · 00:14–00:30</figcaption>
         <h3>The pass over the weld</h3>
-        <p>Three <a href="/wiki/inspector/">Inspectors</a> curve around the joint while keeping their lenses trained on it. The original shot misses the burns. On each bend, the jets should exhaust towards the outside of the curve, pushing the disc inwards. A straight drift between corrections can stay dark.</p>
+        <p>Follow one <a href="/wiki/inspector/">Inspector</a> as it banks over the seam. The jets push it into the bend. On the straight run the exhaust disappears, but the disc keeps moving. In the close-up, watch the rim. The jets cut out just before 00:26 and come back at about 00:29 as the disc changes course again.</p>
+        <p><a href="/films/between-arrivals-coast.mp4">Watch Between Arrivals in full</a></p>
       </figure>
     </section>
 
@@ -57,6 +58,7 @@ const still = '/media/inspector/signal-three.webp';
   a{color:var(--gold)}
   p a{text-decoration:underline;text-underline-offset:.21em}
   a:hover{color:var(--fg)}
-  img{width:100%;height:auto}
+  img,video{display:block;width:100%;height:auto}
+  video{aspect-ratio:16 / 9;background:#05080c}
   @media(max-width:850px){section{grid-template-columns:1fr}}
 </style>
