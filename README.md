@@ -23,6 +23,8 @@ Each JSON file in [src/content](src/content) is one article. The site generates 
 4. Set `related` to other entries' IDs. Titles and optional aliases in the body automatically link to their entries. Keep section headings unique within each article.
 5. Use [src/wiki.js](src/wiki.js) to adjust ordering and [src/pages/index.astro](src/pages/index.astro) to change featured entries. Specialized studies live in [Register.astro](src/components/Register.astro) and the [article template](src/pages/wiki/%5Bid%5D.astro).
 
+For a longer illustrated article, see [Dredger](src/content/dredger.json). Its film section has a custom `poster`. The entry’s optional `chapters` use zero-based frame numbers in the exported 24 fps film. Add a `clip` with `src` and `label` to a section to open a supporting film in the media viewer.
+
 ## Publish
 
 Cloudflare Pages project `loom-voyage` tracks `main` through its GitHub integration. Each push to that branch runs `npm run build` at the repository root and publishes `dist/` to [loom.voyage](https://loom.voyage/). A local commit stays local until pushed. Preview builds for other branches are disabled.

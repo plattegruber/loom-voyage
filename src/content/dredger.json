@@ -1,0 +1,113 @@
+{
+  "id": "dredger",
+  "title": "Dredger",
+  "aliases": ["Dredgers"],
+  "category": "Work vessels",
+  "role": "Comet catcher",
+  "size": "21 m",
+  "summary": "A Dredger leaves Loom under five kilometres of silver. Coming home, the first thing you see is the ice. Then two pale jets appear on either side of it.",
+  "cover": {
+    "src": "/media/dredger/dredger.webp",
+    "alt": "Dredger 07 carries a blue-white fragment of comet ice between two articulated arms. Orange sail housings run the length of the hull."
+  },
+  "facts": [
+    { "key": "Crew", "value": "Uncrewed" },
+    { "key": "Stowed length", "value": "20.1 m" },
+    { "key": "Beam", "value": "15.05 m" },
+    { "key": "Sail span", "value": "5 km" },
+    { "key": "Catch", "value": "6–10 m" },
+    { "key": "Delivery", "value": "Argosy" }
+  ],
+  "sections": [
+    {
+      "heading": "Five kilometres of silver",
+      "kind": "film",
+      "poster": "/media/dredger/sail.webp",
+      "paragraphs": [
+        "Keep an eye on the orange panel with the boat’s name on it. That whole side of the ship opens. By the time the sails are out, the name, the panel and the rest of the Dredger have dwindled to a single point between two mirrors.",
+        "The film compresses the deployment into thirteen seconds."
+      ]
+    },
+    {
+      "heading": "Where the sails go",
+      "paragraphs": [
+        "A long drum sits inside each orange housing. Ten strips of reflective foil share the drum. Each strip folds across its width before it winds onto the reel. That fold is how a wing two hundred metres wide fits down the side of a tug.",
+        "The covers hinge down. A row of guides lifts the foil high enough to pass over the thruster pods. A narrow bar draws the folded strips out together. Watch the edges as the strips spread to their full width. A small change in the angle of one strip sends a flash of sunlight the length of it."
+      ],
+      "image": {
+        "src": "/media/dredger/rollers.webp",
+        "alt": "Both orange covers are down. Parallel strips of silver pass from the drums up over the guides, clear of the outboard pods."
+      },
+      "clip": {
+        "src": "/films/dredger-cutaway.mp4",
+        "label": "Watch the port reel open and rewind"
+      }
+    },
+    {
+      "heading": "Beam sailing",
+      "paragraphs": [
+        "A Dredger waits until it is clear of local traffic to spread its sails. Loom then aims a beam of light at the departing boat. As the mirrors send the light back towards the transmitter, the light pushes the boat away. The same mirrors serve as solar sails once the beam switches off.",
+        "Out at Jupiter, sunlight has about a twenty-seventh of its intensity near Earth. Even a square kilometre of perfect mirror, facing the Sun square on, would get barely a third of a newton of thrust. An uncrewed boat can use that gentle push for months. A beam from home gives it a much stronger start.",
+        "The beam is behind the boat on the way out. On the way home it would push against the haul. A small nuclear fission reactor aboard the Dredger supplies electricity to the drives that bring the ice back. They can run for long stretches on very little propellant. The glowing banks between the sail housings shed waste heat."
+      ],
+      "image": {
+        "src": "/media/dredger/sail.webp",
+        "alt": "Two long rectangular wings catch bands of silver light. The tug is barely visible at the centre of the five-kilometre span."
+      }
+    },
+    {
+      "heading": "Choosing the catch",
+      "paragraphs": [
+        "A Dredger has a choice of two fragments. One is close by, moving fast across its path. The other is a long way off, already swinging round towards the refinery. The second may be the cheaper catch.",
+        "A fragment ten metres across can weigh hundreds of tonnes. Every correction after capture has to move all that ice as well as the boat. A Dredger can spend years getting into position for a meeting that leaves very little work to do on the return trip.",
+        "It reels in the sails before the encounter. Short bursts from the outboard thrusters let it match the fragment’s drift and turn. The sensor heads sit far enough apart to keep looking ahead past a full load. The braking outlets point outwards. Those are the two pale jets you see coming home."
+      ],
+      "image": {
+        "src": "/media/dredger/top.webp",
+        "alt": "Viewed from above, the sensor heads and outward-canted braking outlets stand wider than the ice in the cradle."
+      }
+    },
+    {
+      "heading": "Holding on under braking",
+      "paragraphs": [
+        "The winch helps seat the ice against the two plates in front of the drum. When the drives push, the plates carry the load. When the boat brakes, the ice wants to keep going.",
+        "The arms close a pair of sliding shoes into hollows in the near half of the ice. A shoulder of ice ahead of each shoe takes the braking load. On the way back, frost collects around the fittings. The faces that have been working against the ice come home scraped bright."
+      ]
+    },
+    {
+      "heading": "Two hands on the ice",
+      "paragraphs": [
+        "Winter’s Tithe keeps a comet at her bow and feeds from it through a borehole. A Dredger has to give its catch away whole. That explains the curious short reach of the arms. They stop well before the middle of the rock.",
+        "At the Argosy intake, the refinery reaches in from the sides and grips the exposed half. A band of bare ice separates the two sets of fingers. For a moment, both machines hold the same rock.",
+        "The Skiff does much the same thing with a sealed letter. Ice makes a more awkward parcel. First the shoes slide out of their hollows. Then the elbows swing wide and the Dredger backs straight out. You can see daylight through the cradle."
+      ],
+      "image": {
+        "src": "/media/dredger/released.webp",
+        "alt": "The empty grapple opens away from the centreline, exposing the bright faces of its two shoes and the paired support plates."
+      }
+    },
+    {
+      "heading": "In the fuel queue",
+      "paragraphs": [
+        "The reactor can supply electricity for the whole voyage. The engines still need something to throw overboard. After delivery, the Dredger folds its fingers in and joins the local queue for propellant.",
+        "From astern, look for the two drive bells and the orange rails above them. On the starboard side, just ahead of the nearer bell, a small cover slides aside. The mark beside the socket turns with the shutoff."
+      ],
+      "image": {
+        "src": "/media/dredger/stowed.webp",
+        "alt": "Aft view of Dredger 07 with the grapple folded and the sliding orange cover open beside the starboard fuel socket."
+      }
+    }
+  ],
+  "plans": [],
+  "film": "/films/dredger.mp4",
+  "chapters": [
+    [0, "Departure"],
+    [18, "Covers"],
+    [62, "Guides"],
+    [90, "Pay out"],
+    [177, "Spread"],
+    [290, "Full span"]
+  ],
+  "thumbnail": "/media/dredger/thumb.webp",
+  "related": ["tithe", "skiff", "welder"]
+}

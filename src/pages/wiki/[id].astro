@@ -39,10 +39,11 @@ const mention=t=>terms.find(([term])=>term===t)?.[1];
           {s.paragraphs.map(p=><p>{p.split(match).map(t=>mention(t)?<a href={link(mention(t))}>{t}</a>:t)}</p>)}
           {s.image&&<a class="illustration" href={s.image.src} data-photo data-label={s.heading}><img src={s.image.src} loading="lazy" alt={s.image.alt}/><span class="expand"><Icon name="expand" size={16}/></span></a>}
           {s.kind==='film'&&<>
-            <video controls loop muted playsinline preload="none" poster={e.cover.src} src={e.film} aria-label={s.heading}></video>
+            <video controls loop muted playsinline preload="none" poster={s.poster || e.cover.src} src={e.film} aria-label={s.heading}></video>
             {e.chapters&&<div class="tabs">{e.chapters.map(([frame,name])=><button data-frame={frame}>{name}</button>)}</div>}
             {e.id==='thebe'&&<label class="reading">Excavation <input id="years" type="range" min="0" max="8" value="0"/><output id="cut">Year 0</output></label>}
           </>}
+          {s.clip&&<p><a class="film" data-film data-label={s.clip.label} href={s.clip.src}><span><Icon name="play" size={14}/></span>{s.clip.label}</a></p>}
           {s.kind==='fleet'&&<Register image={e.cover.src}/>}
           {s.kind==='reach'&&<Plates items={e.stages}/>}
         </section>)}
