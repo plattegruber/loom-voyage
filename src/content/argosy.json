@@ -47,6 +47,30 @@
       "poster": "/media/argosy/beam-shift.webp"
     },
     {
+      "heading": "Between arrivals",
+      "paragraphs": [
+        "It’s possible to spend a whole watch up on the Bow without seeing a boat. At this distance a change of course out in the dark looks like a small turn of the projector in front of you. The light from that turn may still be on its way when the watch changes."
+      ],
+      "image": {
+        "src": "/media/argosy/signal-watch.webp",
+        "alt": "A single projector turns in its gold mounting, with the bright ring of the aperture in close view."
+      },
+      "clip": {
+        "src": "/films/argosy-watch.mp4",
+        "label": "Watch Between Arrivals · 1 min"
+      }
+    },
+    {
+      "heading": "Across the bank",
+      "paragraphs": [
+        "From the end of the row you can tell which bearings have moved by the light on their edges. A stripe of sunlight slips off the gold. For a second you can see right through to the supporting ribs."
+      ],
+      "image": {
+        "src": "/media/argosy/signal-turn.webp",
+        "alt": "Seen along the Bow, rows of gold projectors turn from shadow into sunlight."
+      }
+    },
+    {
       "heading": "An eye in every hexagon",
       "paragraphs": [
         "The blue circle at the centre of each gold hexagon is the mouth of a laser projector. Follow one as the surrounding faces tilt. The aperture turns with the gold plate, on a bearing of its own.",

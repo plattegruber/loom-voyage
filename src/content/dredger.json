@@ -101,6 +101,16 @@
       }
     },
     {
+      "heading": "Coming home",
+      "paragraphs": [
+        "The first lights hold still against the stars. Then they begin to draw apart. The silver fleck on the left grows a bell and a long, thin trunk. A little farther on, the bright upright line resolves into the end of Argosy’s Bow."
+      ],
+      "image": {
+        "src": "/media/dredger/signal-inbound.webp",
+        "alt": "The Dredger’s orange housings frame the lights of the fleet above the limb of Jupiter."
+      }
+    },
+    {
       "heading": "The long burn home",
       "paragraphs": ["Once the ice is aboard, the Dredger wants a push it can point wherever it likes. A fission reactor supplies electricity. The electric drives spend it accelerating propellant out through the two main bells. The glowing banks between the orange housings carry heat away. The mirrors can stay safely on the reels.", "The long burn and the last few metres of the approach are different jobs. Look for seven pairs of outlets on 07. The main pair pushes it forward. The braking pair fires wide of the catch. The little jets on the pods trim the approach. Look just ahead of the main bells for the last pair, one above the hull and one below. A short puff at the stern keeps the nose from tipping under braking."],
       "image": {"src": "/media/dredger/07-engines.webp", "alt": "Dredger 07 from astern, showing the two main drive bells and the heat radiators between the sail housings."},
@@ -151,6 +161,20 @@
       "image": {
         "src": "/media/dredger/07-socket.webp",
         "alt": "Dredger 07’s fuel cover has slid aside to expose a recessed circular fitting and the green shutoff indicator."
+      }
+    },
+    {
+      "heading": "From Post 02",
+      "paragraphs": [
+        "Stay on the quay after a Dredger leaves and you’ll lose it for a moment. Look just above the berth marker. A short line appears, grows a wing at either end and takes on the colours of Jupiter. The boat is still there, in the tiny break between the two reflections."
+      ],
+      "image": {
+        "src": "/media/dredger/signal-outbound.webp",
+        "alt": "The sail stretches across the sky beyond the number 02 marker on Argosy’s quay."
+      },
+      "clip": {
+        "src": "/films/argosy-watch.mp4",
+        "label": "Watch Between Arrivals · 1 min"
       }
     }
   ],

@@ -2,11 +2,17 @@
 import Layout from '../components/Layout.astro';
 import {entries} from '../wiki.js';
 import Card from '../components/Card.astro';
-const films=entries.filter(e=>e.film);
+const feature = {
+  id:'argosy', title:'Between Arrivals', film:'/films/argosy-watch.mp4',
+  category:'Short film', role:'Argosy', size:'1 min',
+  cover:{src:'/media/inspector/signal-three.webp',alt:'Three Inspectors crossing the gold arch of Argosy.'},
+  summary:'A Dredger sights home. Three Inspectors cross a hot seam. At Post 02, five kilometres of silver unfold in the distance.'
+};
+const films=[feature,...entries.filter(e=>e.film)];
 ---
 <Layout title="Films">
   <div class="wrap library"><div class="kicker mono">The Jovian fleet</div>
-    <div class="heading"><h1>Films</h1><span class="mono">{films.length} motion studies</span></div>
+    <div class="heading"><h1>Films</h1><span class="mono">{films.length} films</span></div>
     <div class="cards">{films.map(e=><Card entry={e} film/>)}</div>
   </div>
 </Layout>

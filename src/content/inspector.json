@@ -53,6 +53,30 @@
         "src": "/media/inspector/contact.webp",
         "alt": "The API insert reaches the joint from the rim of the disc."
       }
+    },
+    {
+      "heading": "Three passes over one seam",
+      "paragraphs": [
+        "The joint is still hot when the first Inspector comes across. Its two companions follow round the far side, looking back along the weld. A lip that hides in the glare from one direction throws a thin shadow from the other."
+      ],
+      "image": {
+        "src": "/media/inspector/signal-three.webp",
+        "alt": "Three Inspectors bank over a newly joined panel with the gold arch of Argosy behind them."
+      },
+      "clip": {
+        "src": "/films/argosy-watch.mp4",
+        "label": "Watch Between Arrivals · 1 min"
+      }
+    },
+    {
+      "heading": "A planet in the glass",
+      "paragraphs": [
+        "Watch the bands of Jupiter slide across the glass. They give away the tilt of the whole disc. Underneath them the blades are moving too, trimming the opening as the lens passes over the bright metal."
+      ],
+      "image": {
+        "src": "/media/inspector/signal-iris.webp",
+        "alt": "Jupiter is reflected across the upper rim of the Inspector’s lens above the open iris."
+      }
     }
   ],
   "plans": [
