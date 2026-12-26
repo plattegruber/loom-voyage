@@ -12,7 +12,7 @@ const sections=e.sections.map(s=>[anchor(s),s.heading]);
 if(e.plans.length)sections.push(['views','Orthographic views']);
 if(e.original)sections.push(['compare','Compare revisions']);
 const terms=entries.filter(x=>x.id!==e.id).flatMap(x=>[x.title,...(x.aliases||[])].map(t=>[t,x]));
-const match=new RegExp('('+terms.map(([t])=>t).sort((a,b)=>b.length-a.length).join('|')+')','gu');
+const match=new RegExp('(?<![\\p{L}\\p{N}])('+terms.map(([t])=>RegExp.escape(t)).sort((a,b)=>b.length-a.length).join('|')+')(?![\\p{L}\\p{N}])','gu');
 const mention=t=>terms.find(([term])=>term===t)?.[1];
 ---
 <Layout title={e.title} description={e.summary} image={e.cover.src}>

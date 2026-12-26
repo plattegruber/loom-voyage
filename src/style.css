@@ -36,9 +36,9 @@ kbd{margin-left:auto;font-size:11px;border:1px solid #383c45;border-radius:4px;w
 .shuffle{color:#c4c8d1}
 .hero{position:relative;background:#06080c;border-bottom:1px solid var(--line)}
 .slide{overflow:hidden;position:relative;isolation:isolate}
-.backdrop{position:absolute;right:0;top:0;width:69%;height:100%;object-fit:cover;object-position:50% 43%;z-index:-3}
+.backdrop{position:absolute;right:0;top:0;width:64%;height:100%;object-fit:cover;object-position:50% 15%;z-index:-3}
 .slide:before,.slide:after{content:"";inset:0;position:absolute;z-index:-2;pointer-events:none}
-.slide:before{background:linear-gradient(90deg,#07090c 0%,#07090c 31%,rgba(7,9,12,.92) 34%,rgba(7,9,12,.61) 42%,transparent 54%),linear-gradient(0deg,rgba(6,8,12,.90),transparent 26%)}
+.slide:before{background:linear-gradient(90deg,#07090c 36%,rgba(7,9,12,.76) 42%,transparent 56%),linear-gradient(0deg,rgba(6,8,12,.90),transparent 26%)}
 .slide:after{background:url('/stars.svg') repeat;opacity:.52;mask-image:linear-gradient(90deg,black,transparent 53%)}
 .slide .wrap{min-height:clamp(445px,36vw,650px);display:flex;align-items:center}
 .intro{padding:62px 0;width:46%}
@@ -73,6 +73,7 @@ button[aria-pressed=true]:not(.mode button),.filters button:hover,.tabs button:h
 .poster,.mainArt,.illustration{display:block;position:relative;overflow:hidden;border-radius:7px;background:#050608;isolation:isolate}
 .poster:after,.mainArt:after,.illustration:after{content:'';position:absolute;inset:0;border:1px solid #ffffff18;border-radius:inherit;pointer-events:none}
 .poster img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;transition:transform .45s ease}
+.card[data-group="Primary ships"] .poster img{aspect-ratio:2.25}
 .card:hover img,figure .poster:hover img{transform:scale(1.035)}
 .info{padding-top:18px}
 .info .mono{justify-content:space-between;color:var(--gold);font-size:11px;letter-spacing:.12em;gap:10px}
@@ -178,7 +179,7 @@ aside a:last-child{display:flex;gap:6px;align-items:center;color:var(--gold);mar
   .intro p{font-size:15px}
   .actions{gap:16px;font-size:13px}
   .button{padding:11px 15px;gap:10px}
-  .backdrop{width:75%;right:-10%}
+  .backdrop{width:75%;right:-10%;object-position:50% 43%}
   .slide:before{background:linear-gradient(90deg,#07090c 35%,#07090ca8 48%,transparent 63%),linear-gradient(0deg,#06080cdc,transparent 25%)}
   .reader{grid-template-columns:minmax(0,1fr);gap:28px;padding-top:28px}
   aside{position:static;display:flex;flex-wrap:wrap;padding:0;border:0;gap:6px 16px}
