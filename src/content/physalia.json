@@ -1,0 +1,162 @@
+{
+  "id": "physalia",
+  "title": "Physalia",
+  "category": "Motherships",
+  "role": "Mothership",
+  "size": "4 km",
+  "summary": "Two hundred thousand people live under four kilometres of glass. To see who’s away, count the lights trailing below the city.",
+  "cover": {
+    "src": "/media/physalia/physalia.webp",
+    "alt": "Violet glass and a pink crest above Jupiter. A small ship approaches the tethered city."
+  },
+  "facts": [
+    {
+      "key": "Float length",
+      "value": "4 km"
+    },
+    {
+      "key": "Population",
+      "value": "≈ 200,000"
+    },
+    {
+      "key": "Shell panels",
+      "value": "40,320"
+    },
+    {
+      "key": "Long tethers",
+      "value": "40"
+    },
+    {
+      "key": "Full drop",
+      "value": "14.27 km"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Born under glass",
+      "paragraphs": [
+        "Before there was a fleet, there was a greenhouse. The people who planned the forge and the shipyards could look up through its roof and see the places where they would go.",
+        "Most of the people aboard the capital ships were born here. Through the violet glass they could watch the lights of the city come on in the daytime. A few patches of sky are always black. The crews who made those repairs used the panes they had."
+      ],
+      "image": {
+        "src": "/media/physalia/aurora.webp",
+        "alt": "The gold core shines between towers and inhabited decks. Two rectangular patches interrupt the glass."
+      }
+    },
+    {
+      "heading": "The fleet comes to her",
+      "paragraphs": [
+        "The Physalia has no engines and no bow. Hard acceleration would break the glass. She rolls a little in the current, and her long conductors follow a moment later."
+      ],
+      "kind": "film"
+    },
+    {
+      "heading": "A sail for heat",
+      "paragraphs": [
+        "The pink membrane carries waste heat out of the city. Its highest spar rises 339 metres above the glass. The crests lift in succession while the metal ribs beneath them hold their shape.",
+        "Inside, the gold light brightens and fades. At the centre of the old greenhouse lives the mind that directs the fleet."
+      ],
+      "image": {
+        "src": "/media/physalia/crest.webp",
+        "alt": "Pink and crimson folds of membrane billow between fine spars along the ridge."
+      }
+    },
+    {
+      "heading": "Down in the roots",
+      "paragraphs": [
+        "Workshops, reactors, docks and crew blocks hang from the underside. Each generation fitted its own pipes and walkways around the ones already there. The oldest joints have disappeared behind newer rooms.",
+        "People in the float rarely visit the roots. People in the roots can name every system keeping the glass intact."
+      ],
+      "image": {
+        "src": "/media/physalia/roots.webp",
+        "alt": "Hanging blocks carry occupied windows, service gantries, traffic lights and tightly coiled pink cables."
+      }
+    },
+    {
+      "heading": "Who’s out tonight?",
+      "paragraphs": [
+        "Each long tether belongs to one capital ship. While the ship is away, signals run up the line. When it comes home, the line goes dark."
+      ],
+      "kind": "fleet"
+    },
+    {
+      "heading": "What holds the city up",
+      "paragraphs": [
+        "As the tethers sweep through Jupiter’s magnetic field, they supply the city with power. The crews use that power to sustain a magnetic bubble around the float. Without it, radiation would pass straight through the glass.",
+        "A returning ship darkens its signal. The cable keeps working."
+      ],
+      "image": {
+        "src": "/media/physalia/induction.webp",
+        "alt": "Cyan terminals and violet nodes on dozens of fine conducting lines, trailing off across Jupiter’s limb."
+      }
+    },
+    {
+      "heading": "How a line comes home",
+      "paragraphs": [
+        "Follow cassette EV-204 through the mouth of a receiving tower. In the last two views the near wall is cut away."
+      ],
+      "kind": "reach"
+    },
+    {
+      "heading": "Looking along the float",
+      "paragraphs": [
+        "Everything else we’ve built is here to protect her, supply her, or one day replace her."
+      ],
+      "image": {
+        "src": "/media/physalia/spindle.webp",
+        "alt": "An end-on view of the pale ribs converging around the city."
+      }
+    }
+  ],
+  "plans": [
+    {
+      "label": "Side",
+      "alt": "Physalia · Side",
+      "src": "/media/physalia/side-ortho.webp"
+    },
+    {
+      "label": "Top",
+      "alt": "Physalia · Top",
+      "src": "/media/physalia/top-ortho.webp"
+    },
+    {
+      "label": "End",
+      "alt": "Physalia · End",
+      "src": "/media/physalia/end-ortho.webp"
+    },
+    {
+      "label": "Full drop",
+      "alt": "Physalia · Full drop",
+      "src": "/media/physalia/reach-ortho.webp"
+    }
+  ],
+  "film": "/films/physalia.mp4",
+  "stages": [
+    {
+      "label": "Capture",
+      "src": "/media/physalia/contact.webp",
+      "alt": "Two jaws close on the upper lugs. The wrist keeps the case centred as the cable takes the load."
+    },
+    {
+      "label": "Entry",
+      "src": "/media/physalia/intake.webp",
+      "alt": "The two halves of the collar draw apart. The gripper and the case pass through the same opening."
+    },
+    {
+      "label": "Transfer",
+      "src": "/media/physalia/transfer.webp",
+      "alt": "At 34 metres inside the tower, the cradle takes the weight. Only then do the jaws open."
+    },
+    {
+      "label": "Stowage",
+      "src": "/media/physalia/stowed.webp",
+      "alt": "The cradle carries EV-204 sideways into the storage bay. The wrist has a clear path back out."
+    }
+  ],
+  "thumbnail": "/media/physalia/thumb.webp",
+  "related": [
+    "lantern",
+    "skiff",
+    "collimator"
+  ]
+}

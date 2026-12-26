@@ -1,0 +1,138 @@
+{
+  "id": "collimator",
+  "title": "Ashgrove Collimator",
+  "category": "Megastructures",
+  "role": "Stellar forge",
+  "size": "100 km",
+  "summary": "Five rings are working. At the throat of the unfinished horn, the forge crews kindle the fleet’s captive stars.",
+  "cover": {
+    "src": "/media/collimator/ashgrove.webp",
+    "alt": "The forge and its concentric rings across the face of Jupiter."
+  },
+  "facts": [
+    {
+      "key": "Axial span",
+      "value": "100 km"
+    },
+    {
+      "key": "Throat",
+      "value": "9 km"
+    },
+    {
+      "key": "Mouth",
+      "value": "60 km"
+    },
+    {
+      "key": "Rings online",
+      "value": "5 of 8"
+    },
+    {
+      "key": "Active forges",
+      "value": "1"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Where a star begins",
+      "paragraphs": [
+        "Every Lantern-class ship carries the name Ashgrove. Every sun in its cage was kindled here.",
+        "Io’s volcanoes feed a belt of charged gas around Jupiter. The Collimator flies mouth first through that belt. Each magnetic ring squeezes the stream into a narrower column until the gas at the throat runs hot enough to ignite."
+      ],
+      "image": {
+        "src": "/media/collimator/mouth.webp",
+        "alt": "Looking inward through the concentric apertures at the forge."
+      }
+    },
+    {
+      "heading": "A working lifetime",
+      "paragraphs": [],
+      "kind": "film"
+    },
+    {
+      "heading": "Old town",
+      "paragraphs": [
+        "Shipwrights, pilots and forge crews live in the six-kilometre station. From its docks they can see the newer districts strung around the inner faces of the finished rings. Each district opened on the day its ring closed.",
+        "A ship can wait years for a star. There is only one forge, and whoever holds it decides the order of departure."
+      ],
+      "image": {
+        "src": "/media/collimator/old-town.webp",
+        "alt": "The docks and spires of the station beside the forge star."
+      }
+    },
+    {
+      "heading": "At the open ends",
+      "paragraphs": [
+        "When the lattice advances, the builders take their camps with them. The welders work ahead of the plating crews. Beyond the last strut, a cable marks the circle that the eighth ring will someday follow.",
+        "Out here, people say the station has made the old town crews soft.",
+        "Nobody alive saw the first ring close. Nobody alive expects to see the last."
+      ],
+      "image": {
+        "src": "/media/collimator/growth-front.webp",
+        "alt": "Welding craft at the open lattice and the pilot cable."
+      }
+    },
+    {
+      "heading": "The last circuit",
+      "paragraphs": [
+        "Each closure widens the catch and shortens the time needed to kindle a sun. What once took decades will take years."
+      ],
+      "image": {
+        "src": "/media/collimator/kindling.webp",
+        "alt": "A projection of all eight rings closed."
+      }
+    },
+    {
+      "heading": "A Lantern leaves the shipyard",
+      "paragraphs": [],
+      "image": {
+        "src": "/media/collimator/lantern.webp",
+        "alt": "A Lantern-class vessel leaving the throat with its own captive sun."
+      }
+    }
+  ],
+  "plans": [
+    {
+      "label": "Side",
+      "alt": "Ashgrove Collimator · Side",
+      "src": "/media/collimator/profile-ortho.webp"
+    },
+    {
+      "label": "Mouth",
+      "alt": "Ashgrove Collimator · Mouth",
+      "src": "/media/collimator/mouth-ortho.webp"
+    }
+  ],
+  "film": "/films/collimator.mp4",
+  "chapters": [
+    [
+      0,
+      "Approach"
+    ],
+    [
+      132,
+      "Forge"
+    ],
+    [
+      170,
+      "Launch"
+    ],
+    [
+      216,
+      "Welding"
+    ],
+    [
+      312,
+      "Mouth"
+    ],
+    [
+      384,
+      "Closure"
+    ]
+  ],
+  "thumbnail": "/media/collimator/thumb.webp",
+  "related": [
+    "lantern",
+    "thebe",
+    "welder"
+  ]
+}

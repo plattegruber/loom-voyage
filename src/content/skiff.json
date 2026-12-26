@@ -1,0 +1,106 @@
+{
+  "id": "skiff",
+  "title": "Skiff",
+  "category": "Couriers & crew",
+  "role": "Mail courier",
+  "size": "14 m",
+  "summary": "The Skiff brings a single sealed message to Physalia. For half a second the ship and the mail lock both hold it.",
+  "cover": {
+    "src": "/media/skiff/skiff.webp",
+    "alt": "A red cage surrounds the ivory dispatch cylinder at the root of a long solar fin."
+  },
+  "facts": [
+    {
+      "key": "Length",
+      "value": "14 m"
+    },
+    {
+      "key": "Stowed width",
+      "value": "2.739 m"
+    },
+    {
+      "key": "Stowed height",
+      "value": "2.961 m"
+    },
+    {
+      "key": "Pod length",
+      "value": "2 m"
+    },
+    {
+      "key": "Pod diameter",
+      "value": "1.2 m"
+    },
+    {
+      "key": "Open width",
+      "value": "4.218 m"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "The transfer",
+      "paragraphs": [
+        "Watch the two gold catches. They wait until the overhead jaws grip the cylinder, then swing out to clear the lift. The test fixture returns the same pod and waits for both catches to close before letting go."
+      ],
+      "kind": "film"
+    },
+    {
+      "heading": "Two shafts, four fingers",
+      "paragraphs": [
+        "Each shaft turns a pair of fingers through 74 degrees. They grip the end rings, leaving the centre of the cylinder free for the station’s jaws."
+      ],
+      "image": {
+        "src": "/media/skiff/bearing.webp",
+        "alt": "A gold catch sits on the transverse section of the bearing assembly."
+      }
+    },
+    {
+      "heading": "Clear to lift",
+      "paragraphs": [
+        "The two red side beams run outside a 2.2 m opening. With the catches open, the entire three-metre transfer window above the saddle is clear."
+      ],
+      "image": {
+        "src": "/media/skiff/empty.webp",
+        "alt": "The open catches reveal the empty lower seat."
+      }
+    },
+    {
+      "heading": "Eight panels astern",
+      "paragraphs": [
+        "The figure beside the solar fin stands 1.882 m in boots. The dispatch cylinder is a little longer than the astronaut is tall."
+      ],
+      "image": {
+        "src": "/media/skiff/alongside.webp",
+        "alt": "The suited astronaut floats alongside the Skiff above Jupiter."
+      }
+    }
+  ],
+  "plans": [
+    {
+      "src": "/media/skiff/port.webp",
+      "alt": "The Skiff · Port profile",
+      "label": "Port profile"
+    },
+    {
+      "src": "/media/skiff/plan.webp",
+      "alt": "The Skiff · Dorsal plan",
+      "label": "Dorsal plan"
+    },
+    {
+      "src": "/media/skiff/fore.webp",
+      "alt": "The Skiff · Forward",
+      "label": "Forward"
+    },
+    {
+      "src": "/media/skiff/aft.webp",
+      "alt": "The Skiff · Aft",
+      "label": "Aft"
+    }
+  ],
+  "film": "/films/skiff.mp4",
+  "thumbnail": "/media/skiff/thumb.webp",
+  "related": [
+    "physalia",
+    "astronaut",
+    "skate"
+  ]
+}

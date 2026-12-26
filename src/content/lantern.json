@@ -1,0 +1,60 @@
+{
+  "id": "lantern",
+  "title": "Lantern of Ashgrove",
+  "category": "Primary ships",
+  "role": "Capital ship",
+  "size": "1.6 km",
+  "summary": "The sun between her blades was kindled at the Ashgrove Collimator.",
+  "cover": {
+    "src": "/media/lantern/lantern.webp",
+    "alt": "Lantern’s two blades and captive sun above a gas giant."
+  },
+  "facts": [
+    {
+      "key": "Class",
+      "value": "Capital ship"
+    },
+    {
+      "key": "Length",
+      "value": "1.6 km"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "The captive sun",
+      "paragraphs": [
+        "Between the two armoured blades, interlocking rings hold a star. Every Lantern-class ship carries the name of the place where its sun was kindled, the Ashgrove Collimator."
+      ],
+      "image": {
+        "src": "/media/lantern/captive-sun.webp",
+        "alt": "Interlocking rings hold a star between Lantern’s armoured blades."
+      }
+    },
+    {
+      "heading": "Nine engines",
+      "paragraphs": [
+        "Behind the habitat ring, red radiator sails frame nine blue-white engine throats."
+      ],
+      "image": {
+        "src": "/media/lantern/nine-engines.webp",
+        "alt": "Nine blue-white engine throats framed by Lantern’s red radiator sails."
+      }
+    },
+    {
+      "heading": "In motion",
+      "paragraphs": [],
+      "kind": "film"
+    }
+  ],
+  "plans": [],
+  "film": "/films/lantern.mp4",
+  "thumbnail": "/media/lantern/thumb.webp",
+  "related": [
+    "collimator",
+    "carillon",
+    "physalia"
+  ],
+  "aliases": [
+    "Lantern"
+  ]
+}

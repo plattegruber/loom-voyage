@@ -1,0 +1,91 @@
+{
+  "id": "astronaut",
+  "title": "EVA 07",
+  "category": "Couriers & crew",
+  "role": "Suited astronaut",
+  "size": "1.882 m",
+  "summary": "An astronaut reaches out above Jupiter. The shoulder turns first. Then the fingers close, one joint at a time.",
+  "cover": {
+    "src": "/media/astronaut/astronaut.webp",
+    "alt": "A suited astronaut with a reflective gold visor above Jupiter."
+  },
+  "facts": [
+    {
+      "key": "Suited height",
+      "value": "1.882 m"
+    },
+    {
+      "key": "Skeleton",
+      "value": "52 bones"
+    },
+    {
+      "key": "Gloves",
+      "value": "30 joints"
+    },
+    {
+      "key": "Suit parts",
+      "value": "104"
+    },
+    {
+      "key": "Motion study",
+      "value": "144 frames"
+    },
+    {
+      "key": "Rest pose",
+      "value": "A pose"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "The right glove",
+      "paragraphs": [
+        "At frame 72 the right hand faces out, palm open. By frame 95 the fingers have curled and the helmet has turned. The hand opens again at frame 114 before the figure settles back into the starting pose."
+      ],
+      "kind": "film"
+    },
+    {
+      "heading": "A moving horizon",
+      "paragraphs": [
+        "Jupiter bends across the gold coating as the wearer turns. A pressure bearing carries the helmet above the collar. The worklights follow the head."
+      ],
+      "image": {
+        "src": "/media/astronaut/visor.webp",
+        "alt": "A close view of the gold visor and helmet fittings."
+      }
+    },
+    {
+      "heading": "Beside the mail cage",
+      "paragraphs": [
+        "The Skiff’s two-metre pod sits within arm’s reach of the cage edge. This view brings the two models together at their original scale. Each has its own master."
+      ],
+      "image": {
+        "src": "/media/astronaut/scale.webp",
+        "alt": "An astronaut floats beside the loaded cage of the Skiff."
+      }
+    }
+  ],
+  "plans": [
+    {
+      "src": "/media/astronaut/rest.webp",
+      "alt": "EVA 07 · Neutral A pose",
+      "label": "Neutral A pose"
+    },
+    {
+      "src": "/media/astronaut/pose.webp",
+      "alt": "EVA 07 · Reach",
+      "label": "Reach"
+    },
+    {
+      "src": "/media/astronaut/rear.webp",
+      "alt": "EVA 07 · Life support",
+      "label": "Life support"
+    }
+  ],
+  "film": "/films/astronaut.mp4",
+  "thumbnail": "/media/astronaut/thumb.webp",
+  "related": [
+    "skiff",
+    "physalia",
+    "welder"
+  ]
+}

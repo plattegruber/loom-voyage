@@ -1,7 +1,68 @@
 ---
-const films = [{"title":"EVA 07","film":"/films/astronaut.mp4","summary":"An astronaut reaches out above Jupiter. The shoulder turns first. Then the fingers close, one joint at a time."},{"title":"Carillon","film":"/films/carillon.mp4","summary":"Sixteen districts share the shelter of a single curved shield."},{"title":"Ashgrove Collimator","film":"/films/collimator.mp4","summary":"Five rings are working. At the throat of the unfinished horn, the forge crews kindle the fleet’s captive stars."},{"title":"Inspector","film":"/films/inspector.mp4","summary":"Five lenses turn towards the joint. Four bank away. The fifth moves sideways and drives a pin into the seam."},{"title":"Lantern of Ashgrove","film":"/films/lantern.mp4","summary":"The sun between her blades was kindled at the Ashgrove Collimator."},{"title":"Physalia","film":"/films/physalia.mp4","summary":"Two hundred thousand people live under four kilometres of glass. To see who’s away, count the lights trailing below the city."},{"title":"Skiff","film":"/films/skiff.mp4","summary":"The Skiff brings a single sealed message to Physalia. For half a second the ship and the mail lock both hold it."},{"title":"Test Sled","film":"/films/test-sled.mp4","summary":"Watch the red shoes under the carriage. When they grip the rails, the crew knows where to bring the torch."},{"title":"Thebe Unbound","film":"/films/thebe.mp4","summary":"People have lived in the bow for a century. Behind them, quarry crews are still carving the ship out of a moon."},{"title":"Winter’s Tithe","film":"/films/tithe.mp4","summary":"The comet takes the impacts. A borehole in the ice feeds the ship behind it."}];
+import Layout from '../components/Layout.astro';
+import Icon from '../components/Icon.astro';
+import Card from '../components/Card.astro';
+import {entries,groups,get,link,number} from '../wiki.js';
+const features=['physalia','collimator','thebe','astronaut'].map(get);
 ---
-<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>Loom · The Jovian fleet</title><link rel="icon" href="/mark.svg"/></head>
-<body><header><img src="/mark.svg" width="44" alt=""/> LOOM</header><h1>The Jovian fleet</h1>
-<main>{films.map(f=><article><video controls playsinline loop preload="metadata" src={f.film+'#t=0.1'} aria-label={f.title}></video><h2>{f.title}</h2><p>{f.summary}</p></article>)}</main></body></html>
-<style>body{background:#0b0d10;color:#fff9ee;width:90%;max-width:1400px;margin:40px auto}header{display:flex;gap:16px;align-items:center;font:600 24px system-ui;letter-spacing:6px}h1{font:normal clamp(48px,6vw,90px) Georgia}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));gap:40px}h2{font:normal 32px Georgia;margin-bottom:10px}video{width:100%;aspect-ratio:16/9;background:black}p{color:#bbb;font:16px/1.6 system-ui}</style>
+<Layout title="The Jovian fleet">
+  <section class="hero" aria-label="Featured entries" aria-roledescription="carousel">
+    <div aria-live="polite">
+      {features.map((e,i)=><div class="slide" hidden={i>0}>
+        <img class="backdrop" src={e.cover.src} alt={e.cover.alt} loading={i?'lazy':'eager'} fetchpriority={i?'low':'high'}/>
+        <div class="wrap"><div class="intro">
+          <div class="mono kicker">Featured entry <b> / </b> {e.role}</div>
+          <h1 class:list={{long:e.title.length>12}}>{e.id==='physalia'?<>The <em>Physalia</em></>:e.title}</h1>
+          <p>{e.summary}</p>
+          <div class="actions"><a class="button" href={link(e)}>Read entry <Icon name="arrow" size={18}/></a>
+          <a class="film" data-film data-label={e.title} href={e.film}><span><Icon name="play" size={14}/></span>Watch film</a></div>
+        </div></div>
+      </div>)}
+    </div>
+    <div class="wrap switcher">
+      <div class="pager"><span class="mono"><b>01</b> / {number(features.length)}</span>
+        <button aria-label="Previous featured entry"><Icon name="left" size={16}/></button>
+        <button aria-label="Next featured entry"><Icon name="right" size={16}/></button>
+      </div>
+    </div>
+  </section>
+  <section id="fleet" class="wrap">
+    <div class="heading"><h2>Fleet index</h2><span class="mono" id="quantity" aria-live="polite">{entries.length} entries</span>
+      <div class="mode"><button aria-pressed="true" title="Grid view" aria-label="Grid view"><Icon name="grid" size={17}/></button><button aria-pressed="false" title="List view" aria-label="List view"><Icon name="list" size={18}/></button></div>
+    </div>
+    <div class="filters" role="group" aria-label="Category">
+      {['All',...groups].map((name,i)=><button aria-pressed={i===0?'true':'false'}>{name}</button>)}
+    </div>
+    <div class="cards">{entries.map(e=><Card entry={e}/>)}</div>
+  </section>
+</Layout>
+<script>
+  const slides=[...document.querySelectorAll<HTMLElement>('.slide')];
+  let index=0;
+  document.querySelectorAll<HTMLButtonElement>('.pager button').forEach((b,i)=>b.onclick=()=>{
+    index=(index+(i?1:-1)+slides.length)%slides.length;
+    slides.forEach((s,j)=>s.hidden=index!==j);
+    document.querySelector('.pager b')!.textContent=String(index+1).padStart(2,'0');
+  });
+  const cards=[...document.querySelectorAll<HTMLElement>('.card')];
+  const filters=[...document.querySelectorAll<HTMLButtonElement>('.filters button')];
+  function filter(i:number){
+    filters.forEach((b,j)=>b.setAttribute('aria-pressed',String(j===i)));
+    cards.forEach(c=>c.hidden=i!==0&&c.dataset.group!==filters[i].textContent);
+    const count=cards.filter(c=>!c.hidden).length;
+    document.querySelector('#quantity')!.textContent=count+(count===1?' entry':' entries');
+  }
+  filters.forEach((b,i)=>b.onclick=()=>filter(i));
+  const modes=document.querySelectorAll<HTMLButtonElement>('.mode button');
+  modes.forEach((b,i)=>b.onclick=()=>{
+    modes.forEach((el,j)=>el.setAttribute('aria-pressed',String(i===j)));
+    document.querySelector('.cards')!.classList.toggle('list',i===1);
+  });
+  document.querySelectorAll('a[href="/#fleet"]').forEach(a=>a.addEventListener('click',()=>filter(0)));
+  function activeNav(){
+    const links=document.querySelectorAll('.header nav a');
+    links[0].removeAttribute('aria-current');links[1].removeAttribute('aria-current');
+    links[location.hash==='#fleet'?1:0].setAttribute('aria-current','page');
+  }
+  window.addEventListener('hashchange',activeNav); activeNav();
+</script>

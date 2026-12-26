@@ -1,0 +1,15 @@
+---
+const {name,size=20}=Astro.props;
+const icons={
+ search:'M21 21l-5.2-5.2M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0',
+ arrow:'M3 12h17m-7-7 7 7-7 7', up:'M6 18 18 6M6 6h12v12',
+ left:'m15 5-7 7 7 7', right:'m9 5 7 7-7 7',
+ play:'M8 5v14l11-7Z', close:'M5 5l14 14M19 5 5 19',
+ grid:'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',
+ list:'M8 5h13M8 12h13M8 19h13M3 5h1M3 12h1M3 19h1',
+ shuffle:'M3 6h2c6 0 8 12 14 12h2m-3-3 3 3-3 3M3 18h2c2 0 4-2 5-4m4-5c2-2 3-3 5-3h2m-3-3 3 3-3 3',
+ expand:'M3 9V3h6M15 3h6v6M21 15v6h-6M9 21H3v-6',
+ download:'M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5',
+};
+---
+<svg width={size} height={size} viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" fill={name==='play'?'currentColor':'none'}><path d={icons[name]} /></svg>

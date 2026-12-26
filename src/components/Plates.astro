@@ -1,0 +1,20 @@
+---
+const {items}=Astro.props;
+---
+<div class="plates">
+  <div class="tabs">{items.map((x,i)=><button aria-pressed={i===0?'true':'false'}>{x.label}</button>)}</div>
+  {items.map((x,i)=><figure hidden={i>0}>
+    <a href={x.src} data-photo data-label={x.label}><img loading="lazy" src={x.src} alt={x.alt}/></a>
+    <figcaption>{x.alt}<a download href={x.src}>Download ↓</a></figcaption>
+  </figure>)}
+</div>
+<script>
+for(const set of document.querySelectorAll('.plates')){
+  const buttons=set.querySelectorAll('button');
+  const plates=set.querySelectorAll('figure');
+  buttons.forEach((b,i)=>b.onclick=()=>{
+    buttons.forEach((a,j)=>a.setAttribute('aria-pressed',String(i===j)));
+    plates.forEach((f,j)=>f.hidden=i!==j);
+  });
+}
+</script>

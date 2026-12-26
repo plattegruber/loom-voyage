@@ -1,0 +1,67 @@
+{
+  "id": "carillon",
+  "title": "Carillon",
+  "category": "Primary ships",
+  "role": "Capital ship",
+  "size": "1.6 km",
+  "summary": "Sixteen districts share the shelter of a single curved shield.",
+  "cover": {
+    "src": "/media/carillon/carillon.webp",
+    "alt": "The broad shield at the front of the green ship Carillon."
+  },
+  "facts": [
+    {
+      "key": "Class",
+      "value": "Capital ship"
+    },
+    {
+      "key": "Length",
+      "value": "1.6 km"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "The sixteen districts",
+      "paragraphs": [
+        "Windows and bridges mark the sixteen districts above the green canopy. From ahead, the great shield hides the city."
+      ],
+      "image": {
+        "src": "/media/carillon/sixteen-districts.webp",
+        "alt": "Lit windows and bridges of the districts above Carillon’s green canopy."
+      }
+    },
+    {
+      "heading": "Drive cluster",
+      "paragraphs": [
+        "Seen from astern, a fan of suspension cables leads the eye back to the blue-white engines."
+      ],
+      "image": {
+        "src": "/media/carillon/carillon-drive.webp",
+        "alt": "The blue-white engines and fan of suspension cables seen from astern."
+      }
+    },
+    {
+      "heading": "Whipple shield",
+      "paragraphs": [
+        "A single curve of forward armour shelters all sixteen districts."
+      ],
+      "image": {
+        "src": "/media/carillon/whipple-shield.webp",
+        "alt": "Sunlight on the forward armour of Carillon’s curved shield."
+      }
+    },
+    {
+      "heading": "In motion",
+      "paragraphs": [],
+      "kind": "film"
+    }
+  ],
+  "plans": [],
+  "film": "/films/carillon.mp4",
+  "thumbnail": "/media/carillon/thumb.webp",
+  "related": [
+    "lantern",
+    "tithe",
+    "physalia"
+  ]
+}

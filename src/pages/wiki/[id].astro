@@ -1,0 +1,88 @@
+---
+import Layout from '../../components/Layout.astro';
+import Icon from '../../components/Icon.astro';
+import Register from '../../components/Register.astro';
+import Plates from '../../components/Plates.astro';
+import Card from '../../components/Card.astro';
+import {anchor,entries,get,link} from '../../wiki.js';
+export function getStaticPaths(){return entries.map(entry=>({params:{id:entry.id},props:{entry}}))}
+const {entry:e}=Astro.props;
+const related=e.related.map(get);
+const sections=e.sections.map(s=>[anchor(s),s.heading]);
+if(e.plans.length)sections.push(['views','Orthographic views']);
+if(e.original)sections.push(['compare','Compare revisions']);
+const terms=entries.filter(x=>x.id!==e.id).flatMap(x=>[x.title,...(x.aliases||[])].map(t=>[t,x]));
+const match=new RegExp('('+terms.map(([t])=>t).sort((a,b)=>b.length-a.length).join('|')+')','gu');
+const mention=t=>terms.find(([term])=>term===t)?.[1];
+---
+<Layout title={e.title} description={e.summary} image={e.cover.src}>
+  <div class="wrap">
+    <nav class="crumbs"><a href="/#fleet">Fleet index</a> / <span>{e.category}</span></nav>
+    <div class="entryTitle">
+      <div><div class="kicker mono">{e.role} <b>/</b> {e.size}</div><h1>{e.title}</h1></div>
+      <p>{e.summary}</p>
+    </div>
+    <a href={e.cover.src} data-photo data-label={e.title} class="mainArt">
+      <img src={e.cover.src} alt={e.cover.alt} fetchpriority="high"/><span class="expand"><Icon name="expand"/></span>
+    </a>
+    <dl>{e.facts.map(f=><div><dt class="mono">{f.key}</dt><dd>{f.value}</dd></div>)}</dl>
+    <div class="reader">
+      <aside><div class="mono">In this entry</div>
+        {sections.map(([id,name])=><a href={'#'+id}>{name}</a>)}
+        <a href={'/gallery/?entry='+e.id}>View gallery <Icon name="up" size={14}/></a>
+      </aside>
+      <article>
+        {e.sections.map(s=><section id={anchor(s)}>
+          {s.kind==='film'&&<div class="kicker mono">Film</div>}
+          {s.kind==='fleet'&&<div class="kicker mono">Fleet register</div>}
+          <h2>{s.heading}</h2>
+          {s.paragraphs.map(p=><p>{p.split(match).map(t=>mention(t)?<a href={link(mention(t))}>{t}</a>:t)}</p>)}
+          {s.image&&<a class="illustration" href={s.image.src} data-photo data-label={s.heading}><img src={s.image.src} loading="lazy" alt={s.image.alt}/><span class="expand"><Icon name="expand" size={16}/></span></a>}
+          {s.kind==='film'&&<>
+            <video controls loop muted playsinline preload="none" poster={e.cover.src} src={e.film} aria-label={s.heading}></video>
+            {e.chapters&&<div class="tabs">{e.chapters.map(([frame,name])=><button data-frame={frame}>{name}</button>)}</div>}
+            {e.id==='thebe'&&<label class="reading">Excavation <input id="years" type="range" min="0" max="8" value="0"/><output id="cut">Year 0</output></label>}
+          </>}
+          {s.kind==='fleet'&&<Register image={e.cover.src}/>}
+          {s.kind==='reach'&&<Plates items={e.stages}/>}
+        </section>)}
+        {e.plans.length>0&&<section id="views"><h2>Orthographic views</h2><Plates items={e.plans}/></section>}
+        {e.original&&<section id="compare">
+          <h2>Compare revisions</h2><p>{e.comparison}</p>
+          <div class="comparison">
+            <img loading="lazy" alt="Revised port profile" src={e.plans[0].src}/>
+            <img loading="lazy" alt="Original port profile" src={e.original}/>
+            <div></div>
+            <input aria-label="Show more of the original design" type="range" min="0" max="100" value="50"/>
+          </div>
+          <figcaption><a href={e.original} data-photo data-label="Original profile">Original</a>Drag to compare<a href={e.plans[0].src} data-photo data-label="Revision 02">Revision 02</a></figcaption>
+          <h2>From concept to orbit</h2>
+          <a class="illustration" href={e.concept} data-photo data-label="Original concept"><img loading="lazy" src={e.concept} alt="Original concept for Thebe above Jupiter"/></a>
+        </section>}
+      </article>
+    </div>
+    <div class="heading"><h2>Related entries</h2></div>
+    <div class="cards">{related.map(r=><Card entry={r}/>)}</div>
+  </div>
+</Layout>
+<script>
+  const comparison=document.querySelector<HTMLInputElement>('.comparison input');
+  if(comparison)comparison.oninput=()=>comparison.parentElement!.style.setProperty('--cut',comparison.value+'%');
+  const film=document.querySelector('video');
+  if(film){
+    const chapters=[...document.querySelectorAll<HTMLButtonElement>('[data-frame]')];
+    const years=document.querySelector<HTMLInputElement>('#years');
+    chapters.forEach(b=>b.onclick=()=>{film.currentTime=(Number(b.dataset.frame)+0.2)/24;film.play()});
+    if(years)years.oninput=()=>{film.pause();film.currentTime=(Math.max(336,335+12*Number(years.value))+0.2)/24};
+    function update(){
+      const now=film!.currentTime*24;
+      chapters.forEach((b,i)=>b.setAttribute('aria-pressed',String(now>=Number(b.dataset.frame)&&(!chapters[i+1]||now<Number(chapters[i+1].dataset.frame)))));
+      if(years){
+        const year=Math.max(0,Math.min(8,Math.round((now-335)/12)));
+        years.value=String(year);
+        document.querySelector('#cut')!.textContent='Year '+year+' · '+(200*year)+' m';
+      }
+    }
+    film.ontimeupdate=update;update();
+  }
+</script>

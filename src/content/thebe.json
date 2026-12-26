@@ -1,0 +1,154 @@
+{
+  "id": "thebe",
+  "title": "Thebe Unbound",
+  "category": "Megastructures",
+  "role": "Generation ship",
+  "size": "100 km",
+  "summary": "People have lived in the bow for a century. Behind them, quarry crews are still carving the ship out of a moon.",
+  "cover": {
+    "src": "/media/thebe/thebe-unbound.webp",
+    "alt": "A stone bow cut from the cratered surface of a moon above Jupiter."
+  },
+  "facts": [
+    {
+      "key": "Overall length",
+      "value": "100 km"
+    },
+    {
+      "key": "Carved",
+      "value": "≈ 55%"
+    },
+    {
+      "key": "Quarry terraces",
+      "value": "8"
+    },
+    {
+      "key": "Annual cut",
+      "value": "200 m"
+    },
+    {
+      "key": "Under power",
+      "value": "240 years"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "A century aboard",
+      "paragraphs": [
+        "For a hundred years, people have been born, raised families and died aboard a ship that has never left its orbit.",
+        "Forty levels of windows run along each flank of the bow. Behind them, kilometres of stone shield the galleries from Jupiter’s radiation. The same rock will shelter a few million people between stars.",
+        "The shipwrights could never have found enough ore to build a hull this size. The moon was already here."
+      ],
+      "image": {
+        "src": "/media/thebe/lantern.webp",
+        "alt": "The capital ship Lantern holds position beneath the windows of a single gallery."
+      }
+    },
+    {
+      "heading": "From orbit to the working face",
+      "paragraphs": [
+        "The last four seconds cover eight years. Watch the pale wall move aft and new windows come on along the freshly cut strip."
+      ],
+      "kind": "film"
+    },
+    {
+      "heading": "Where the stone goes",
+      "paragraphs": [
+        "Eight terraces climb from the finished flank to the old surface of the moon. The carvers live beside the cuts. Each year they move about two hundred metres closer to the engines.",
+        "Lift cages run down the walls between the saw cuts. At the end of each road, cranes lift the next blocks clear. The lights leaving the face in long, straight lines belong to haulers bound for the foundries. Every ring of the Ashgrove Collimator and every hull in the fleet began as an offcut here."
+      ],
+      "image": {
+        "src": "/media/thebe/terraces.webp",
+        "alt": "Lines of work lamps and convoys of small haulers cross the pale steps of the quarry."
+      }
+    },
+    {
+      "heading": "Engines came first",
+      "paragraphs": [
+        "Before the first block came out, the builders sank the engine anchors into the far side of the moon. As the quarry grew, the balance of the whole body shifted. The three drives have held it steady for 240 years.",
+        "The stern still carries its craters. On the bow, a few survive in cross-section, sliced through the rust and cream of the stone."
+      ],
+      "image": {
+        "src": "/media/thebe/stationkeeping.webp",
+        "alt": "Three pale blue engine bells rise in a vertical line on trusses set directly into the cratered stern."
+      }
+    },
+    {
+      "heading": "Thebe in profile",
+      "paragraphs": [],
+      "image": {
+        "src": "/media/thebe/bedrock.webp",
+        "alt": "A broadside view showing the proportions of the finished bow, pale quarry and raw stern."
+      }
+    },
+    {
+      "heading": "The last offcut",
+      "paragraphs": [
+        "The Ashgrove Collimator was built to kindle the largest captive star anyone has ever attempted. When it burns inside Thebe, the ship will finally leave Jupiter.",
+        "What happens to the people who stay behind when their quarry flies away?"
+      ],
+      "image": {
+        "src": "/media/thebe/next-shift.webp",
+        "alt": "The edge of the galleries after eight years of carving."
+      }
+    }
+  ],
+  "plans": [
+    {
+      "label": "Side",
+      "alt": "Thebe Unbound · Side",
+      "src": "/media/thebe/side-ortho.webp"
+    },
+    {
+      "label": "Dorsal",
+      "alt": "Thebe Unbound · Dorsal",
+      "src": "/media/thebe/dorsal-ortho.webp"
+    },
+    {
+      "label": "Fore",
+      "alt": "Thebe Unbound · Fore",
+      "src": "/media/thebe/fore-ortho.webp"
+    },
+    {
+      "label": "Aft",
+      "alt": "Thebe Unbound · Aft",
+      "src": "/media/thebe/aft-ortho.webp"
+    }
+  ],
+  "film": "/films/thebe.mp4",
+  "chapters": [
+    [
+      0,
+      "Thebe"
+    ],
+    [
+      96,
+      "Lantern"
+    ],
+    [
+      156,
+      "Terraces"
+    ],
+    [
+      228,
+      "Engines"
+    ],
+    [
+      288,
+      "Profile"
+    ],
+    [
+      336,
+      "Eight years"
+    ]
+  ],
+  "original": "/media/thebe/original-side.webp",
+  "comparison": "The keel carries the grain of the bow beneath the terraces. At the top, the gallery roofs step up toward the quarry roads. The last ledges follow the broken edge of the moon, meeting its old surface between 61 and 69 kilometres from the bow.",
+  "concept": "/media/thebe/art-direction.webp",
+  "thumbnail": "/media/thebe/thumb.webp",
+  "related": [
+    "collimator",
+    "lantern",
+    "physalia"
+  ]
+}

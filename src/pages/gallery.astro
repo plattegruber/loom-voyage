@@ -1,0 +1,31 @@
+---
+import Layout from '../components/Layout.astro';
+import {entries,link,gallery} from '../wiki.js';
+import Icon from '../components/Icon.astro';
+---
+<Layout title="Gallery">
+  <div class="wrap library">
+    <div class="kicker mono">The Jovian fleet</div>
+    <div class="heading"><h1>Gallery</h1>
+      <select aria-label="Filter by entry"><option value="">All entries</option>{entries.map(e=><option value={e.id}>{e.title}</option>)}</select>
+    </div>
+    <div class="cards">
+      {gallery.map(({entry:e,src,alt,label})=><figure data-id={e.id}>
+        <a data-photo data-label={e.title===label?label:e.title+' · '+label} class="poster" href={src}>
+          <img loading="lazy" src={src} alt={alt}/><span class="expand"><Icon name="expand" size={16}/></span>
+        </a>
+        <figcaption><a href={link(e)}>{e.title} <Icon name="up" size={14}/></a>{label!==e.title&&<span>{label}</span>}</figcaption>
+      </figure>)}
+    </div>
+  </div>
+</Layout>
+<script>
+const select=document.querySelector('select')!;
+function show(){
+  document.querySelectorAll('figure').forEach(f=>f.hidden=!!select.value&&select.value!==f.dataset.id);
+}
+select.onchange=show;
+const target=new URLSearchParams(location.search).get('entry');
+if(target)select.value=target;
+show();
+</script>

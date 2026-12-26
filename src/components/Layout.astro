@@ -1,0 +1,46 @@
+---
+import '@fontsource-variable/inter';
+import '@fontsource/ibm-plex-mono/latin-400.css';
+import '../style.css';
+import Icon from './Icon.astro';
+import {entries,link,thumb,get} from '../wiki.js';
+const {title,description='An illustrated wiki of the Jovian fleet, its crews, and the megastructures they build above Jupiter.',image=get('physalia').cover.src}=Astro.props;
+const path=Astro.url.pathname;
+const nav=[['Home','/'],['Fleet index','/#fleet'],['Gallery','/gallery/'],['Films','/films/']];
+const search=entries.map(e=>({title:e.title,role:e.role,url:link(e),img:thumb(e),
+  text:[e.title,e.category,e.role,e.summary,e.size,...e.facts.flatMap(f=>[f.key,f.value]),...e.sections.flatMap(s=>[s.heading,...s.paragraphs])].join(' ')}));
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>{title} · Loom</title>
+  <meta name="description" content={description}/><meta name="theme-color" content="#0a0c10"/>
+  <link rel="icon" type="image/svg+xml" href="/mark.svg"/>
+  {path==='/404/'?<meta name="robots" content="noindex"/>:<link rel="canonical" href={new URL(path,Astro.site)}/>}
+  <meta property="og:title" content={title+' · Loom'}/><meta property="og:description" content={description}/>
+  <meta property="og:image" content={new URL(image,Astro.site)}/>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar"><div class="wrap header">
+    <a class="brand" href="/" aria-label="Loom home"><img src="/mark.svg" width="44" height="40" alt=""/>LOOM</a>
+    <nav aria-label="Main">{nav.map(([label,url])=><a href={url} aria-current={path===url || (url==='/#fleet'&&path.startsWith('/wiki/'))?'page':undefined}>{label}</a>)}</nav>
+    <div class="tools">
+      <button class="search" aria-label="Search the wiki" aria-haspopup="dialog"><Icon name="search" size={18}/><span>Search wiki</span><kbd>/</kbd></button>
+      <button class="icon shuffle" aria-label="Random entry" title="Random entry"><Icon name="shuffle"/></button>
+    </div>
+  </div></header>
+  <main id="main"><slot/></main>
+  <footer class="wrap"><a class="brand" href="/"><img src="/mark.svg" width="32" height="32" alt=""/>LOOM</a><span class="mono">The Jovian fleet</span><a href="#top">Back to top ↑</a></footer>
+  <dialog id="find" aria-label="Search wiki" data-entries={JSON.stringify(search)}>
+    <div class="searchline"><Icon name="search"/><input type="search" placeholder="Search ships, people, places…" aria-label="Search wiki" autocomplete="off" autofocus/><button class="icon exit" aria-label="Close search"><Icon name="close"/></button></div>
+    <div id="results" aria-live="polite"></div>
+  </dialog>
+  <dialog id="viewer" aria-label="Media viewer">
+    <div class="viewerbar"><strong></strong><a download title="Download" aria-label="Download"><Icon name="download"/></a><button class="icon exit" aria-label="Close media"><Icon name="close"/></button></div>
+    <div class="screen"></div>
+    <div class="viewerbar steps"><button class="icon" aria-label="Previous image"><Icon name="left"/></button><span class="mono"></span><button class="icon" aria-label="Next image"><Icon name="right"/></button></div>
+  </dialog>
+  <script src="../controls.js"></script>
+</body></html>

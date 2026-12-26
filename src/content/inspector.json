@@ -1,0 +1,85 @@
+{
+  "id": "inspector",
+  "title": "Inspector",
+  "category": "Inspection",
+  "role": "Specialist review drone",
+  "size": "12 m",
+  "summary": "Five lenses turn towards the joint. Four bank away. The fifth moves sideways and drives a pin into the seam.",
+  "cover": {
+    "src": "/media/inspector/inspector.webp",
+    "alt": "The dark convex lens of an Inspector inside a narrow ivory rim."
+  },
+  "facts": [
+    {
+      "key": "Diameter",
+      "value": "12 m"
+    },
+    {
+      "key": "Exposed glass",
+      "value": "9.6 m"
+    },
+    {
+      "key": "Rim thickness",
+      "value": "1.2 m"
+    },
+    {
+      "key": "Centre depth",
+      "value": "1.8 m"
+    },
+    {
+      "key": "Iris opening",
+      "value": "1–5 m"
+    },
+    {
+      "key": "Pin offset",
+      "value": "5.4 m"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "The turn",
+      "paragraphs": [
+        "For the first fifteen metres the disc flies edge first. Once it clears the rack, the whole hull tips towards the joint. Behind the reflection, the inner ring slides forward to focus. Eight blades close, pause and open a fraction."
+      ],
+      "kind": "film"
+    },
+    {
+      "heading": "Where the pin lands",
+      "paragraphs": [
+        "The API Inspector has the coupling in its sights. Its measuring jaws sit beside the ochre mark, 5.4 metres from the centre of the lens. The disc slides 5.4 metres away from the mark. Now the shoe can press a pin into the exact spot the lens examined.",
+        "The crew replaces the coupling. The pin stays in place through the next test, until the reviewers clear the repair."
+      ],
+      "image": {
+        "src": "/media/inspector/contact.webp",
+        "alt": "The API insert reaches the joint from the rim of the disc."
+      }
+    }
+  ],
+  "plans": [
+    {
+      "src": "/media/inspector/face.webp",
+      "alt": "The eight iris blades sit behind the front glass.",
+      "label": "Face"
+    },
+    {
+      "src": "/media/inspector/rear.webp",
+      "alt": "Radial ribs, radiator panels and coolant pipes surround the docking shoe.",
+      "label": "Rear"
+    },
+    {
+      "src": "/media/inspector/edge.webp",
+      "alt": "The dark channel between the ceramic rims houses the attitude jets.",
+      "label": "Edge"
+    }
+  ],
+  "film": "/films/inspector.mp4",
+  "thumbnail": "/media/inspector/thumb.webp",
+  "related": [
+    "test-sled",
+    "welder",
+    "skate"
+  ],
+  "aliases": [
+    "Inspectors"
+  ]
+}

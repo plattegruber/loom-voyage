@@ -1,0 +1,102 @@
+{
+  "id": "welder",
+  "title": "Welder",
+  "category": "Work vessels",
+  "role": "Seam work",
+  "size": "64 m",
+  "summary": "From the far end of a girder, the foreman can tell how hard a Welder is working by the angle of its shutters.",
+  "cover": {
+    "src": "/media/welder/welder.webp",
+    "alt": "A Welder holds a ribbed case above its skids while the torch travels along a joint."
+  },
+  "facts": [
+    {
+      "key": "Length",
+      "value": "64 m"
+    },
+    {
+      "key": "Crew",
+      "value": "2"
+    },
+    {
+      "key": "Belly opening",
+      "value": "37 × 14.5 × 14 m"
+    },
+    {
+      "key": "Arm reach",
+      "value": "30 m"
+    },
+    {
+      "key": "Heat shutters",
+      "value": "8"
+    },
+    {
+      "key": "Skid length",
+      "value": "43 m"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Through the gold glass",
+      "paragraphs": [
+        "The first pilots had to lean out to see the case. Moving the cabin to port gave them a clear sightline past the near jaw. Only a strip of gold glass separates their eyes from the arc."
+      ],
+      "image": {
+        "src": "/media/welder/strike.webp",
+        "alt": "The Welder · Through the gold glass"
+      }
+    },
+    {
+      "heading": "Eight blades",
+      "paragraphs": [
+        "The drives go dark when the torch strikes. As the weld heats up, the shutters lift in sequence. A foreman who sees all eight standing wide open knows it may be time to call the pilot in."
+      ],
+      "image": {
+        "src": "/media/welder/kiln.webp",
+        "alt": "The Welder · Eight blades"
+      }
+    },
+    {
+      "heading": "Room to spare",
+      "paragraphs": [
+        "A Skate leaves the case at the work front. The Welder settles over it, grips the four upper corners in two pairs and lifts. Look through the frame and you can see daylight at both ends of the load."
+      ],
+      "image": {
+        "src": "/media/welder/case.webp",
+        "alt": "The Welder · Room to spare"
+      }
+    }
+  ],
+  "plans": [
+    {
+      "src": "/media/welder/top.webp",
+      "alt": "The Welder, top view",
+      "label": "Top"
+    },
+    {
+      "src": "/media/welder/side.webp",
+      "alt": "The Welder, side view",
+      "label": "Side"
+    },
+    {
+      "src": "/media/welder/fore.webp",
+      "alt": "The Welder, fore view",
+      "label": "Fore"
+    },
+    {
+      "src": "/media/welder/aft.webp",
+      "alt": "The Welder, aft view",
+      "label": "Aft"
+    }
+  ],
+  "film": null,
+  "thumbnail": "/media/welder/thumb.webp",
+  "related": [
+    "skate",
+    "inspector",
+    "test-sled"
+  ],
+  "aliases": [
+    "Welders"
+  ]
+}

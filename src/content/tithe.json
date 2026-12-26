@@ -1,0 +1,57 @@
+{
+  "id": "tithe",
+  "title": "Winter’s Tithe",
+  "category": "Primary ships",
+  "role": "Comet hauler",
+  "size": "1.8 km",
+  "summary": "The comet takes the impacts. A borehole in the ice feeds the ship behind it.",
+  "cover": {
+    "src": "/media/tithe/winters-tithe.webp",
+    "alt": "A long truss behind an icy comet, with radiators glowing at the stern."
+  },
+  "facts": [
+    {
+      "key": "Class",
+      "value": "Comet hauler"
+    },
+    {
+      "key": "Length",
+      "value": "1.8 km"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "The borehole",
+      "paragraphs": [
+        "The ice takes the impacts that would otherwise hit the ship. A borehole beside the grapple arms feeds the tanks behind the comet."
+      ],
+      "image": {
+        "src": "/media/tithe/the-borehole.webp",
+        "alt": "A glowing borehole in the ice beside the grapple arms and frosted tanks."
+      }
+    },
+    {
+      "heading": "Liquid fire",
+      "paragraphs": [
+        "Streams of molten metal glow around the aft truss, catching the violet light of the exhaust."
+      ],
+      "image": {
+        "src": "/media/tithe/liquid-fire.webp",
+        "alt": "Streams of molten metal glow around the aft truss and violet exhaust."
+      }
+    },
+    {
+      "heading": "In motion",
+      "paragraphs": [],
+      "kind": "film"
+    }
+  ],
+  "plans": [],
+  "film": "/films/tithe.mp4",
+  "thumbnail": "/media/tithe/thumb.webp",
+  "related": [
+    "lantern",
+    "carillon",
+    "thebe"
+  ]
+}

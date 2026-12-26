@@ -1,0 +1,12 @@
+---
+import Layout from '../components/Layout.astro';
+import {entries} from '../wiki.js';
+import Card from '../components/Card.astro';
+const films=entries.filter(e=>e.film);
+---
+<Layout title="Films">
+  <div class="wrap library"><div class="kicker mono">The Jovian fleet</div>
+    <div class="heading"><h1>Films</h1><span class="mono">{films.length} motion studies</span></div>
+    <div class="cards">{films.map(e=><Card entry={e} film/>)}</div>
+  </div>
+</Layout>

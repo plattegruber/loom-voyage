@@ -1,0 +1,16 @@
+---
+import {link,thumb} from '../wiki.js';
+import Icon from './Icon.astro';
+const {entry:e,film=false}=Astro.props;
+---
+<article class="card" data-group={e.category}>
+  <a class="poster" href={film?e.film:link(e)} data-film={film||undefined} data-label={e.title}>
+    <img loading="lazy" src={thumb(e)} alt={e.cover.alt} width="800" height="450"/>
+    {film&&<span class="play"><Icon name="play" size={26}/></span>}
+  </a>
+  <div class="info">
+    <div class="mono"><span>{e.role}</span><span>{e.size}</span></div>
+    <h3><a href={link(e)}>{e.title}<Icon name="up" size={19}/></a></h3>
+    <p>{e.summary}</p>
+  </div>
+</article>

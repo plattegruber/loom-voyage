@@ -1,0 +1,53 @@
+---
+import tethers from '../tethers.json';
+import {number} from '../wiki.js';
+const {image}=Astro.props;
+---
+<div id="register" data-lines={JSON.stringify(tethers)}>
+  <div class="wires"><img src={image} alt="Physalia with the selected tether highlighted" loading="lazy"/>
+    <svg viewBox="0 0 1600 900" aria-hidden="true">
+      <polyline fill="none" stroke-width="4" />
+      <circle r="8" fill="white"/>
+    </svg>
+  </div>
+  <div class="reading"><output aria-live="polite"></output><button>Next tether →</button></div>
+  <div class="keys">
+    {tethers.map(t=><button class:list={{home:t.home}} aria-label={'Tether '+t.number+(t.home?', home':', away')}>{number(t.number)}</button>)}
+  </div>
+  <p class="note">{tethers.filter(t=>!t.home).length} away · {tethers.filter(t=>t.home).length} home. Choose a number to trace its cable. A dashed line marks a dormant cable.</p>
+</div>
+<script>
+  const register=document.querySelector<HTMLElement>('#register')!;
+  const data=JSON.parse(register.dataset.lines!);
+  const buttons=register.querySelectorAll<HTMLButtonElement>('.keys button');
+  const line=register.querySelector('polyline')!;
+  const packet=register.querySelector('circle')!;
+  let current=0;
+  function pick(i:number){
+    current=i;
+    const t=data[i];
+    buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
+    line.setAttribute('points',t.xy.join(' '));
+    line.setAttribute('stroke',t.home?'#ffc6e5':'#87ffff');
+    line.setAttribute('stroke-dasharray',t.home?'9 6':'none');
+    register.querySelector('output')!.textContent='Tether '+buttons[i].textContent+' · '+t.length.toFixed(2)+' km · '+(t.home?'Home':'Away');
+    packet.setAttribute('cx',t.xy.at(-1)[0]);packet.setAttribute('cy',t.xy.at(-1)[1]);
+  }
+  buttons.forEach((b,i)=>b.onclick=()=>pick(i));
+  register.querySelector<HTMLButtonElement>('.reading button')!.onclick=()=>pick((current+1)%buttons.length);
+  pick(0);
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    let frame=0;
+    function pulse(time:number){
+      if(!data[current].home){
+        const point=line.getPointAtLength((1-time%3800/3800)*line.getTotalLength());
+        packet.setAttribute('cx',String(point.x));packet.setAttribute('cy',String(point.y));
+      }
+      frame=requestAnimationFrame(pulse);
+    }
+    new IntersectionObserver(([entry])=>{
+      cancelAnimationFrame(frame);
+      if(entry.isIntersecting)frame=requestAnimationFrame(pulse);
+    }).observe(register);
+  }
+</script>

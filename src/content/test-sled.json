@@ -1,0 +1,84 @@
+{
+  "id": "test-sled",
+  "title": "Test Sled",
+  "category": "Inspection",
+  "role": "Rail equipment",
+  "size": "8 m",
+  "summary": "Watch the red shoes under the carriage. When they grip the rails, the crew knows where to bring the torch.",
+  "cover": {
+    "src": "/media/test-sled/testsled.webp",
+    "alt": "The Test Sled straddles a weld with its scanner extended across the rails."
+  },
+  "facts": [
+    {
+      "key": "Stowed envelope",
+      "value": "8 × 4 × 3 m"
+    },
+    {
+      "key": "Open scanner",
+      "value": "6 m"
+    },
+    {
+      "key": "Rail centres",
+      "value": "3 m"
+    },
+    {
+      "key": "Track section",
+      "value": "12 m"
+    },
+    {
+      "key": "Bogies",
+      "value": "2"
+    },
+    {
+      "key": "Wheels",
+      "value": "8"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "The stop",
+      "paragraphs": [
+        "The first run fails a formatting check. Both red shoes bite down on the rails. The yellow isolation clamp settles onto the seam and stays down while the crew works on the joint."
+      ],
+      "image": {
+        "src": "/media/test-sled/brake.webp",
+        "alt": "A red brake shoe grips the running rail."
+      }
+    },
+    {
+      "heading": "Clear of the seam",
+      "paragraphs": [
+        "On the next run the clamp stays up. Once the scanner clears the far marker, its two 1.5-metre wings fold along the frame. The sled parks beyond the panel, leaving the joint open for five specialist Inspectors."
+      ],
+      "image": {
+        "src": "/media/test-sled/clamp.webp",
+        "alt": "The isolation clamp and its linkage above the joint."
+      }
+    },
+    {
+      "heading": "In motion",
+      "paragraphs": [],
+      "kind": "film"
+    }
+  ],
+  "plans": [
+    {
+      "src": "/media/test-sled/top.webp",
+      "alt": "The open scan bar reaches across both rails.",
+      "label": "Plan · deployed"
+    },
+    {
+      "src": "/media/test-sled/side.webp",
+      "alt": "The folded carriage sits on two bogies.",
+      "label": "Profile · stowed"
+    }
+  ],
+  "film": "/films/test-sled.mp4",
+  "thumbnail": "/media/test-sled/thumb.webp",
+  "related": [
+    "inspector",
+    "welder",
+    "skate"
+  ]
+}

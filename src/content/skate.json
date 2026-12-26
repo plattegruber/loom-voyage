@@ -1,0 +1,109 @@
+{
+  "id": "skate",
+  "title": "Skate",
+  "category": "Work vessels",
+  "role": "Fleet foreman",
+  "size": "120 m",
+  "summary": "A Skate brings one case to the work front. Its crew stays on site to direct the job.",
+  "cover": {
+    "src": "/media/skate/skate.webp",
+    "alt": "The Skate approaches the yard with its yellow clamps open to view and all six drones docked."
+  },
+  "facts": [
+    {
+      "key": "Length",
+      "value": "120 m"
+    },
+    {
+      "key": "Span",
+      "value": "105 m"
+    },
+    {
+      "key": "Crew",
+      "value": "6"
+    },
+    {
+      "key": "Tail boom",
+      "value": "55 m"
+    },
+    {
+      "key": "Carried drones",
+      "value": "6"
+    },
+    {
+      "key": "Lift grilles",
+      "value": "2 × 12 m"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "An empty berth",
+      "paragraphs": [
+        "The yellow clamps slide apart while the two blunt lobes stay put. A standard case seats against the wall beneath the cockpit, leaving the forward half where the crew can see it."
+      ],
+      "image": {
+        "src": "/media/skate/clamps.webp",
+        "alt": "The Skate · An empty berth"
+      }
+    },
+    {
+      "heading": "How the wings grew",
+      "paragraphs": [
+        "Early foremen flew flatbeds. Each new pair of thrusters needed more room, and the decks spread into wings. The wide blue grilles hold the ship over the job."
+      ],
+      "image": {
+        "src": "/media/skate/overflight.webp",
+        "alt": "The Skate · How the wings grew"
+      }
+    },
+    {
+      "heading": "Six berths",
+      "paragraphs": [
+        "Each drone clips onto the rigid boom to recharge. The red light at the end gives the pilot a way to count them in silhouette."
+      ],
+      "image": {
+        "src": "/media/skate/rail.webp",
+        "alt": "The Skate · Six berths"
+      }
+    },
+    {
+      "heading": "A hard life for the tips",
+      "paragraphs": [
+        "A gap in the plate exposes the lattice beneath. A Skate with both tips intact is either fresh out of the yard or carrying a crew that never gets close enough to the work."
+      ],
+      "image": {
+        "src": "/media/skate/shift.webp",
+        "alt": "The Skate · A hard life for the tips"
+      }
+    }
+  ],
+  "plans": [
+    {
+      "src": "/media/skate/top.webp",
+      "alt": "The Skate, top view",
+      "label": "Top"
+    },
+    {
+      "src": "/media/skate/side.webp",
+      "alt": "The Skate, side view",
+      "label": "Side"
+    },
+    {
+      "src": "/media/skate/fore.webp",
+      "alt": "The Skate, fore view",
+      "label": "Fore"
+    },
+    {
+      "src": "/media/skate/aft.webp",
+      "alt": "The Skate, aft view",
+      "label": "Aft"
+    }
+  ],
+  "film": null,
+  "thumbnail": "/media/skate/thumb.webp",
+  "related": [
+    "welder",
+    "test-sled",
+    "physalia"
+  ]
+}
