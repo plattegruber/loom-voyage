@@ -7,8 +7,8 @@
   "size": "",
   "summary": "The tanks at Argosy can be full and a ship can still be waiting for fuel. Loom has one tanker.",
   "cover": {
-    "src": "/media/argosy/harbour.webp",
-    "alt": "Looking along the four service posts at Argosy, with small ships at the far end of the quay."
+    "src": "/media/economy/quay-traffic.webp",
+    "alt": "Three Skiffs and a Dredger alongside the four filling heads at Argosy, with Jupiter behind the quay."
   },
   "facts": [],
   "sections": [
@@ -34,6 +34,10 @@
         "notes": [
           "At the same fleet size, halving the round trip would double the number of arrivals. An empty grapple counts as a return too. The figures illustrate the arithmetic, with no fixed voyage length or catch yield assumed."
         ]
+      },
+      "image": {
+        "src": "/media/economy/loaded-arrival.webp",
+        "alt": "An inbound Dredger brings a fragment of ice to the extended carriage at Argosy."
       }
     },
     {
@@ -73,5 +77,6 @@
     "argosy",
     "dredger",
     "tithe"
-  ]
+  ],
+  "thumbnail": "/media/economy/quay-traffic-thumb.webp"
 }

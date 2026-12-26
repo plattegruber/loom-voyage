@@ -7,8 +7,8 @@
   "size": "859 m",
   "summary": "Argosy sends its own fleet of Dredgers out on beams of light. The boats bring home the ice that keeps Loom moving.",
   "cover": {
-    "src": "/media/argosy/argosy.webp",
-    "alt": "A broad arch of gold hexagons rises above Argosy’s refinery. Two ranks of pale storage spheres hang below the pipes."
+    "src": "/media/argosy/bow-over-jupiter.webp",
+    "alt": "The gold Bow arches over the refinery and its two banks of storage tanks against the clouds of Jupiter."
   },
   "facts": [
     {
@@ -44,7 +44,7 @@
         "Tens of thousands of Argosy’s boats can be away at once. Only some of them need the beam at any given time. The others are coasting, matching a fragment’s drift or bringing their catch home."
       ],
       "kind": "film",
-      "poster": "/media/argosy/gold.webp"
+      "poster": "/media/argosy/beam-shift.webp"
     },
     {
       "heading": "An eye in every hexagon",
@@ -53,8 +53,8 @@
         "The long sweep across the Bow comes from a succession of small movements. One group picks up a departing boat while its neighbours finish with another. Viewed from the quay, the whole arch seems to ripple."
       ],
       "image": {
-        "src": "/media/argosy/gold.webp",
-        "alt": "A wave of tilted gold hexagons, each with a blue-white circular emitter and a dark pivot behind it."
+        "src": "/media/argosy/projectors.webp",
+        "alt": "Sunlight glints off the gold faces as the rows turn, exposing the bearings behind the blue apertures."
       },
       "technical": {
         "kind": "Optics · motion study",
@@ -72,8 +72,8 @@
         "A projector has to start turning, settle and hold its aim. Each change of target puts a small twist into the frame. The long diagonal braces spread that load out along the arch so a neighbour can keep its beam on a different boat."
       ],
       "image": {
-        "src": "/media/argosy/reverse.webp",
-        "alt": "Rear view of the open trusses, cabinet banks and fine stays of the Bow, with the ranging instrument suspended in the middle."
+        "src": "/media/argosy/suspension.webp",
+        "alt": "The backs of the projectors, open towers and fine stays supporting the ranging instrument."
       },
       "technical": {
         "kind": "Structure · model dimensions",
@@ -109,8 +109,8 @@
         "Look for a stripe of untouched ice between the two machines. The tug’s fingers open away from it. Only when the boat has backed clear does the carriage take the fragment through the doors."
       ],
       "image": {
-        "src": "/media/argosy/intake.webp",
-        "alt": "Dredger 07 and the extended carriage hold opposite halves of a single irregular piece of ice."
+        "src": "/media/argosy/double-grip.webp",
+        "alt": "Dredger 07 and the extended carriage grip opposite shoulders of the same fragment outside the intake."
       },
       "clip": {
         "src": "/films/argosy-works.mp4",
@@ -158,8 +158,8 @@
         "Ten large vessels hang in two ranks. Look underneath to see four smaller ones tucked between them. Trace the insulated pipes aft along the spine. The smaller branch runs down the worker quay. The heavy lines turn across the ship and drop through the deck."
       ],
       "image": {
-        "src": "/media/argosy/stores.webp",
-        "alt": "Large spherical tanks with teal bands flank smaller bronze-banded reserves beneath the process lines."
+        "src": "/media/argosy/tank-district.webp",
+        "alt": "Teal bands run around the storage spheres beneath the trusses and fuel lines."
       },
       "clip": {
         "src": "/films/argosy-return.mp4",
@@ -174,8 +174,8 @@
         "Two green bands come on at the coupling. The first means the collar has locked. The second means fuel is moving. On departure they go dark in reverse order."
       ],
       "image": {
-        "src": "/media/argosy/queue.webp",
-        "alt": "Dredger at the near post with a red Skiff farther along the illuminated service row."
+        "src": "/media/argosy/four-posts.webp",
+        "alt": "Dredger at Post 02 with red Skiffs at the other three posts along the quay."
       },
       "clip": {
         "src": "/films/argosy-post-01.mp4",
@@ -235,10 +235,17 @@
       "Full arch"
     ]
   ],
-  "thumbnail": "/media/argosy/thumb.webp",
+  "thumbnail": "/media/argosy/bow-over-jupiter-thumb.webp",
   "related": [
     "dredger",
     "economy",
     "tithe"
+  ],
+  "studies": [
+    {
+      "src": "/media/argosy/beam-shift.webp",
+      "alt": "Gold projector faces turning at different angles on the Bow.",
+      "label": "Changing targets"
+    }
   ]
 }

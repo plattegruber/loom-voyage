@@ -72,6 +72,20 @@
         "src": "/media/skiff/alongside.webp",
         "alt": "The suited astronaut floats alongside the Skiff above Jupiter."
       }
+    },
+    {
+      "heading": "Post 01",
+      "paragraphs": [
+        "At Argosy the Skiff keeps its nose clear of the quay. The filling head reaches across to the gold band on the side of the pressure barrel. One green ring comes on when the collar locks. The second lights when fuel starts to flow."
+      ],
+      "image": {
+        "src": "/media/skiff/post-01-coupling.webp",
+        "alt": "Two green rings glow on the locked coupling between the filling lance and the Skiff."
+      },
+      "clip": {
+        "src": "/films/argosy-post-01.mp4",
+        "label": "Watch the Skiff refuel at Post 01"
+      }
     }
   ],
   "plans": [
@@ -102,5 +116,12 @@
     "physalia",
     "astronaut",
     "skate"
+  ],
+  "studies": [
+    {
+      "src": "/media/skiff/quay-alignment.webp",
+      "alt": "The red Skiff holds alongside the yellow guide stripe while the filling head extends.",
+      "label": "Lining up at the quay"
+    }
   ]
 }

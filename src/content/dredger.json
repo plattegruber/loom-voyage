@@ -154,6 +154,23 @@
       }
     }
   ],
+  "studies": [
+    {
+      "src": "/media/dredger/receiving-shoes.webp",
+      "alt": "Overhead view of bare ice between the tug fingers and the carriage shoes.",
+      "label": "Shared grip"
+    },
+    {
+      "src": "/media/dredger/post-02-seal.webp",
+      "alt": "Two green bands on the extended filling head at the open fuel socket.",
+      "label": "Connected at Post 02"
+    },
+    {
+      "src": "/media/dredger/post-02-departure.webp",
+      "alt": "Dredger 07 departing beyond the sign for Post 02.",
+      "label": "Leaving the works"
+    }
+  ],
   "plans": [],
   "film": "/films/dredger.mp4",
   "chapters": [
