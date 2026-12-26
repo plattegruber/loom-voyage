@@ -22,7 +22,8 @@ p{color:var(--dim);text-wrap:pretty}
 .topbar{background:#090b0e;border-bottom:1px solid var(--line)}
 .header,.brand,.header nav,.tools,.search,.icon,footer,.actions,.button,.film,.heading,.mode,.pager,.filters,.kicker,.info .mono,h3 a,.tabs,.reading,.searchline,.viewerbar,figcaption,.crumbs{display:flex;align-items:center}
 .header{height:78px;gap:clamp(40px,5.5vw,100px);font-size:14px}
-.brand{gap:13px;font-weight:550;font-size:23px;letter-spacing:.255em;line-height:1}
+.brand{width:164px;min-height:44px;flex-shrink:0;mix-blend-mode:lighten}
+.brand svg{width:100%;height:auto}
 .header nav{height:100%;gap:clamp(22px,2.6vw,50px);color:#bac0ca}
 .header nav a{position:relative;display:flex;align-items:center;height:100%}
 .header nav a[aria-current]{color:var(--fg)}
@@ -87,7 +88,7 @@ h3 svg{flex-shrink:0;color:#9da2ac}
 .list .info{padding:0}
 .list .info p{max-width:none}
 footer{margin-top:clamp(64px,7vw,120px);border-top:1px solid var(--line);color:var(--dim);padding:30px 0 45px;gap:24px;font-size:14px}
-footer .brand{font-size:16px;color:var(--fg)}
+footer .brand{width:118px}
 footer>a:last-child{margin-left:auto}
 .library{padding-top:64px}
 .library .heading{margin:16px 0 42px}
@@ -171,8 +172,7 @@ aside a:last-child{display:flex;gap:6px;align-items:center;color:var(--gold);mar
 }
 @media(max-width:850px){
   .header{height:68px;gap:30px}
-  .brand{font-size:18px;gap:8px}
-  .brand img{width:36px}
+  .brand{width:130px}
   .header nav{gap:20px}
   .search{width:36px;border:0;background:none;padding:8px}
   kbd,.search span{display:none}

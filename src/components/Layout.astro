@@ -3,6 +3,7 @@ import '@fontsource-variable/inter';
 import '@fontsource/ibm-plex-mono/latin-400.css';
 import '../style.css';
 import Icon from './Icon.astro';
+import Wordmark from './Wordmark.astro';
 import {entries,link,thumb,get} from '../wiki.js';
 const {title,description='An illustrated wiki of the Jovian fleet, its crews, and the megastructures they build above Jupiter.',image=get('physalia').cover.src}=Astro.props;
 const path=Astro.url.pathname;
@@ -16,7 +17,7 @@ const search=entries.map(e=>({title:e.title,role:e.role,url:link(e),img:thumb(e)
   <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
   <title>{title} · Loom</title>
   <meta name="description" content={description}/><meta name="theme-color" content="#0a0c10"/>
-  <link rel="icon" type="image/svg+xml" href="/mark.svg"/>
+  <link rel="icon" type="image/svg+xml" href="/orbit.svg"/>
   {path==='/404/'?<meta name="robots" content="noindex"/>:<link rel="canonical" href={new URL(path,Astro.site)}/>}
   <meta property="og:title" content={title+' · Loom'}/><meta property="og:description" content={description}/>
   <meta property="og:image" content={new URL(image,Astro.site)}/>
@@ -24,7 +25,7 @@ const search=entries.map(e=>({title:e.title,role:e.role,url:link(e),img:thumb(e)
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
   <header class="topbar"><div class="wrap header">
-    <a class="brand" href="/" aria-label="Loom home"><img src="/mark.svg" width="44" height="40" alt=""/>LOOM</a>
+    <Wordmark/>
     <nav aria-label="Main">{nav.map(([label,url])=><a href={url} aria-current={path===url || (url==='/#fleet'&&path.startsWith('/wiki/'))?'page':undefined}>{label}</a>)}</nav>
     <div class="tools">
       <button class="search" aria-label="Search the wiki" aria-haspopup="dialog"><Icon name="search" size={18}/><span>Search wiki</span><kbd>/</kbd></button>
@@ -32,7 +33,7 @@ const search=entries.map(e=>({title:e.title,role:e.role,url:link(e),img:thumb(e)
     </div>
   </div></header>
   <main id="main"><slot/></main>
-  <footer class="wrap"><a class="brand" href="/"><img src="/mark.svg" width="32" height="32" alt=""/>LOOM</a><span class="mono">The Jovian fleet</span><a href="#top">Back to top ↑</a></footer>
+  <footer class="wrap"><Wordmark/><span class="mono">The Jovian fleet</span><a href="#top">Back to top ↑</a></footer>
   <dialog id="find" aria-label="Search wiki" data-entries={JSON.stringify(search)}>
     <div class="searchline"><Icon name="search"/><input type="search" placeholder="Search ships, people, places…" aria-label="Search wiki" autocomplete="off" autofocus/><button class="icon exit" aria-label="Close search"><Icon name="close"/></button></div>
     <div id="results" aria-live="polite"></div>
