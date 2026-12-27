@@ -1,0 +1,68 @@
+---
+import Layout from '../../../components/Layout.astro';
+import Icon from '../../../components/Icon.astro';
+import {assets,photo,subjectUrl} from '../../../diary.js';
+import {get,link} from '../../../wiki.js';
+
+export function getStaticPaths() {
+  return assets.map(asset=>({params:{subject:asset.entry,component:asset.slug},props:{asset}}));
+}
+const {asset}=Astro.props;
+const entry=get(asset.entry);
+---
+<Layout title={asset.title+' · Asset diary'} description={'Approved renders and design notes for '+asset.title+', '+asset.subject+'.'} image={photo(asset,asset.approvals[0])}>
+  <div class="wrap library diary">
+    <nav class="mono" aria-label="Breadcrumb">
+      <a href="/asset-diary/">Asset diary</a> / <a href={subjectUrl(entry.id)}>{entry.title}</a>
+    </nav>
+    <h1 id={asset.id+'-title'}>{asset.title}</h1>
+    <article id={asset.id} aria-labelledby={asset.id+'-title'}>
+      <div class="byline">
+        <span class="mono">{asset.subject}</span>
+        <a class="mono" href={link(entry)}>{entry.title} in the fleet index <Icon name="up" size={15}/></a>
+      </div>
+      <ol>
+        {asset.approvals.map((stage,i)=>
+          <li id={asset.id+'-'+stage.id}>
+            <a data-photo data-label={asset.title+' · '+stage.title} class="print" href={photo(asset,stage)}>
+              <img alt={stage.alt} src={photo(asset,stage)} loading={i===0?'eager':'lazy'}/>
+              <span class="expand"><Icon name="expand" size={16}/></span>
+            </a>
+            <div class="note">
+              <div class="mono">Approved · {stage.revision}</div>
+              <h2>{stage.title}</h2>
+              <p>{stage.note}</p>
+            </div>
+          </li>
+        )}
+      </ol>
+    </article>
+
+  </div>
+</Layout>
+<style>
+  .diary{max-width:1280px}
+  h1{margin:16px 0 clamp(36px,5vw,70px)}
+  article{border-top:1px solid var(--line);padding-top:26px}
+  nav{display:flex;gap:12px;flex-wrap:wrap;color:var(--dim)}
+  nav a{color:var(--gold)}
+  nav a:hover{color:var(--fg)}
+  .byline,.byline a{display:flex;align-items:center;gap:8px}
+  .byline{justify-content:space-between;margin-bottom:26px;flex-wrap:wrap;gap:14px}
+  .byline a,.note .mono{color:var(--gold)}
+  .byline a:hover{color:var(--fg)}
+  ol{margin:0;list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:52px clamp(24px,4vw,60px)}
+  .print{display:block;background:radial-gradient(ellipse at 50% 45%,#303641,#11141a 80%);position:relative;aspect-ratio:3/2;cursor:zoom-in}
+  .print img{width:100%;height:100%;object-fit:contain}
+  .note{margin-top:24px}
+  h2{font-size:clamp(26px,2vw,34px);margin:10px 0 12px}
+  p{max-width:54ch;line-height:1.75}
+  li:first-child{grid-column:1/-1;display:grid;grid-template-columns:1.9fr 1fr;align-items:center;gap:clamp(24px,4vw,60px);padding-bottom:48px;border-bottom:1px solid var(--line)}
+  li:first-child .note{margin:0}
+  @media(max-width:760px){
+    .diary{padding-top:40px}
+    ol{grid-template-columns:1fr;gap:36px}
+    li:first-child{display:block;padding:0;border:none}
+    .note,li:first-child .note{margin-top:18px}
+  }
+</style>

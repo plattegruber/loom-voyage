@@ -1,0 +1,9 @@
+---
+import DiaryIndex from '../../../components/DiaryIndex.astro';
+import {subjects} from '../../../diary.js';
+
+export function getStaticPaths() {
+  return subjects.map(subject=>({params:{subject:subject.id},props:{subject}}));
+}
+---
+<DiaryIndex subject={Astro.props.subject}/>
