@@ -107,6 +107,13 @@
         "title": "Two guides and a pair of rings",
         "note": "Two roller collars guide the narrow truss as it slides out from the refinery. Beyond them, a pair of nested rings lets the whole Bow turn while each projector follows its own sail.",
         "alt": "A dark open truss passes through two rectangular guides on its way to a large ivory and bronze gimbal above Jupiter."
+        },
+        {
+          "id": "blockout",
+          "revision": "G02 v03 Gyroscope",
+          "title": "A broad band around the pivot",
+          "note": "The 28-metre ivory band wraps around a narrower truss connection. Inside it, two rings turn at right angles to each other to aim all 287 projectors together.",
+          "alt": "A narrow round collar joins the truss to a broad ivory band. A bronze ring crosses the upright steel ring inside it."
       }
     ]
   }
