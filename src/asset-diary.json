@@ -42,5 +42,21 @@
         "alt": "Finished P03 model with faded Argosy lettering, a chipped teal band and patches of exposed grey metal."
       }
     ]
+  },
+  {
+    "id": "argosy-projector",
+    "slug": "projector",
+    "title": "Argosy laser projector",
+    "entry": "argosy",
+    "subject": "The Bow",
+    "approvals": [
+      {
+        "id": "direction",
+        "revision": "G01 v02 B",
+        "title": "Initial render",
+        "note": "Six gold panels meet around a recessed lens. The fine seams disappear down the row, leaving the blue-white light to show which projectors are following a sail.",
+        "alt": "Gold hexagonal plates along the Bow with a blue-white light glowing inside the nearest recessed lens and a distant silver sail above."
+      }
+    ]
   }
 ]
