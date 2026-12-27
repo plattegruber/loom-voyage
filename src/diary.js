@@ -14,9 +14,9 @@ export const universal = [
 
 const rules = {
   argosy: [
-    ['Keep the Bow open', 'Leave dark gaps between the gold projector faces. From across the quay, each bank should catch the light in turn as it tilts.'],
-    ['Hang the stores in rows', 'Keep the two rows of large spheres visible below the refinery. Tuck the four smaller reserves into the gaps and leave daylight between the curved seats and their braces.'],
-    ['Use colour to find the fittings', 'Run a teal belt and a fine copper line around the ivory shell. Leave room above the belt for the faded navy mark. Put the strongest accents where the crew needs to find a handle or a service panel.']
+    ['Weather ceramic more than metal', 'Let the ivory coating fade to mill grey in broad, uneven patches. Keep adjacent metalwork cleaner, with small chips around fasteners and polished edges where gloves or tools make contact.'],
+    ['Give each colour a job', 'Use warm ivory for ceramic panels and dark grey for structural metal. Pick out service areas in muted teal, keep copper accents narrow and save bright orange for controls the crew can grab.'],
+    ['Let markings show their age', 'Fade the navy Argosy mark along with the paint beneath it. Keep service labels, inspection stickers and hazard symbols sharper so a crew member can still read them up close.']
   ]
 };
 
