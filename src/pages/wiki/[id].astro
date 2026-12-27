@@ -4,11 +4,12 @@ import Icon from '../../components/Icon.astro';
 import Register from '../../components/Register.astro';
 import Plates from '../../components/Plates.astro';
 import Card from '../../components/Card.astro';
+import ComponentPlan from '../../components/ComponentPlan.astro';
 import {anchor,entries,get,link} from '../../wiki.js';
 export function getStaticPaths(){return entries.map(entry=>({params:{id:entry.id},props:{entry}}))}
 const {entry:e}=Astro.props;
 const related=e.related.map(get);
-const sections=e.sections.map(s=>[anchor(s),s.heading]);
+const sections=e.sections.flatMap(s=>[[anchor(s),s.heading],...(s.groups ? [['components','Component plan']] : [])]);
 if(e.plans.length)sections.push(['views','Orthographic views']);
 if(e.original)sections.push(['compare','Compare revisions']);
 const terms=entries.filter(x=>x.id!==e.id).flatMap(x=>[x.title,...(x.aliases||[])].map(t=>[t,x]));
@@ -35,6 +36,7 @@ const mention=t=>terms.find(([term])=>term===t)?.[1];
         {e.sections.map(s=><section id={anchor(s)}>
           {s.kind==='film'&&<div class="kicker mono">Film</div>}
           {s.kind==='fleet'&&<div class="kicker mono">Fleet register</div>}
+          {s.kind==='design-notes'&&<div class="kicker mono">Living design note · {s.edition} · In progress</div>}
           <h2>{s.heading}</h2>
           {s.paragraphs.map(p=><p>{p.split(match).map(t=>mention(t)?<a href={link(mention(t))}>{t}</a>:t)}</p>)}
           {s.image&&<a class="illustration" href={s.image.src} data-photo data-label={s.heading}><img src={s.image.src} loading="lazy" alt={s.image.alt}/><span class="expand"><Icon name="expand" size={16}/></span></a>}
@@ -57,6 +59,7 @@ const mention=t=>terms.find(([term])=>term===t)?.[1];
             {s.technical.notes.map(t=><p>{t}</p>)}
             {s.technical.source&&<p class="note"><a href={s.technical.source[1]}>{s.technical.source[0]}</a></p>}
           </div>}
+          {s.groups&&<ComponentPlan groups={s.groups} next={s.next}/>}
           {s.kind==='fleet'&&<Register image={e.cover.src}/>}
           {s.kind==='reach'&&<Plates items={e.stages}/>}
         </section>)}
