@@ -56,6 +56,13 @@
         "title": "Initial render",
         "note": "Six gold panels meet around a recessed lens. The fine seams disappear down the row, leaving the blue-white light to show which projectors are following a sail.",
         "alt": "Gold hexagonal plates along the Bow with a blue-white light glowing inside the nearest recessed lens and a distant silver sail above."
+      },
+      {
+        "id": "blockout",
+        "revision": "G02 v01 B40",
+        "title": "A lens below the surface",
+        "note": "The glass sits 40 centimetres below the gold. Two steps around the lens catch the light as the plate turns, so the depth stays visible even at a shallow angle.",
+        "alt": "Two neighbouring gold projectors tilt apart, revealing the stepped rings around a dark lens and a bright blue-white one."
       }
     ]
   }
