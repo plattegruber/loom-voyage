@@ -58,15 +58,15 @@
         "src": "/media/argosy/bow-a03.webp",
         "alt": "A03 concept with five tanks visible beneath the refinery and an open truss spanning the dark gap to a broad, shallow gold dome."
       },
-      "next": "The truss and gimbal now have their approved finish. Next we’ll fit the 287 laser projectors to the shallow dome and check how the heads track as the truss retracts and the gimbal turns.",
+      "next": "The standalone laser array is approved. All 287 projectors are mounted on the shallow dome. Next we’ll fit the truss socket to the refinery spine, check hull clearance at full tilt and revisit the gold reflections under the ship’s final lighting.",
       "groups": [
         {
           "name": "Moving the laser array",
           "parts": [
             {
               "name": "Hull socket and telescoping truss",
-              "status": "In progress",
-              "task": "Two pairs of roller guides carry the sliding sections. Each joint travels 40 metres. Fit the fixed sleeve to the refinery spine and check the dome against the hull at full tilt.",
+              "status": "Approved",
+              "task": "Two sliding joints share the 80-metre stroke. Each travels 40 metres in 80 seconds, leaving both rail sections supported at full extension.",
               "link": [
                 "/asset-diary/argosy/bow/#argosy-bow-secondary",
                 "See the approved three-section truss"
@@ -74,8 +74,8 @@
             },
             {
               "name": "Gimbal and drive",
-              "status": "In progress",
-              "task": "The deep outer ring surrounds two perpendicular pivots. The ivory guards have weathered more than the bronze drive. Check the fitted array at the limits of its 15° travel in each direction.",
+              "status": "Approved",
+              "task": "The gimbal tips the fitted dome up to 15° each way on two perpendicular axes. The ivory guards show more wear than the bronze drive.",
               "link": [
                 "/asset-diary/argosy/bow/#argosy-bow-finish",
                 "See the approved gimbal finish"
@@ -84,12 +84,12 @@
             {
               "name": "Power, cooling and control lines",
               "status": "In progress",
-              "task": "Paired sleeves now telescope inside the truss. Distribution blocks sit at two points along each rib. The rotary connections inside the pivots and the final runs to each projector still need a fit check."
+              "task": "A crosspiece on each mount supports the two cooling rods. The rotary transfers inside the gimbal and the supply connections to the refinery still need a service check."
             },
             {
               "name": "Motion controls",
               "status": "In progress",
-              "task": "The model takes 80 seconds to cover the 80-metre stroke, easing into each stop. Coordinate the gimbal, individual tracking heads and laser pulses so the outermost heads keep the sail in sight."
+              "task": "The motion study combines extension, two-axis steering and independent projector pulses. Connect the controls to live sail positions and check tracking at the rim."
             }
           ]
         },
@@ -98,13 +98,17 @@
           "parts": [
             {
               "name": "Hub, radial ribs and rim",
-              "status": "In progress",
-              "task": "Eighteen tapered ribs carry the shallow curve from the hub to the rim. Check the routes behind each bank so the crew can reach the drives and cooling lines."
+              "status": "Approved",
+              "task": "Eighteen tapered ribs carry the shallow curve out to the rim. The open rear frame leaves room to reach the drives behind the gold plates.",
+              "link": [
+                "/asset-diary/argosy/bow/#argosy-bow-assembly",
+                "See the approved laser array"
+              ]
             },
             {
               "name": "Projector seats and clearances",
-              "status": "In progress",
-              "task": "Check the B40 drives and cooler connections at each of the 287 seats. Watch the corners of neighbouring plates as the heads turn, then revisit the gold reflections under the final space lighting.",
+              "status": "Approved",
+              "task": "All 287 B40 drives and their cooling mounts fit the frame. Even as the heads tilt, neighbouring plates have at least 1.43 metres of clearance in the model.",
               "link": [
                 "/asset-diary/argosy/projector/#argosy-projector-array",
                 "Approved B40 projector"
@@ -118,7 +122,7 @@
             {
               "name": "Refinery spine and shell",
               "status": "In progress",
-              "task": "Tie the truss socket, tank hangers and gantry into the central frame. Leave machinery visible between removable ceramic plates."
+              "task": "Tie the truss socket, tank hangers and gantry into the refinery spine. Check the retracted array against the hull at full tilt. Leave machinery visible between removable ceramic plates."
             },
             {
               "name": "Ice intake and transfer carriage",

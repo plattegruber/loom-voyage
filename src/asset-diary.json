@@ -135,6 +135,13 @@
         "title": "Years in service",
         "note": "The ivory coating has worn back to grey in patches, taking the last letters of ARGOSY with it. The bronze drive carries a light patina, while the newer lifting instructions stand out beside the handles.",
         "alt": "A faded Argosy emblem on the curved ivory guard between teal stripes. Two orange handles sit below crisp lift markings."
+      },
+      {
+        "id": "assembly",
+        "revision": "G05 v01",
+        "title": "All 287 projectors in place",
+        "note": "The truss draws the array 80 metres towards the refinery. As the gimbal tips the whole dome, each gold plate can still turn on its own bearing to follow a sail.",
+        "alt": "The shallow dome of gold hexagons seen at an angle, with blue lenses at their centres and the outline of the refinery behind them."
       }
     ]
   }
