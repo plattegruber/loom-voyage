@@ -63,6 +63,13 @@
         "title": "A lens below the surface",
         "note": "The glass sits 40 centimetres below the gold. Two steps around the lens catch the light as the plate turns, so the depth stays visible even at a shallow angle.",
         "alt": "Two neighbouring gold projectors tilt apart, revealing the stepped rings around a dark lens and a bright blue-white one."
+      },
+      {
+        "id": "secondary",
+        "revision": "G03 v02",
+        "title": "Depth behind the glass",
+        "note": "Six raised clips bridge the seams in the gold. Behind the curved glass, the light sits another 1.2 metres back. Seen from the side, it shifts against the rings around it.",
+        "alt": "Close view of the blue-white light deep inside the curved glass, with six raised metal clips around the dark rim."
       }
     ]
   }
