@@ -84,6 +84,13 @@
         "title": "Two ages of paint",
         "note": "The crew keeps the laser optics and gold plating spotless. On the back of the drive, the Argosy insignia has faded with the ceramic coating, while newer inspection labels still stand out.",
         "alt": "A faded Argosy mark on a worn ivory service hatch beside a crisp laser warning, a B40 identification tag and an orange handle."
+      },
+      {
+        "id": "array",
+        "revision": "G05 v02",
+        "title": "Light across the Bow",
+        "note": "As the projectors turn, a band of light travels across the gold. Even from a distance, you can follow the curve of the Bow by the reflections alone.",
+        "alt": "Rows of gold hexagons with dark blue lenses tilt away to the right. A bright band crosses the plates near the centre of the array."
       }
     ]
   }
