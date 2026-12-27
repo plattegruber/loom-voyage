@@ -14,6 +14,7 @@ export const universal = [
 
 const rules = {
   argosy: [
+    ['Keep optical surfaces pristine', 'The crew meticulously maintains the lasers and gold plating. Keep lenses clear and reflections sharp across the gold. Let exposed housings and access panels show their age.'],
     ['Weather ceramic more than metal', 'Let the ivory coating fade to mill grey in broad, uneven patches. Keep adjacent metalwork cleaner, with small chips around fasteners and polished edges where gloves or tools make contact.'],
     ['Give each colour a job', 'Use warm ivory for ceramic panels and dark grey for structural metal. Pick out service areas in muted teal, keep copper accents narrow and save bright orange for controls the crew can grab.'],
     ['Let markings show their age', 'Fade the navy Argosy mark along with the paint beneath it. Keep service labels, inspection stickers and hazard symbols sharper so a crew member can still read them up close.']
