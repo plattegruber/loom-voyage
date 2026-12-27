@@ -93,5 +93,21 @@
         "alt": "Rows of gold hexagons with dark blue lenses tilt away to the right. A bright band crosses the plates near the centre of the array."
       }
     ]
+  },
+  {
+    "id": "argosy-bow",
+    "slug": "bow",
+    "title": "Argosy Bow assembly",
+    "entry": "argosy",
+    "subject": "Truss and gimbal",
+    "approvals": [
+      {
+        "id": "direction",
+        "revision": "G01 v03",
+        "title": "Two guides and a pair of rings",
+        "note": "Two roller collars guide the narrow truss as it slides out from the refinery. Beyond them, a pair of nested rings lets the whole Bow turn while each projector follows its own sail.",
+        "alt": "A dark open truss passes through two rectangular guides on its way to a large ivory and bronze gimbal above Jupiter."
+      }
+    ]
   }
 ]

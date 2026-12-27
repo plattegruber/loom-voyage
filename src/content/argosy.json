@@ -66,12 +66,16 @@
             {
               "name": "Hull socket and telescoping truss",
               "status": "In progress",
-              "task": "Anchor the outer truss to the refinery. Slide a narrower section through it and check the guides, stops and locks at both ends of travel."
+              "task": "Test the two roller collars on the fixed sleeve. Check that both still grip the inner rails when the Bow reaches full extension.",
+              "link": [
+                "/asset-diary/argosy/bow/#argosy-bow-direction",
+                "Approved truss and gimbal concept"
+              ]
             },
             {
               "name": "Gimbal and drive",
               "status": "In progress",
-              "task": "Fit a two-axis bearing between the moving truss and the dome hub. Test pitch and yaw together with the truss drawn in."
+              "task": "Fit the nested gimbal rings between the sliding truss and the dome hub. Check the clearance to the spokes as both rings turn with the truss drawn in."
             },
             {
               "name": "Power, cooling and control lines",
