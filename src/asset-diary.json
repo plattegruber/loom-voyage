@@ -48,14 +48,14 @@
     "slug": "projector",
     "title": "Argosy laser projector",
     "entry": "argosy",
-    "subject": "The Bow",
+    "subject": "Laser array",
     "approvals": [
       {
         "id": "direction",
         "revision": "G01 v02 B",
         "title": "Initial render",
         "note": "Six gold panels meet around a recessed lens. The fine seams disappear down the row, leaving the blue-white light to show which projectors are following a sail.",
-        "alt": "Gold hexagonal plates along the Bow with a blue-white light glowing inside the nearest recessed lens and a distant silver sail above."
+        "alt": "Gold hexagonal plates along the laser array with a blue-white light glowing inside the nearest recessed lens and a distant silver sail above."
       },
       {
         "id": "blockout",
@@ -88,8 +88,8 @@
       {
         "id": "array",
         "revision": "G05 v02",
-        "title": "Light across the Bow",
-        "note": "As the projectors turn, a band of light travels across the gold. Even from a distance, you can follow the curve of the Bow by the reflections alone.",
+        "title": "Light across the laser array",
+        "note": "As the projectors turn, a band of light travels across the gold. Even from a distance, you can follow the curve of the array by the reflections alone.",
         "alt": "Rows of gold hexagons with dark blue lenses tilt away to the right. A bright band crosses the plates near the centre of the array."
       }
     ]
@@ -97,7 +97,7 @@
   {
     "id": "argosy-bow",
     "slug": "bow",
-    "title": "Argosy Bow assembly",
+    "title": "Argosy laser array",
     "entry": "argosy",
     "subject": "Truss and gimbal",
     "approvals": [
@@ -105,7 +105,7 @@
         "id": "direction",
         "revision": "G01 v03",
         "title": "Two guides and a pair of rings",
-        "note": "Two roller collars guide the narrow truss as it slides out from the refinery. Beyond them, a pair of nested rings lets the whole Bow turn while each projector follows its own sail.",
+        "note": "Two roller collars guide the narrow truss as it slides out from the refinery. Beyond them, a pair of nested rings lets the whole array turn while each projector follows its own sail.",
         "alt": "A dark open truss passes through two rectangular guides on its way to a large ivory and bronze gimbal above Jupiter."
       },
       {
@@ -119,7 +119,7 @@
         "id": "secondary",
         "revision": "G03 v02",
         "title": "Three sections, two sliding joints",
-        "note": "The two sliding sections each travel 40 metres. Splitting the stroke keeps the Bow’s full reach and leaves more of each rail inside its guide at full extension.",
+        "note": "The two sliding sections each travel 40 metres. Splitting the stroke keeps the array’s full reach and leaves more of each rail inside its guide at full extension.",
         "alt": "Three lengths of open truss step down in size between the hull and the gyroscope. Two pairs of roller collars mark the sliding joints."
       },
       {

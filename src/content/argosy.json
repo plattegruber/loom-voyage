@@ -8,7 +8,7 @@
   "summary": "Argosy sends its own fleet of Dredgers out on beams of light. The boats bring home the ice that keeps Loom moving.",
   "cover": {
     "src": "/media/argosy/bow-over-jupiter.webp",
-    "alt": "The gold Bow arches over the refinery and its two banks of storage tanks against the clouds of Jupiter."
+    "alt": "The gold laser array arches over the refinery and its two banks of storage tanks against the clouds of Jupiter."
   },
   "facts": [
     {
@@ -40,7 +40,7 @@
     {
       "heading": "Beam watch",
       "paragraphs": [
-        "Watch the dark gaps between the gold faces. A whole stretch of the Bow tilts away, then catches the light again. Far out beyond the local traffic, another Dredger is presenting five kilometres of silver sail to the refinery.",
+        "Watch the dark gaps between the gold faces. A whole stretch of the laser array tilts away, then catches the light again. Far out beyond the local traffic, another Dredger is presenting five kilometres of silver sail to the refinery.",
         "Tens of thousands of Argosy’s boats can be away at once. Only some of them need the beam at any given time. The others are coasting, matching a fragment’s drift or bringing their catch home."
       ],
       "kind": "film",
@@ -48,20 +48,20 @@
     },
     {
       "kind": "design-notes",
-      "heading": "A new Bow for Argosy",
+      "heading": "Argosy’s laser array",
       "edition": "A03",
       "paragraphs": [
-        "In the film, the Bow arches over the refinery. This working design moves all 287 projectors onto a wider, gently curved dome. A single open truss spans the gap between the dome and the ship.",
+        "Argosy’s 287 laser projectors sit on a broad, shallow dome. A single open truss spans the gap between the dome and the ship.",
         "The truss slowly extends and retracts along the centreline. A gimbal at its outer end tips the whole dome to aim the array. Each projector still turns on its own bearing to follow a sail."
       ],
       "image": {
         "src": "/media/argosy/bow-a03.webp",
         "alt": "A03 concept with five tanks visible beneath the refinery and an open truss spanning the dark gap to a broad, shallow gold dome."
       },
-      "next": "The Bow’s three-section truss, gimbal and service hardware are approved. Next we’ll compare fresh and weathered finishes on the curved guards, bearings and access platform. The shallow dome still needs its full set of 287 fitted projectors.",
+      "next": "The laser array’s three-section truss, gimbal and service hardware are approved. Next we’ll compare fresh and weathered finishes on the curved guards, bearings and access platform. The shallow dome still needs its full set of 287 fitted projectors.",
       "groups": [
         {
-          "name": "Moving the Bow",
+          "name": "Moving the laser array",
           "parts": [
             {
               "name": "Hull socket and telescoping truss",
@@ -165,7 +165,7 @@
     {
       "heading": "Between arrivals",
       "paragraphs": [
-        "It’s possible to spend a whole watch up on the Bow without seeing a boat. At this distance a change of course out in the dark looks like a small turn of the projector in front of you. The light from that turn may still be on its way when the watch changes."
+        "It’s possible to spend a whole watch on the laser array without seeing a boat. At this distance a change of course out in the dark looks like a small turn of the projector in front of you. The light from that turn may still be on its way when the watch changes."
       ],
       "image": {
         "src": "/media/argosy/signal-watch.webp",
@@ -183,14 +183,14 @@
       ],
       "image": {
         "src": "/media/argosy/signal-turn.webp",
-        "alt": "Seen along the Bow, rows of gold projectors turn from shadow into sunlight."
+        "alt": "Seen along the array, rows of gold projectors turn from shadow into sunlight."
       }
     },
     {
       "heading": "An eye in every hexagon",
       "paragraphs": [
         "The blue circle at the centre of each gold hexagon is the mouth of a laser projector. Follow one as the surrounding faces tilt. The aperture turns with the gold plate, on a bearing of its own.",
-        "The long sweep across the Bow comes from a succession of small movements. One group picks up a departing boat while its neighbours finish with another. Viewed from the quay, the whole arch seems to ripple."
+        "The long sweep across the array comes from a succession of small movements. One group picks up a departing boat while its neighbours finish with another. Viewed from the quay, the whole dome seems to ripple."
       ],
       "image": {
         "src": "/media/argosy/projectors.webp",
@@ -206,39 +206,40 @@
       }
     },
     {
-      "heading": "Behind the Bow",
+      "kind": "behind-the-bow",
+      "heading": "Behind the laser array",
       "paragraphs": [
-        "From the other side, almost all the gold disappears. Two open towers rise out of the plant. The wide space between their slender rails gives each tower its depth. Fine stays run from the arch to the hull, and a ranging instrument hangs in the opening.",
-        "A projector has to start turning, settle and hold its aim. Each change of target puts a small twist into the frame. The long diagonal braces spread that load out along the arch so a neighbour can keep its beam on a different boat."
+        "Follow the truss out from the refinery. The first pair of roller guides stays with the hull. The second pair rides on the middle section, carrying the innermost rails and the gimbal farther out.",
+        "The broad ivory band at the end of the truss houses two rings. One turns the dome from side to side and the other tips it up and down. Each projector can still follow a different sail."
       ],
       "image": {
-        "src": "/media/argosy/suspension.webp",
-        "alt": "The backs of the projectors, open towers and fine stays supporting the ranging instrument."
+        "src": "/media/asset-diary/argosy-bow/secondary.webp",
+        "alt": "Three sections of open truss connect the refinery to the gimbal behind the laser array."
       },
       "technical": {
-        "kind": "Structure · model dimensions",
-        "title": "Daylight through the towers",
-        "intro": "Look at the top of each tower where it meets the Bow. Four thin rails stand apart at the corners, tied together by diagonals. Most of the apparent width of the tower is empty space.",
+        "kind": "Structure · motion study",
+        "title": "Two joints share the travel",
+        "intro": "Each joint slides 40 metres. The two move together, taking 80 seconds to extend the array fully.",
         "columns": [
-          "Member",
-          "Cross section"
+          "Part",
+          "Range in the model"
         ],
         "rows": [
           [
-            "Main rail",
-            "1.38 × 1.16 m"
+            "Telescoping truss",
+            "80 m"
           ],
           [
-            "Side brace",
-            "42 × 49 cm"
+            "Gimbal yaw",
+            "±15°"
           ],
           [
-            "Suspended instrument stay",
-            "33 cm diameter"
+            "Gimbal pitch",
+            "±15°"
           ]
         ],
         "notes": [
-          "The dimensions describe the visual design. Actual pointing accuracy would depend on how much the structure flexes and how quickly vibration dies away."
+          "The motion study uses simplified projector heads. The drives and cooling connections still need a clearance check against the surrounding frame."
         ]
       }
     },
@@ -381,7 +382,7 @@
   "studies": [
     {
       "src": "/media/argosy/beam-shift.webp",
-      "alt": "Gold projector faces turning at different angles on the Bow.",
+      "alt": "Gold projector faces turning at different angles on the laser array.",
       "label": "Changing targets"
     }
   ]
