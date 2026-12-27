@@ -58,7 +58,7 @@
         "src": "/media/argosy/bow-a03.webp",
         "alt": "A03 concept with five tanks visible beneath the refinery and an open truss spanning the dark gap to a broad, shallow gold dome."
       },
-      "next": "The laser array’s three-section truss, gimbal and service hardware are approved. Next we’ll compare fresh and weathered finishes on the curved guards, bearings and access platform. The shallow dome still needs its full set of 287 fitted projectors.",
+      "next": "The truss and gimbal now have their approved finish. Next we’ll fit the 287 laser projectors to the shallow dome and check how the heads track as the truss retracts and the gimbal turns.",
       "groups": [
         {
           "name": "Moving the laser array",
@@ -75,10 +75,10 @@
             {
               "name": "Gimbal and drive",
               "status": "In progress",
-              "task": "The deep outer ring extends beyond the truss adapter. The nested rings turn on perpendicular axes, with 15° of travel each way in the model. Lift handles and inspection covers now mark the service points. Check how the finish wears around each catch.",
+              "task": "The deep outer ring surrounds two perpendicular pivots. The ivory guards have weathered more than the bronze drive. Check the fitted array at the limits of its 15° travel in each direction.",
               "link": [
-                "/asset-diary/argosy/bow/#argosy-bow-hardware",
-                "See the approved gimbal hardware"
+                "/asset-diary/argosy/bow/#argosy-bow-finish",
+                "See the approved gimbal finish"
               ]
             },
             {
@@ -104,7 +104,7 @@
             {
               "name": "Projector seats and clearances",
               "status": "In progress",
-              "task": "Simplified heads mark all 287 positions. Fit the approved B40 projectors with their drives and coolers, checking neighbouring corners from centre to rim. Revisit the gold reflections under the final space lighting.",
+              "task": "Check the B40 drives and cooler connections at each of the 287 seats. Watch the corners of neighbouring plates as the heads turn, then revisit the gold reflections under the final space lighting.",
               "link": [
                 "/asset-diary/argosy/projector/#argosy-projector-array",
                 "Approved B40 projector"
