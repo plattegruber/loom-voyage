@@ -107,13 +107,20 @@
         "title": "Two guides and a pair of rings",
         "note": "Two roller collars guide the narrow truss as it slides out from the refinery. Beyond them, a pair of nested rings lets the whole Bow turn while each projector follows its own sail.",
         "alt": "A dark open truss passes through two rectangular guides on its way to a large ivory and bronze gimbal above Jupiter."
-        },
-        {
-          "id": "blockout",
-          "revision": "G02 v03 Gyroscope",
-          "title": "A broad band around the pivot",
-          "note": "The 28-metre ivory band wraps around a narrower truss connection. Inside it, two rings turn at right angles to each other to aim all 287 projectors together.",
-          "alt": "A narrow round collar joins the truss to a broad ivory band. A bronze ring crosses the upright steel ring inside it."
+      },
+      {
+        "id": "blockout",
+        "revision": "G02 v03 Gyroscope",
+        "title": "A broad band around the pivot",
+        "note": "The 28-metre ivory band wraps around a narrower truss connection. Inside it, two rings turn at right angles to each other to aim all 287 projectors together.",
+        "alt": "A narrow round collar joins the truss to a broad ivory band. A bronze ring crosses the upright steel ring inside it."
+      },
+      {
+        "id": "secondary",
+        "revision": "G03 v02",
+        "title": "Three sections, two sliding joints",
+        "note": "The two sliding sections each travel 40 metres. Splitting the stroke keeps the Bow’s full reach and leaves more of each rail inside its guide at full extension.",
+        "alt": "Three lengths of open truss step down in size between the hull and the gyroscope. Two pairs of roller collars mark the sliding joints."
       }
     ]
   }
