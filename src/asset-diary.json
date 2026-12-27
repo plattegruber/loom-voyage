@@ -121,6 +121,13 @@
         "title": "Three sections, two sliding joints",
         "note": "The two sliding sections each travel 40 metres. Splitting the stroke keeps the Bow’s full reach and leaves more of each rail inside its guide at full extension.",
         "alt": "Three lengths of open truss step down in size between the hull and the gyroscope. Two pairs of roller collars mark the sliding joints."
+      },
+      {
+        "id": "hardware",
+        "revision": "G03 v03",
+        "title": "Access to the bearings",
+        "note": "Orange handles mark where the crew can lift the ivory guards. Inside the gimbal, small inspection covers give access to the bronze drive without taking the ring apart.",
+        "alt": "Pairs of orange handles sit on curved ivory panels between teal stripes. The edge of the gimbal carries rows of fasteners above a bronze inner ring."
       }
     ]
   }

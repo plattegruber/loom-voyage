@@ -58,7 +58,7 @@
         "src": "/media/argosy/bow-a03.webp",
         "alt": "A03 concept with five tanks visible beneath the refinery and an open truss spanning the dark gap to a broad, shallow gold dome."
       },
-      "next": "The Bow’s three-section truss and two sliding joints are approved. Next we’ll check how the crew reaches the bearings and how power and coolant cross the moving joints. The shallow dome still needs its full set of 287 fitted projectors.",
+      "next": "The Bow’s three-section truss, gimbal and service hardware are approved. Next we’ll compare fresh and weathered finishes on the curved guards, bearings and access platform. The shallow dome still needs its full set of 287 fitted projectors.",
       "groups": [
         {
           "name": "Moving the Bow",
@@ -75,16 +75,16 @@
             {
               "name": "Gimbal and drive",
               "status": "In progress",
-              "task": "The deep outer ring extends beyond the truss adapter. The nested rings turn on perpendicular axes, with 15° of travel each way in the model. Check the drive covers and bearing access with the truss drawn in.",
+              "task": "The deep outer ring extends beyond the truss adapter. The nested rings turn on perpendicular axes, with 15° of travel each way in the model. Lift handles and inspection covers now mark the service points. Check how the finish wears around each catch.",
               "link": [
-                "/asset-diary/argosy/bow/#argosy-bow-blockout",
-                "See the approved gyroscope"
+                "/asset-diary/argosy/bow/#argosy-bow-hardware",
+                "See the approved gimbal hardware"
               ]
             },
             {
               "name": "Power, cooling and control lines",
               "status": "In progress",
-              "task": "Carry power, data and coolant along the sliding sections, through the two pivots and out along the ribs. Check the moving connections at both ends of travel and leave room to replace a line."
+              "task": "Paired sleeves now telescope inside the truss. Distribution blocks sit at two points along each rib. The rotary connections inside the pivots and the final runs to each projector still need a fit check."
             },
             {
               "name": "Motion controls",
