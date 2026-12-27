@@ -1,7 +1,7 @@
 ---
 import Layout from '../../../components/Layout.astro';
 import Icon from '../../../components/Icon.astro';
-import {assets,photo,subjectUrl} from '../../../diary.js';
+import {assets,photo,subjectUrl,componentPlan} from '../../../diary.js';
 import {get,link} from '../../../wiki.js';
 
 export function getStaticPaths() {
@@ -19,6 +19,7 @@ const entry=get(asset.entry);
     <article id={asset.id} aria-labelledby={asset.id+'-title'}>
       <div class="byline">
         <span class="mono">{asset.subject}</span>
+        {componentPlan(entry)&&<a class="mono" href={subjectUrl(entry.id)+'#components'}>{entry.title} component plan <Icon name="up" size={15}/></a>}
         <a class="mono" href={link(entry)}>{entry.title} in the fleet index <Icon name="up" size={15}/></a>
       </div>
       <ol>

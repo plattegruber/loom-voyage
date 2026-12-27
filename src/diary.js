@@ -5,6 +5,8 @@ export {assets};
 export const subjectUrl = id => `/asset-diary/${id}/`;
 export const assetUrl = asset => subjectUrl(asset.entry) + asset.slug + '/';
 export const photo = (asset,stage) => `/media/asset-diary/${asset.id}/${stage.id}.webp`;
+export const componentPlan = entry => entry.sections.find(s=>s.kind==='design-notes' && s.groups);
+export const inProgress = plan => plan.groups.flatMap(g=>g.parts).filter(p=>p.status==='In progress').length;
 
 export const universal = [
   ['Make the job visible', 'Start with the shapes that tell us what a machine does. Leave a gap around a moving part or an open frame around a tank so its outline survives at a distance.'],

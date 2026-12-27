@@ -1,27 +1,38 @@
 ---
 import Layout from './Layout.astro';
 import Icon from './Icon.astro';
-import {subjects,universal,photo,subjectUrl,assetUrl} from '../diary.js';
-import {number} from '../wiki.js';
+import ComponentPlan from './ComponentPlan.astro';
+import {subjects,universal,photo,subjectUrl,assetUrl,componentPlan,inProgress} from '../diary.js';
+import {number,link,anchor} from '../wiki.js';
 
 const {subject}=Astro.props;
+const plan=subject && componentPlan(subject);
 const items=subject ? subject.components.map(asset=>({
   href:assetUrl(asset), name:asset.title, src:photo(asset,asset.approvals[0]),
-  detail:asset.subject+' · '+asset.approvals.length+(asset.approvals.length===1?' approval':' approvals')
+  detail:asset.approvals.length+(asset.approvals.length===1?' approval':' approvals')+' · Latest approval '+asset.approvals.at(-1).revision
 })) : subjects.map(s=>({
   href:subjectUrl(s.id), name:s.title, src:s.cover.src,
-  detail:s.components.length+(s.components.length===1?' component':' components')
+  detail:(componentPlan(s)?inProgress(componentPlan(s))+' in progress · ':'')+s.components.length+(s.components.length===1?' approval history':' approval histories')
 }));
 const title=subject?.title || 'Asset diary';
 ---
 <Layout title={subject?title+' · Asset diary':title}
-  description={subject?'Style rules and approved component studies for '+title+'.':'The design rules behind Loom’s ships and equipment, with illustrated records of each approved component.'}
+  description={subject?'Component plan, style rules and illustrated approvals for '+title+'.':'Follow the component plans, design rules and approvals for Loom’s ships and equipment.'}
   image={items[0].src}>
   <slot/>
   <div class="wrap library workshop">
     {subject ? <nav class="mono" aria-label="Breadcrumb"><a href="/asset-diary/"><Icon name="left" size={14}/> Asset diary</a></nav>
       : <div class="kicker mono">Loom · Workshop</div>}
     <h1>{title}</h1>
+    {plan&&<>
+      <nav class="mono jump" aria-label="On this page">
+        <a href="#components">Component plan · {inProgress(plan)} in progress</a>
+        <a href="#rules">Style rules</a>
+        <a href="#index">Approval histories</a>
+        <a href={link(subject)+'#'+anchor(plan)}>Design note · {plan.edition} <Icon name="up" size={14}/></a>
+      </nav>
+      <ComponentPlan groups={plan.groups} next={plan.next} diary/>
+    </>}
     <div class="columns">
       <section aria-labelledby="rules">
         <h2 class="mono" id="rules">{subject?title+' style rules':'Universal style rules'}</h2>
@@ -33,7 +44,7 @@ const title=subject?.title || 'Asset diary';
         )}
       </section>
       <section aria-labelledby="index">
-        <h2 class="mono" id="index">{subject?'Components':'Subjects'}</h2>
+        <h2 class="mono" id="index">{subject?'Approval histories':'Subjects'}</h2>
         {items.map(item=>
           <a class="study" href={item.href}>
             <img src={item.src} alt=""/>
@@ -52,6 +63,8 @@ const title=subject?.title || 'Asset diary';
   .workshop{max-width:1280px}
   nav a{display:inline-flex;align-items:center;gap:8px;color:var(--gold)}
   nav a:hover{color:var(--fg)}
+  .jump{display:flex;flex-wrap:wrap;gap:12px 32px;border-block:1px solid var(--line);padding:16px 0}
+  .columns h2{scroll-margin-top:100px}
   .workshop h1{margin:16px 0 clamp(30px,4vw,62px)}
   .columns{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,7vw,120px)}
   h2.mono{border-top:1px solid var(--line);padding:18px 0 30px;color:var(--gold)}

@@ -58,7 +58,7 @@
         "src": "/media/argosy/bow-a03.webp",
         "alt": "A03 concept with five tanks visible beneath the refinery and an open truss spanning the dark gap to a broad, shallow gold dome."
       },
-      "next": "First, test the truss and gimbal with a simple disc in place of the mirrors. Find the closest position that clears the hull at full tilt, then check the view past the hull from the outermost projectors. Travel, speed and tilt limits are still open.",
+      "next": "The Bow’s three-section truss and two sliding joints are approved. Next we’ll check how the crew reaches the bearings and how power and coolant cross the moving joints. The shallow dome still needs its full set of 287 fitted projectors.",
       "groups": [
         {
           "name": "Moving the Bow",
@@ -66,26 +66,30 @@
             {
               "name": "Hull socket and telescoping truss",
               "status": "In progress",
-              "task": "Test the two roller collars on the fixed sleeve. Check that both still grip the inner rails when the Bow reaches full extension.",
+              "task": "Two pairs of roller guides carry the sliding sections. Each joint travels 40 metres. Fit the fixed sleeve to the refinery spine and check the dome against the hull at full tilt.",
               "link": [
-                "/asset-diary/argosy/bow/#argosy-bow-direction",
-                "Approved truss and gimbal concept"
+                "/asset-diary/argosy/bow/#argosy-bow-secondary",
+                "See the approved three-section truss"
               ]
             },
             {
               "name": "Gimbal and drive",
               "status": "In progress",
-              "task": "Fit the nested gimbal rings between the sliding truss and the dome hub. Check the clearance to the spokes as both rings turn with the truss drawn in."
+              "task": "The deep outer ring extends beyond the truss adapter. The nested rings turn on perpendicular axes, with 15° of travel each way in the model. Check the drive covers and bearing access with the truss drawn in.",
+              "link": [
+                "/asset-diary/argosy/bow/#argosy-bow-blockout",
+                "See the approved gyroscope"
+              ]
             },
             {
               "name": "Power, cooling and control lines",
               "status": "In progress",
-              "task": "Route cables and coolant lines through the sliding sections and around both pivots. Check for pinched loops as the truss closes."
+              "task": "Carry power, data and coolant along the sliding sections, through the two pivots and out along the ribs. Check the moving connections at both ends of travel and leave room to replace a line."
             },
             {
               "name": "Motion controls",
               "status": "In progress",
-              "task": "Ease the truss into each stop. Coordinate the dome and individual heads so a tracked sail stays in view while the array moves."
+              "task": "The model takes 80 seconds to cover the 80-metre stroke, easing into each stop. Coordinate the gimbal, individual tracking heads and laser pulses so the outermost heads keep the sail in sight."
             }
           ]
         },
@@ -95,12 +99,12 @@
             {
               "name": "Hub, radial ribs and rim",
               "status": "In progress",
-              "task": "Carry the shallow curve from the centre bearing to the outer ring. Leave access behind each bank for servicing the drives."
+              "task": "Eighteen tapered ribs carry the shallow curve from the hub to the rim. Check the routes behind each bank so the crew can reach the drives and cooling lines."
             },
             {
               "name": "Projector seats and clearances",
               "status": "In progress",
-              "task": "Lay out 287 seats on the curved frame. Try a centre group and a rim group first, checking neighbouring corners, cooling connections and reflections in space.",
+              "task": "Simplified heads mark all 287 positions. Fit the approved B40 projectors with their drives and coolers, checking neighbouring corners from centre to rim. Revisit the gold reflections under the final space lighting.",
               "link": [
                 "/asset-diary/argosy/projector/#argosy-projector-array",
                 "Approved B40 projector"
@@ -119,12 +123,12 @@
             {
               "name": "Ice intake and transfer carriage",
               "status": "In progress",
-              "task": "Set the doors and sliding jaws at the end opposite the dome. Check that a Dredger can release its ice and back clear before the carriage withdraws."
+              "task": "Try the comet ice intake opposite the dome, clear of the tanks and tanker berth. Check that a Dredger can release its ice into the sliding jaws and back clear before the carriage withdraws."
             },
             {
               "name": "Tank cradles and fuel lines",
               "status": "In progress",
-              "task": "Fit the suspended tank rows beneath the new hull. Trace the outlet pipes to the small-ship posts and the separate tanker connection.",
+              "task": "Keep the tank rows suspended beneath the hull. Review the extra decals and cleaner metal on the tank, then vary the markings across the rows. Trace the outlets to the small-ship posts and the separate tanker connection.",
               "link": [
                 "/asset-diary/argosy/fuel-tank/",
                 "Fuel tank design"
@@ -133,12 +137,12 @@
             {
               "name": "Upper gantry and refuelling posts",
               "status": "In progress",
-              "task": "Try the four local posts on the projecting platform. Check that a boat can leave while its neighbours remain connected."
+              "task": "Try a wide flight deck running the length of the refinery, with a cargo gantry and four refuelling posts. Check that a shuttle can leave while its neighbours remain connected."
             },
             {
               "name": "Tanker berth",
               "status": "In progress",
-              "task": "Recess the berth above the tanks. Line up Bunker 0028’s runners with the rails and check the lift off the fuel seal before departure."
+              "task": "Test a recessed berth above the tanks, separate from the ice intake. Line up Bunker 0028’s runners with the rails and check the lift off the fuel seal before departure."
             }
           ]
         }
