@@ -1,0 +1,45 @@
+[
+  {
+    "id": "argosy-p03",
+    "title": "Argosy fuel tank",
+    "entry": "argosy",
+    "subject": "Store P03",
+    "approvals": [
+      {
+        "id": "direction",
+        "revision": "G01 v07",
+        "title": "Initial render",
+        "note": "The first decision was where to leave space. Two open trusses frame the tank, with a clear stretch of ivory above the belt for the painted Argosy mark.",
+        "alt": "Concept render of a weathered sphere hanging below Argosy, with a suited worker near the lower fittings."
+      },
+      {
+        "id": "blockout",
+        "revision": "G02 v05 B",
+        "title": "Scale and silhouette",
+        "note": "The sphere measures 100.4 metres across. At this distance, a 46-metre open gallery keeps the three outlets visible from below.",
+        "alt": "Front view of the smooth blockout with triangular hangers and an open platform under the sphere."
+      },
+      {
+        "id": "cradle",
+        "revision": "G03 v02",
+        "title": "Secondary details",
+        "note": "A curved seat follows the shell. The gap behind the braces lets you trace the load from the round pivot up to the ship’s rails.",
+        "alt": "Close view of the round pivot and the curved foot of the triangular cradle."
+      },
+      {
+        "id": "gallery",
+        "revision": "G03 v06",
+        "title": "Fittings and hardware",
+        "note": "Five service covers sit above three capped outlets. We kept the small latches, flanges and fasteners together where a crew would work.",
+        "alt": "Underside model showing five round covers, a narrow railing and three flanged outlets."
+      },
+      {
+        "id": "finish",
+        "revision": "G04 v04",
+        "title": "Paint and wear",
+        "note": "A newer panel interrupts the worn mill grey below the belt. Above it, the lettering has lost flecks of navy where the two plates meet.",
+        "alt": "Finished P03 model with faded Argosy lettering, a chipped teal band and patches of exposed grey metal."
+      }
+    ]
+  }
+]

@@ -1,0 +1,60 @@
+---
+import Layout from '../components/Layout.astro';
+import Icon from '../components/Icon.astro';
+import diary from '../asset-diary.json';
+import {get,link} from '../wiki.js';
+const photo = (asset,stage) => `/media/asset-diary/${asset.id}/${stage.id}.webp`;
+---
+<Layout title="Asset diary" description="Approved renders and short notes on the making of Loom’s ships and equipment." image={photo(diary[0],diary[0].approvals[0])}>
+  <div class="wrap library diary">
+    <div class="kicker mono">Loom · Workshop</div>
+    <h1>Asset diary</h1>
+    {diary.map(asset=>
+      <article id={asset.id} aria-labelledby={asset.id+'-title'}>
+        <div class="byline">
+          <h2 id={asset.id+'-title'}>{asset.title}</h2>
+          <a class="mono" href={link(get(asset.entry))}>{asset.subject} · {get(asset.entry).title} <Icon name="up" size={15}/></a>
+        </div>
+        <ol>
+          {asset.approvals.map((stage,i)=>
+            <li id={asset.id+'-'+stage.id}>
+              <a data-photo data-label={asset.title+' · '+stage.title} class="print" href={photo(asset,stage)}>
+                <img alt={stage.alt} src={photo(asset,stage)} loading={i===0?'eager':'lazy'}/>
+                <span class="expand"><Icon name="expand" size={16}/></span>
+              </a>
+              <div class="note">
+                <div class="mono">Approved · {stage.revision}</div>
+                <h3>{stage.title}</h3>
+                <p>{stage.note}</p>
+              </div>
+            </li>
+          )}
+        </ol>
+      </article>
+    )}
+  </div>
+</Layout>
+<style>
+  .diary{max-width:1280px}
+  h1{margin:16px 0 clamp(36px,5vw,70px)}
+  article{border-top:1px solid var(--line);padding-top:26px}
+  article+article{margin-top:84px}
+  .byline,.byline a{display:flex;align-items:center;gap:8px}
+  .byline{justify-content:space-between;margin-bottom:26px;flex-wrap:wrap;gap:14px}
+  .byline a,.note .mono{color:var(--gold)}
+  .byline a:hover{color:var(--fg)}
+  ol{margin:0;list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:52px clamp(24px,4vw,60px)}
+  .print{display:block;background:radial-gradient(ellipse at 50% 45%,#303641,#11141a 80%);position:relative;aspect-ratio:3/2;cursor:zoom-in}
+  .print img{width:100%;height:100%;object-fit:contain}
+  .note{margin-top:24px}
+  h3{margin:10px 0 12px}
+  p{max-width:54ch;line-height:1.75}
+  li:first-child{grid-column:1/-1;display:grid;grid-template-columns:1.9fr 1fr;align-items:center;gap:clamp(24px,4vw,60px);padding-bottom:48px;border-bottom:1px solid var(--line)}
+  li:first-child .note{margin:0}
+  @media(max-width:760px){
+    .diary{padding-top:40px}
+    ol{grid-template-columns:1fr;gap:36px}
+    li:first-child{display:block;padding:0;border:none}
+    .note,li:first-child .note{margin-top:18px}
+  }
+</style>

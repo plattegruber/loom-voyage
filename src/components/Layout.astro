@@ -39,6 +39,7 @@ const search=entries.map(e=>({title:e.title,role:e.role,url:link(e),img:thumb(e)
   <footer class="wrap">
     <Wordmark/><span class="mono">The Jovian fleet</span>
     <a href="/world-rules/" aria-current={path==='/world-rules/'?'page':undefined}>World Rules</a>
+    <a href="/asset-diary/" aria-current={path==='/asset-diary/'?'page':undefined}>Asset diary</a>
     <a href="#top">Back to top ↑</a>
   </footer>
   <dialog id="find" aria-label="Search wiki" data-entries={JSON.stringify(search)}>
