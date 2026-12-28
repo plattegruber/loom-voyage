@@ -171,51 +171,54 @@
           "name": "Refuelling bays",
           "parts": [
             {
-              "name": "Bay frame and hull connection",
-              "status": "In progress",
-              "task": "Fit a common frame on both sides of the refinery. Try three openings per side and leave room between the guide rails for pipes and their couplings.",
+              "name": "Bay frames",
+              "status": "Approved",
+              "task": "Three frames line each side of the refinery. Gaps between the guides leave room for service pipes and their couplings.",
               "link": [
-                "/asset-diary/argosy/refuelling-bays/",
-                "See the bay design"
+                "/asset-diary/argosy/refuelling-bays/#argosy-bays-six-bays",
+                "See the open bays"
               ]
             },
             {
               "name": "Small-ship refuelling posts",
-              "status": "In progress",
-              "task": "Try two posts on each side of the refinery. Leave a clear path for one shuttle to back out while its neighbours stay connected."
+              "status": "Approved",
+              "task": "S01 and P01 each have two posts for visiting small ships. Each post has its own fuel connection.",
+              "link": [
+                "/asset-diary/argosy/refuelling-bays/#argosy-bays-six-bays",
+                "See the refuelling posts"
+              ]
             },
             {
               "name": "Sliding ceramic doors",
-              "status": "In progress",
-              "task": "Each door moves 16 metres out from the hull and rises 80 metres without tilting. Compare the ivory and teal with the drive jacket in the same light. Check the ship’s name with several doors raised.",
+              "status": "Approved",
+              "task": "Each of the six doors pulls 16 metres clear of the hull and rises 80 metres without tilting. The ivory and teal coatings match the tanks, with a different pattern of wear on every door.",
               "link": [
-                "/asset-diary/argosy/refuelling-bays/#argosy-bays-sliding-bays",
-                "See the approved bay layout"
+                "/asset-diary/argosy/refuelling-bays/#argosy-bays-door-coating",
+                "See the replacement plate"
               ]
             },
             {
               "name": "Door guides and lift drives",
-              "status": "In progress",
-              "task": "Check where the sliding rails overlap and how the guide shoes pass each other. Follow a single door through opening, locking and reseating from beside the frame."
-            },
-            {
-              "name": "Berth lights and docking sequence",
-              "status": "In progress",
-              "task": "The Argosy actor schedules berths and triggers each bay’s lighting and door sequences. Test split white lights for available berths, solid red for occupied ones and amber before machinery moves. Check that the pilot sees inward guidance only after the door clears."
-            },
-            {
-              "name": "Fuel and service bay interiors",
-              "status": "In progress",
-              "task": "Recheck the bay finish against the tank and drive jacket. Keep the wear on the painted panels and handwheels, with clean fittings and legible labels. Check the pressure gauges and crane hydraulics at crew height in flight lighting.",
+              "status": "Approved",
+              "task": "A carrier moves the door outboard. The lift then raises it along paired guides. On closing, the door lowers all the way before the carrier draws it in.",
               "link": [
-                "/asset-diary/argosy/refuelling-bays/#argosy-bays-selective-wear",
-                "See the bay finish"
+                "/asset-diary/argosy/refuelling-bays/#argosy-bays-six-bays",
+                "See the raised doors"
               ]
             },
             {
-              "name": "Service galleries and approach lights",
-              "status": "In progress",
-              "task": "Six flights of stairs lead to the watch room in the fuel bay. Check the hatch controls, handrail joints and hose connections at crew height, then look back at the tanker from the landing.",
+              "name": "Fuel and service bay interiors",
+              "status": "Approved",
+              "task": "A loop of pipe marks the fuel station. At crew height, a hood shelters two pressure gauges and a jumper hose. The service bay has a crane and a clear working deck.",
+              "link": [
+                "/asset-diary/argosy/refuelling-bays/#argosy-bays-test-station",
+                "See the test station"
+              ]
+            },
+            {
+              "name": "Service galleries",
+              "status": "Approved",
+              "task": "Six flights of stairs lead to the watch room in the fuel bay. Orange handrails trace the route from the manifold to the hatch.",
               "link": [
                 "/asset-diary/argosy/refuelling-bays/#argosy-bays-watch-room",
                 "See the watch room and stair"
@@ -223,8 +226,22 @@
             },
             {
               "name": "Tanker berth",
+              "status": "Approved",
+              "task": "S03 has a dedicated rail bed for Bunker 0028. Its tracks run either side of the fuel seal, 8.9 metres apart.",
+              "link": [
+                "/asset-diary/argosy/refuelling-bays/#argosy-bays-six-bays",
+                "See the S03 berth"
+              ]
+            },
+            {
+              "name": "Hull connections around the bays",
               "status": "In progress",
-              "task": "Give Bunker 0028 a bay of its own above the tanks, clear of the ice intake. Check that the tanker can lift off the fuel seal and reverse under the raised door."
+              "task": "Fit the refinery shell and supports to the six frames. Check that the plate edges clear the moving doors and leave the pipe couplings accessible."
+            },
+            {
+              "name": "Berth lights and docking sequence",
+              "status": "In progress",
+              "task": "The Argosy actor schedules berths and triggers door and lighting cues. Test white lights for available berths, red for occupied ones and amber before movement. Check approach guidance and clearances with a shuttle and Bunker 0028 in flight."
             }
           ]
         }

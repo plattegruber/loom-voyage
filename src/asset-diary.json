@@ -315,7 +315,21 @@
           "title": "Where the paint gives way",
           "note": "At the watch room, the pale hatch has lost paint around its edges and the teal wall has faded in patches. The crew still keeps the lettering clear and the metal fittings clean.",
           "alt": "An orange handrail leads to a worn ivory hatch in a teal wall. A lamp lights the watch room sign above the door and a small control panel sits to its right."
-      }
+        },
+        {
+          "id": "door-coating",
+          "revision": "G04 v05 C",
+          "title": "A replacement plate on S03",
+          "note": "The lower right plate still has most of its ivory enamel. On the older plates beside it, exposed steel catches the light as the door rises. The fuel tanks set the reference for that change in sheen.",
+          "alt": "The raised S03 door seen at an angle, with a chipped teal stripe and two weathered lower plates beside a cleaner replacement."
+        },
+        {
+          "id": "six-bays",
+          "revision": "G05 v04",
+          "title": "Three doors to a side",
+          "note": "Each door slides out from the hull before the guides lift it above the berth. Seen together, the six doors share the tanks’ faded ivory and teal, but each has its own chips, streaks and repairs.",
+          "alt": "Three open starboard bays above five spherical fuel tanks. The raised doors carry the numbers S01, S02 and S03."
+        }
     ]
   }
 ]
