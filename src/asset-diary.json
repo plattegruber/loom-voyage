@@ -142,6 +142,179 @@
         "title": "All 287 projectors in place",
         "note": "The truss draws the array 80 metres towards the refinery. As the gimbal tips the whole dome, each gold plate can still turn on its own bearing to follow a sail.",
         "alt": "The shallow dome of gold hexagons seen at an angle, with blue lenses at their centres and the outline of the refinery behind them."
+      },
+      {
+        "id": "truss",
+        "revision": "Truss v02 C",
+        "title": "Steel from the tank cradle",
+        "note": "The braces use the same warm steel finish as the fuel tank cradles. Sunlight catches the raised edges and leaves a narrow shadow down each recessed face.",
+        "alt": "A recessed diagonal brace meets a bolted steel flange on the laser array’s truss, with Jupiter’s cloud bands behind it."
+      }
+    ]
+  },
+  {
+    "id": "argosy-motor",
+    "slug": "truss-motor",
+    "title": "Argosy truss motor",
+    "entry": "argosy",
+    "subject": "Laser array drive",
+    "previousId": "argosy-spine",
+    "cover": "/media/asset-diary/argosy-motor/drive-in-flight.webp",
+    "coverAlt": "The truss meets a drum of copper windings at the end of the ivory hull above Jupiter.",
+    "approvals": [
+      {
+        "id": "direction",
+        "revision": "G01 v01 A",
+        "title": "A ring for the four feet",
+        "note": "A circular frame follows the curve of the refinery. The four truss feet land on steel seats inside the ring, leaving the ivory panels free to lift away for maintenance.",
+        "alt": "Four steel braces on the laser truss spread out to meet the round end of the refinery, with curved walkways just inside the ivory rim."
+      },
+      {
+        "id": "motor",
+        "revision": "G02 v01 · 02",
+        "title": "The motor stands proud of the hull",
+        "note": "A drum just over half the width of the refinery projects 32 metres from the mounting plane. Four steel feet spread the truss across its face, leaving the ring of copper windings visible between them.",
+        "alt": "The cylindrical motor projects from the round end of the refinery. Copper sections line the drum and four diagonal braces meet its face."
+      },
+      {
+        "id": "pipework",
+        "revision": "G03 v02 · Secondary details",
+        "title": "Four pump bays behind the drum",
+        "note": "Paired coolant lines rise from the gaps between the walkways and turn into the motor jacket. Eight finned heat exchangers sit deeper beneath the ivory rim.",
+        "alt": "Large curved pipes meet a teal plate on the motor. A pressure vessel, smaller bypass lines and two pump bodies sit behind them."
+      },
+      {
+        "id": "drive",
+        "revision": "G03 v03 · Motor and couplings",
+        "title": "A slow turn inside the windings",
+        "note": "A steel ring turns just inside the fixed copper windings. In each pump bay, two smaller couplings spin in opposite directions, with painted marks that make their speeds easy to follow.",
+        "alt": "The truss opens onto a slotted steel ring inside the copper windings. Fixed clips reach across the ring and coolant pipes enter the side of the drum."
+      },
+      {
+        "id": "finish",
+        "revision": "G04 v01 A",
+        "title": "The name fades with the paint",
+        "note": "The Argosy stencil has faded along with the ivory coating on the ceramic shell. Inside the rim, the motor mounts share the warm satin steel of the fuel tank cradles.",
+        "alt": "The faded Argosy emblem and lettering sit between two worn teal stripes on an ivory ceramic panel."
+      },
+      {
+        "id": "hold-downs",
+        "revision": "G05 v01 · 02",
+        "title": "Four clamps on each foot",
+        "note": "Four steel clamps grip the two exposed edges of each truss foot. Even with the array pulled all the way in, a socket can reach each stud and come straight back out.",
+        "alt": "Four short steel clamps reach over the top and left edges of a truss foot beside the copper windings. Hexagonal nuts face outwards."
+      }
+    ]
+  },
+  {
+    "id": "argosy-handrails",
+    "slug": "crew-handrails",
+    "title": "Argosy crew handrails",
+    "entry": "argosy",
+    "subject": "Access to the truss feet",
+    "previousId": "argosy-spine",
+    "approvals": [
+      {
+        "id": "crew-route",
+        "revision": "G01 v02 A",
+        "title": "Hand over hand to the motor",
+        "note": "The first sketch gives a tethered crew member two rails to follow from the gallery to the far side of the drum. The open space below leaves the copper windings in view.",
+        "alt": "A suited worker pulls along twin rails between the refinery gallery and a truss foot, with Jupiter behind the motor."
+      },
+      {
+        "id": "braced-rails",
+        "revision": "G02 v02 A2",
+        "title": "A shallow truss beneath the grips",
+        "note": "Diagonal braces tie the two handrails to a lower beam across the 37-metre gap. The span rests on steel at both ends, leaving the removable motor covers free of brackets.",
+        "alt": "A scale figure holds two silver rails above teal triangular braces. The back of the laser array fills the distance."
+      },
+      {
+        "id": "rail-fittings",
+        "revision": "G03 v05 A2",
+        "title": "A place to clip in at the turn",
+        "note": "At the truss foot, two orange loops sit side by side. The idea is to give a crew member a place to clip the next tether before releasing the first.",
+        "alt": "Two orange tether loops rise from dark sockets on the teal bracket where the handrails split above the motor."
+      },
+      {
+        "id": "rail-locks",
+        "revision": "G03 v06 A2",
+        "title": "Room for a socket",
+        "note": "The lift handles left too little room for a socket, so the bolts moved to the inside of the rail. At the turn, rounded tether loops sit in stepped collars above a removable cover.",
+        "alt": "Two rounded orange loops rise from hexagonal fittings on a teal housing. Four corner studs secure a steel access cover."
+      },
+      {
+        "id": "rail-finish",
+        "revision": "G04 v02 A",
+        "title": "Warm steel at the turn",
+        "note": "A dark steel cover sets the pale rail number apart from the teal housing. The orange loops show fine scratches where tether clips slide over the bend.",
+        "alt": "An orange pair of tether loops above a brushed steel cover marked 02, with a small tether label and two arrows."
+      },
+      {
+        "id": "rail-flight",
+        "revision": "G05 v02",
+        "title": "Four crossings above the motor",
+        "note": "Each 37-metre crossing stays fixed as the laser array extends and retracts. The open braces leave the copper windings visible between the gallery and the truss foot.",
+        "alt": "A long pair of handrails runs from the refinery gallery across exposed copper windings and turns down at the truss foot against a star field."
+      }
+    ]
+  },
+  {
+    "id": "argosy-spine",
+    "slug": "refinery-spine",
+    "title": "Argosy refinery spine",
+    "entry": "argosy",
+    "subject": "Refinery spine and shell",
+    "approvals": [
+      {
+        "id": "side-gallery",
+        "revision": "G01 v04",
+        "title": "A clear roof and working sides",
+        "note": "Moving refuelling into the sides leaves the rounded roof clear. Gaps between the ceramic plates give a glimpse of the pipework even when every door is shut.",
+        "alt": "Argosy above Jupiter with a rounded ivory hull, exposed pipes and three doors at different angles above the suspended tanks."
+      }
+    ]
+  },
+  {
+    "id": "argosy-bays",
+    "slug": "refuelling-bays",
+    "title": "Argosy refuelling bays",
+    "entry": "argosy",
+    "subject": "Refuelling bays",
+    "approvals": [
+      {
+        "id": "direction",
+        "revision": "G01 v04",
+        "title": "A door that lifts clear",
+        "note": "Each bay opens under a single ceramic door. As the door lifts, the steel ribs underneath come into view and the lamps along the berth guide the next ship in.",
+        "alt": "Concept view beneath a raised ceramic door in Bay 03, with paired lift cylinders, lit galleries and the twin tanks of Bunker 0028."
+      },
+      {
+        "id": "sliding-bays",
+        "revision": "G02 v04",
+        "title": "Out from the hull, then straight up",
+        "note": "The doors now slide up over the shoulder, leaving the approach clear. Pilots can pick out the fuel bay by its tall pipe loop and the service bay by its round lock and folded crane.",
+        "alt": "Blockout views of two adjacent bays. Bunker 0028 sits between the fuel manifold and the watch room in S03. A folded orange crane stands next to the circular lock in S02."
+        },
+        {
+          "id": "watch-room",
+          "revision": "G03 v07",
+          "title": "A route to the watch room",
+          "note": "Six flights of stairs take the crew from the tanker deck to the watch room. Beneath the gallery, two pipes turn down into separate sockets on the same support.",
+          "alt": "Orange rails follow the switchback stair to a lit hatch beside the teal watch room. Two silver pipes run between the braces below."
+        },
+        {
+          "id": "test-station",
+          "revision": "G03 v08",
+          "title": "At the foot of the manifold",
+          "note": "From the approach, the pipe loop identifies the fuel bay. Down on the deck, a crew member can read both pressure gauges in the light under the hood and reach the jumper hose between the valves.",
+          "alt": "Two orange handwheels flank the pressure gauges on a teal panel. A short black hose joins the test ports beneath them."
+        },
+        {
+          "id": "selective-wear",
+          "revision": "G04 v03",
+          "title": "Where the paint gives way",
+          "note": "At the watch room, the pale hatch has lost paint around its edges and the teal wall has faded in patches. The crew still keeps the lettering clear and the metal fittings clean.",
+          "alt": "An orange handrail leads to a worn ivory hatch in a teal wall. A lamp lights the watch room sign above the door and a small control panel sits to its right."
       }
     ]
   }

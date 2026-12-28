@@ -4,12 +4,16 @@ import {get} from './wiki.js';
 export {assets};
 export const subjectUrl = id => `/asset-diary/${id}/`;
 export const assetUrl = asset => subjectUrl(asset.entry) + asset.slug + '/';
-export const photo = (asset,stage) => `/media/asset-diary/${asset.id}/${stage.id}.webp`;
+export const photo = (asset,stage) => `/media/asset-diary/${asset.previousId ?? asset.id}/${stage.id}.webp`;
+export const movedStages = Object.fromEntries(assets.filter(a=>a.previousId).flatMap(a=>
+  a.approvals.map(stage=>[a.previousId+'-'+stage.id,assetUrl(a)+'#'+a.id+'-'+stage.id])
+));
 export const componentPlan = entry => entry.sections.find(s=>s.kind==='design-notes' && s.groups);
 export const inProgress = plan => plan.groups.flatMap(g=>g.parts).filter(p=>p.status==='In progress').length;
 
 export const universal = [
   ['Make the job visible', 'Start with the shapes that tell us what a machine does. Leave a gap around a moving part or an open frame around a tank so its outline survives at a distance.'],
+  ['Show how parts meet', 'Follow a brace into its seat or a pipe into its fitting. Show what holds the pieces together. Leave room to withdraw a pin, turn a tool or slide a moving part past its neighbour.'],
   ['Give the crew a way in', 'Trace a route from the docking point to the part that needs servicing. A handhold beside a hatch gives the eye a familiar measure of scale.'],
   ['Let use leave a trace', 'Follow the crew’s hands and tools. A latch can shine where gloves touch it while the paint under its guard stays intact. A replacement panel can tell the story of a repair.']
 ];

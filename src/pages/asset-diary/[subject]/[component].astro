@@ -1,7 +1,7 @@
 ---
 import Layout from '../../../components/Layout.astro';
 import Icon from '../../../components/Icon.astro';
-import {assets,photo,subjectUrl,componentPlan} from '../../../diary.js';
+import {assets,photo,subjectUrl,componentPlan,movedStages} from '../../../diary.js';
 import {get,link} from '../../../wiki.js';
 
 export function getStaticPaths() {
@@ -9,8 +9,17 @@ export function getStaticPaths() {
 }
 const {asset}=Astro.props;
 const entry=get(asset.entry);
+const bookmarks=Object.fromEntries(Object.entries(movedStages).filter(([key])=>key.startsWith(asset.id+'-')));
 ---
-<Layout title={asset.title+' · Asset diary'} description={'Approved renders and design notes for '+asset.title+', '+asset.subject+'.'} image={photo(asset,asset.approvals[0])}>
+<Layout title={asset.title+' · Asset diary'} description={'Approved renders and design notes for '+asset.title+', '+asset.subject+'.'} image={asset.cover ?? photo(asset,asset.approvals[0])}>
+  {Object.keys(bookmarks).length>0&&<script is:inline define:vars={{bookmarks}}>
+    const followStage = () => {
+      const key = location.hash.slice(1);
+      if (Object.hasOwn(bookmarks,key)) location.replace(bookmarks[key]);
+    };
+    followStage();
+    window.addEventListener('hashchange',followStage);
+  </script>}
   <div class="wrap library diary">
     <nav class="mono" aria-label="Breadcrumb">
       <a href="/asset-diary/">Asset diary</a> / <a href={subjectUrl(entry.id)}>{entry.title}</a>
@@ -22,6 +31,10 @@ const entry=get(asset.entry);
         {componentPlan(entry)&&<a class="mono" href={subjectUrl(entry.id)+'#components'}>{entry.title} component plan <Icon name="up" size={15}/></a>}
         <a class="mono" href={link(entry)}>{entry.title} in the fleet index <Icon name="up" size={15}/></a>
       </div>
+      {asset.cover&&<a data-photo data-label={asset.title+' · '+asset.coverAlt} class="print assembled" href={asset.cover}>
+        <img alt={asset.coverAlt} src={asset.cover}/>
+        <span class="expand"><Icon name="expand" size={16}/></span>
+      </a>}
       <ol>
         {asset.approvals.map((stage,i)=>
           <li id={asset.id+'-'+stage.id}>
@@ -55,6 +68,7 @@ const entry=get(asset.entry);
   ol{margin:0;list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:52px clamp(24px,4vw,60px)}
   .print{display:block;background:radial-gradient(ellipse at 50% 45%,#303641,#11141a 80%);position:relative;aspect-ratio:3/2;cursor:zoom-in}
   .print img{width:100%;height:100%;object-fit:contain}
+  .assembled{aspect-ratio:16/9;margin-bottom:clamp(32px,5vw,64px)}
   .note{margin-top:24px}
   h2{font-size:clamp(26px,2vw,34px);margin:10px 0 12px}
   p{max-width:54ch;line-height:1.75}

@@ -8,7 +8,7 @@ import {number,link,anchor} from '../wiki.js';
 const {subject}=Astro.props;
 const plan=subject && componentPlan(subject);
 const items=subject ? subject.components.map(asset=>({
-  href:assetUrl(asset), name:asset.title, src:photo(asset,asset.approvals[0]),
+  href:assetUrl(asset), name:asset.title, src:asset.cover ?? photo(asset,asset.approvals[0]),
   detail:asset.approvals.length+(asset.approvals.length===1?' approval':' approvals')+' · Latest approval '+asset.approvals.at(-1).revision
 })) : subjects.map(s=>({
   href:subjectUrl(s.id), name:s.title, src:s.cover.src,

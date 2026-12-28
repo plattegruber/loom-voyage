@@ -58,7 +58,7 @@
         "src": "/media/argosy/bow-a03.webp",
         "alt": "A03 concept with five tanks visible beneath the refinery and an open truss spanning the dark gap to a broad, shallow gold dome."
       },
-      "next": "The standalone laser array is approved. All 287 projectors are mounted on the shallow dome. Next we’ll fit the truss socket to the refinery spine, check hull clearance at full tilt and revisit the gold reflections under the ship’s final lighting.",
+      "next": "All four handrail crossings stayed clear as the laser array moved through its 80-metre stroke. We still need to check whether a suited crew member can reach both tether loops at the turn and how the motor covers come off.",
       "groups": [
         {
           "name": "Moving the laser array",
@@ -66,10 +66,19 @@
             {
               "name": "Hull socket and telescoping truss",
               "status": "Approved",
-              "task": "Two sliding joints share the 80-metre stroke. Each travels 40 metres in 80 seconds, leaving both rail sections supported at full extension.",
+              "task": "Two sliding joints share the 80-metre stroke. Each travels 40 metres in 80 seconds. The recessed braces pick up the warm steel finish of the fuel tank cradles.",
               "link": [
-                "/asset-diary/argosy/bow/#argosy-bow-secondary",
-                "See the approved three-section truss"
+                "/asset-diary/argosy/bow/#argosy-bow-truss",
+                "See the approved truss metalwork"
+              ]
+            },
+            {
+              "name": "Truss motor",
+              "status": "Approved",
+              "task": "Four pump bays feed the 112-metre drum. A slow ring turns inside the windings while eight smaller couplings spin in pairs. Four removable clamps secure each foot, leaving all 16 studs accessible at full retraction.",
+              "link": [
+                "/asset-diary/argosy/truss-motor/",
+                "See the truss motor and copper windings"
               ]
             },
             {
@@ -122,7 +131,20 @@
             {
               "name": "Refinery spine and shell",
               "status": "In progress",
-              "task": "Tie the truss socket, tank hangers and gantry into the refinery spine. Check the retracted array against the hull at full tilt. Leave machinery visible between removable ceramic plates."
+              "task": "Leave gaps between the curved plates for exposed pipework. Check how the shell meets the bays on both sides, how the rear locking band comes off and how much room the moving laser array needs.",
+              "link": [
+                  "/asset-diary/argosy/refinery-spine/",
+                  "See the refinery build"
+                ]
+              },
+              {
+                "name": "Crew access handrails",
+                "status": "Approved",
+                "task": "Four braced crossings run 37 metres from the galleries to the truss feet. Pinned mounts, inboard fasteners and paired orange tether loops repeat on each route. Check gloved reach and the tether handoff in a future astronaut study, along with the rail cart for carrying tools.",
+                "link": [
+                  "/asset-diary/argosy/crew-handrails/#argosy-handrails-rail-flight",
+                  "See the handrails in flight"
+              ]
             },
             {
               "name": "Ice intake and transfer carriage",
@@ -139,14 +161,70 @@
               ]
             },
             {
-              "name": "Upper gantry and refuelling posts",
+              "name": "Pipe runs between plates",
               "status": "In progress",
-              "task": "Try a wide flight deck running the length of the refinery, with a cargo gantry and four refuelling posts. Check that a shuttle can leave while its neighbours remain connected."
+              "task": "Compare a long narrow channel with wider stepped openings. Let the pipes continue behind each plate and leave room to reach the couplings."
+            }
+          ]
+        },
+        {
+          "name": "Refuelling bays",
+          "parts": [
+            {
+              "name": "Bay frame and hull connection",
+              "status": "In progress",
+              "task": "Fit a common frame on both sides of the refinery. Try three openings per side and leave room between the guide rails for pipes and their couplings.",
+              "link": [
+                "/asset-diary/argosy/refuelling-bays/",
+                "See the bay design"
+              ]
+            },
+            {
+              "name": "Small-ship refuelling posts",
+              "status": "In progress",
+              "task": "Try two posts on each side of the refinery. Leave a clear path for one shuttle to back out while its neighbours stay connected."
+            },
+            {
+              "name": "Sliding ceramic doors",
+              "status": "In progress",
+              "task": "Each door moves 16 metres out from the hull and rises 80 metres without tilting. Compare the ivory and teal with the drive jacket in the same light. Check the ship’s name with several doors raised.",
+              "link": [
+                "/asset-diary/argosy/refuelling-bays/#argosy-bays-sliding-bays",
+                "See the approved bay layout"
+              ]
+            },
+            {
+              "name": "Door guides and lift drives",
+              "status": "In progress",
+              "task": "Check where the sliding rails overlap and how the guide shoes pass each other. Follow a single door through opening, locking and reseating from beside the frame."
+            },
+            {
+              "name": "Berth lights and docking sequence",
+              "status": "In progress",
+              "task": "The Argosy actor schedules berths and triggers each bay’s lighting and door sequences. Test split white lights for available berths, solid red for occupied ones and amber before machinery moves. Check that the pilot sees inward guidance only after the door clears."
+            },
+            {
+              "name": "Fuel and service bay interiors",
+              "status": "In progress",
+              "task": "Recheck the bay finish against the tank and drive jacket. Keep the wear on the painted panels and handwheels, with clean fittings and legible labels. Check the pressure gauges and crane hydraulics at crew height in flight lighting.",
+              "link": [
+                "/asset-diary/argosy/refuelling-bays/#argosy-bays-selective-wear",
+                "See the bay finish"
+              ]
+            },
+            {
+              "name": "Service galleries and approach lights",
+              "status": "In progress",
+              "task": "Six flights of stairs lead to the watch room in the fuel bay. Check the hatch controls, handrail joints and hose connections at crew height, then look back at the tanker from the landing.",
+              "link": [
+                "/asset-diary/argosy/refuelling-bays/#argosy-bays-watch-room",
+                "See the watch room and stair"
+              ]
             },
             {
               "name": "Tanker berth",
               "status": "In progress",
-              "task": "Test a recessed berth above the tanks, separate from the ice intake. Line up Bunker 0028’s runners with the rails and check the lift off the fuel seal before departure."
+              "task": "Give Bunker 0028 a bay of its own above the tanks, clear of the ice intake. Check that the tanker can lift off the fuel seal and reverse under the raised door."
             }
           ]
         }

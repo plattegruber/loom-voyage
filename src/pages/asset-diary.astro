@@ -1,12 +1,12 @@
 ---
 import DiaryIndex from '../components/DiaryIndex.astro';
-import {assets,assetUrl} from '../diary.js';
+import {assets,assetUrl,movedStages} from '../diary.js';
 
 // Preserve links shared when the approval timelines lived on this page.
-const fragments = Object.fromEntries(assets.flatMap(asset=>[
+const fragments = {...movedStages, ...Object.fromEntries(assets.flatMap(asset=>[
   [asset.id,assetUrl(asset)],
   ...asset.approvals.map(stage=>[asset.id+'-'+stage.id,assetUrl(asset)+'#'+asset.id+'-'+stage.id])
-]));
+]))};
 ---
 <DiaryIndex>
   <script is:inline define:vars={{fragments}}>
