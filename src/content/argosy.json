@@ -140,8 +140,8 @@
             {
               "name": "Fuel processing plant",
               "status": "In progress",
-              "task": "The approved concept puts two rows of horizontal heat exchangers above the low hangars. Stepped ceramic plates leave a long opening around the machinery. Follow the pipes from the future ice intake toward the tanks. The blockout will test the length of the rows, clearance above the doors and access to the motor feeds.",
-              "link": ["/asset-diary/argosy/refinery-spine/#argosy-spine-exchangers", "See the horizontal layout"]
+              "task": "The starboard side keeps two long heat exchangers above the low hangars. A recessed return pipe leaves both barrels visible under the ceramic cover. Port and starboard will have different machinery layouts. The port design remains open, with the same connections at the motor and room for the doors to rise.",
+              "link": ["/asset-diary/argosy/refinery-spine/#argosy-spine-starboard", "See the starboard blockout"]
             },
             {
               "name": "Refinery spine and shell",

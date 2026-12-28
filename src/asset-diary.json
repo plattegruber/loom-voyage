@@ -320,6 +320,13 @@
         "title": "Two long rows above the hangars",
         "note": "The stepped ceramic covers leave the heat exchangers in view. Their horizontal lines carry the eye from the hangars to the pipes entering the truss motor.",
         "alt": "Two rows of steel heat exchangers run above the low hangar doors and below a stepped ivory cover."
+      },
+      {
+        "id": "starboard",
+        "revision": "G02 v08 A1",
+        "title": "A low cover on starboard",
+        "note": "Recessing one return pipe lets the two long barrels stand out above the doors. The port side will carry a different arrangement.",
+        "alt": "Starboard blockout in Loom with two long silver barrels beneath an ivory cover and the S03 door raised below."
       }
     ]
   },
