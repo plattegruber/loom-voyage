@@ -217,6 +217,13 @@
         "title": "A closer fit around the drive",
         "note": "The fuller curve hides more of the dark band behind the motor, making the drive look shorter. The housing now takes up 110 metres along the spine, freeing 150 metres for the fuel plant.",
         "alt": "Unreal blockout of the Argosy above Jupiter. Two rows of curved ivory plates wrap around the copper drive, leaving a pair of pipes visible beside the truss."
+      },
+      {
+        "id": "side-pumps",
+        "revision": "G03 v11 · C",
+        "title": "Fifteen lines on each side",
+        "note": "Narrow pipes bend around two broad returns, leaving the split in the ceramic visible. A single ochre blade on each pump shows the two drives turning in opposite directions.",
+        "alt": "Two exposed rotors sit above the main pipes. An ochre line crosses the dark motor housing and three steel bypasses curve below the manifold."
       }
     ]
   },

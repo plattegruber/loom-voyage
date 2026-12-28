@@ -177,7 +177,11 @@
             {
               "name": "Pipe runs between plates",
               "status": "In progress",
-              "task": "Add more exposed lines than the eight per side in the last study. Keep the main returns easy to follow and the couplings within reach. Bring some of the motion from the front of the drive around to the sides. The next study tests rotating pump drives among the fixed pipes."
+              "task": "Fifteen lines run along each side of the motor housing. Two large returns pass between the upper feeds and the lower bypasses. Above them, two pump drives turn in opposite directions at 14 and 8 rpm. Keep the pipes fixed and leave room for tools at the clamps and couplings.",
+              "link": [
+                "/asset-diary/argosy/truss-motor/#argosy-motor-side-pumps",
+                "See the pipework and pump drives"
+              ]
             }
           ]
         },
