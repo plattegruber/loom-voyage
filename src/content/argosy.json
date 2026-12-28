@@ -177,10 +177,10 @@
             {
               "name": "Pipe runs between plates",
               "status": "In progress",
-              "task": "Fifteen lines run along each side of the motor housing. Two large returns pass between the upper feeds and the lower bypasses. Above them, two pump drives turn in opposite directions at 14 and 8 rpm. Keep the pipes fixed and leave room for tools at the clamps and couplings.",
+              "task": "Fifteen fixed lines run along each side of the motor housing. Two large returns separate the upper feeds from the lower bypasses. Each pair of seven-blade pumps turns in opposite directions at 14 and 8 rpm. The bolted flanges, pipe unions and finned pump cases are approved. Match the steel to the fuel tank fittings and keep wear around the joints lighter than on the ceramic.",
               "link": [
-                "/asset-diary/argosy/truss-motor/#argosy-motor-side-pumps",
-                "See the pipework and pump drives"
+                "/asset-diary/argosy/truss-motor/#argosy-motor-pump-hardware",
+                "See the pump hardware"
               ]
             }
           ]

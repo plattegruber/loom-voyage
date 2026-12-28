@@ -224,6 +224,13 @@
         "title": "Fifteen lines on each side",
         "note": "Narrow pipes bend around two broad returns, leaving the split in the ceramic visible. A single ochre blade on each pump shows the two drives turning in opposite directions.",
         "alt": "Two exposed rotors sit above the main pipes. An ochre line crosses the dark motor housing and three steel bypasses curve below the manifold."
+      },
+      {
+        "id": "pump-hardware",
+        "revision": "G03 v12",
+        "title": "Room for a socket",
+        "note": "The flange bolts leave a gap where the return pipe bends across the joint. Above it, the cooling fins and bolted rims stay still as the seven swept blades turn inside each pump.",
+        "alt": "Close view of two pumps with silver rims, recessed bolts and ochre blades. A coupling follows the bend of the upper pipe above a broad bolted return."
       }
     ]
   },
