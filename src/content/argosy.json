@@ -140,7 +140,8 @@
             {
               "name": "Fuel processing plant",
               "status": "In progress",
-              "task": "The preferred layout pairs two rows of horizontal heat exchangers above the low hangars. Stepped ceramic plates leave a long opening around the machinery. Follow the pipes from the future ice intake toward the tanks. Check how far the exchangers can extend along the hull while leaving room for the motor feeds, the rising doors and maintenance."
+              "task": "The approved concept puts two rows of horizontal heat exchangers above the low hangars. Stepped ceramic plates leave a long opening around the machinery. Follow the pipes from the future ice intake toward the tanks. The blockout will test the length of the rows, clearance above the doors and access to the motor feeds.",
+              "link": ["/asset-diary/argosy/refinery-spine/#argosy-spine-exchangers", "See the horizontal layout"]
             },
             {
               "name": "Refinery spine and shell",
@@ -163,7 +164,13 @@
             {
               "name": "Ice intake and transfer carriage",
               "status": "In progress",
-              "task": "Reserve the rear of the ship opposite the laser array for a large comet ice intake. The jaw and carriage design can wait until the motor housing, plant and hangars are settled."
+              "task": "Reserve the rear of the ship opposite the laser array for a large comet ice intake. In the original mockup, a tug guides ice toward the circular maw at the left. The jaws and transfer carriage remain open for a later study.",
+              "reference": {
+                "id": "intake-maw",
+                "src": "/media/argosy/intake-maw.webp",
+                "alt": "A small tug and a chunk of ice beside the vast ring of the Argosy’s intake, opposite the golden laser array.",
+                "caption": "Original intake maw mockup. The rim and recessed throat are the reference here. The upper platform and flush array belong to an earlier design."
+              }
             },
             {
               "name": "Tank cradles and fuel lines",

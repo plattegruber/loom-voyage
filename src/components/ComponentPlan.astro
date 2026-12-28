@@ -1,5 +1,5 @@
 ---
-type Part = {name:string, status:string, task:string, link?:[string,string]};
+type Part = {name:string, status:string, task:string, link?:[string,string], reference?:{id:string,src:string,alt:string,caption:string}};
 interface Props {
   groups:{name:string,parts:Part[]}[];
   next:string;
@@ -13,17 +13,33 @@ const {groups,next,diary=false}=Astro.props;
   <div class="groups">
   {groups.map(group=><div class="group">
     {diary ? <h3 class="mono">{group.name}</h3> : <h4 class="mono">{group.name}</h4>}
-    {group.parts.map(part=><details>
+    {group.parts.map(part=><details id={part.reference?.id}>
       <summary>
         <span>{part.name}</span>
         <span class="state">{part.status}</span>
       </summary>
       <p>{part.task}{part.link&&<> <a href={part.link[0]}>{part.link[1]}</a></>}</p>
+      {part.reference && <figure>
+        <a href={part.reference.src}><img src={part.reference.src} alt={part.reference.alt} loading="lazy" width="1860" height="846"/></a>
+        <figcaption>{part.reference.caption}</figcaption>
+      </figure>}
     </details>)}
   </div>)}
   </div>
 </div>
+<script>
+  function revealReference(){
+    const row=document.getElementById(location.hash.slice(1));
+    if(row instanceof HTMLDetailsElement && row.closest('.plan')) row.open=true;
+  }
+  revealReference();
+  window.addEventListener('hashchange',revealReference);
+</script>
 <style>
+  details[id]{scroll-margin-top:100px}
+  figure{margin:0 0 22px}
+  figure img{display:block;width:100%;height:auto;cursor:zoom-in}
+  figcaption{margin-top:9px;font-size:14px;line-height:1.5;color:var(--dim)}
   .plan{margin:34px 0 0;scroll-margin-top:100px}
   .group .mono{margin:0;padding:26px 0 11px;border-bottom:1px solid var(--line);font-weight:400}
   .diary{margin:24px 0 clamp(40px,5vw,80px)}

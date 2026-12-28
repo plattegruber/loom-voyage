@@ -313,6 +313,13 @@
         "title": "A clear roof and working sides",
         "note": "Moving refuelling into the sides leaves the rounded roof clear. Gaps between the ceramic plates give a glimpse of the pipework even when every door is shut.",
         "alt": "Argosy above Jupiter with a rounded ivory hull, exposed pipes and three doors at different angles above the suspended tanks."
+      },
+      {
+        "id": "exchangers",
+        "revision": "G01 v08 A",
+        "title": "Two long rows above the hangars",
+        "note": "The stepped ceramic covers leave the heat exchangers in view. Their horizontal lines carry the eye from the hangars to the pipes entering the truss motor.",
+        "alt": "Two rows of steel heat exchangers run above the low hangar doors and below a stepped ivory cover."
       }
     ]
   },
