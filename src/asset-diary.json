@@ -334,6 +334,13 @@
         "title": "Offset exchangers on port",
         "note": "The port bank sits farther aft. Its shorter upper barrel leaves two bends in view beneath the forward nameplate, making the two sides easy to tell apart.",
         "alt": "Port side of the Argosy with staggered steel barrels above P02, two sweeping pipes and the ivory nameplate near the motor."
+      },
+      {
+        "id": "secondary",
+        "revision": "G03 v16",
+        "title": "Service decks above the hangars",
+        "note": "Pinned cradles carry the exchangers. The smaller pipes meet the mains through their own sockets, leaving room below for crews to reach the valves.",
+        "alt": "Offset port exchangers beneath removable ivory covers, with railings and a valve station above the P02 hangar."
       }
     ]
   },
