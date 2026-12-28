@@ -58,7 +58,7 @@
         "src": "/media/argosy/bow-a03.webp",
         "alt": "A03 concept with five tanks visible beneath the refinery and an open truss spanning the dark gap to a broad, shallow gold dome."
       },
-      "next": "Staggered ceramic plates leave the refinery machinery visible between them. The next study pairs a shorter motor housing with long, low hangars above the tanks. The laser array, truss and working motor stay in place.",
+      "next": "The short motor housing and its exposed pipework are approved in flight. Next come the long, low hangars above the tanks. Test the openings on both sides with Bunker 0028, keeping the gaps between the refinery plates open to view.",
       "groups": [
         {
           "name": "Moving the laser array",
@@ -130,11 +130,11 @@
           "parts": [
             {
               "name": "Rounded motor housing",
-              "status": "In progress",
-              "task": "The split housing now extends 110 metres along the spine, down from 260. Its fuller curve closes the gap behind the drive while leaving the paired pipes visible. Keep the motor, truss, four feet and crew routes in place. Check the pipe connections and how each ceramic panel lifts clear.",
+              "status": "Approved",
+              "task": "The split housing extends 110 metres along the spine, freeing 150 metres for the plant. Twenty removable ceramic plates wrap around the working motor. The paired pipes, truss, four feet and crew routes remain in place.",
               "link": [
-                "/asset-diary/argosy/truss-motor/#argosy-motor-rounded-housing",
-                "See the rounded housing in Loom"
+                "/asset-diary/argosy/truss-motor/#argosy-motor-housing-flight",
+                "See the housing in flight"
               ]
             },
             {
@@ -176,8 +176,8 @@
             },
             {
               "name": "Pipe runs between plates",
-              "status": "In progress",
-              "task": "Fifteen fixed lines run along each side of the motor housing. Two large returns separate the upper feeds from the lower bypasses. Each pair of seven-blade pumps turns in opposite directions at 14 and 8 rpm. The approved finish carries the brushed grain around the bends and leaves the metal cleaner than the ceramic. Check the plate seams and moving pump rims in flight.",
+              "status": "Approved",
+              "task": "Fifteen fixed lines run along each side of the motor housing. Two large returns separate the upper feeds from the lower bypasses. Each pair of seven-blade pumps turns in opposite directions at 14 and 8 rpm. The brushed grain follows the bends and the metal stays cleaner than the ceramic. The remaining plant routes belong to the refinery study.",
               "link": [
                 "/asset-diary/argosy/truss-motor/#argosy-motor-pump-finish",
                 "See the pump finish"
@@ -191,7 +191,7 @@
             {
               "name": "Hangar proportions and count",
               "status": "In progress",
-              "task": "Keep the hangars low and shallow on both sides. The doors slide out before lifting. The current study tests three openings per side, each 170 metres wide and 38 metres high. Check tanker clearance before settling the count and dimensions."
+              "task": "Compare long, shallow openings about a third to half the height of a main tank. The ceramic doors slide out before lifting. Three hangars per side remain a trial. Check the view from the approaching tanker, its clearance over the fuel seal and the space above the tanks before settling the dimensions or count."
             },
             {
               "name": "Bay frames",
