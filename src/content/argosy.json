@@ -146,10 +146,10 @@
             {
               "name": "Refinery spine and shell",
               "status": "In progress",
-              "task": "Build the steel spine, roof plates, stepped aft side plates and narrow trim between the hangar doors and tank mounts. Leave gaps for the exposed pipes and braces. Keep the rounded motor, both exchanger banks, the sliding doors and the tank rows in place. The roof profile is still open. The comet intake comes later.",
+              "task": "Raise a vented hood over the aft machinery and step the roof down twice toward the rounded motor. Leave the pipe runs visible between covers. Fit the stepped aft side plates and narrow lower trim to the steel spine, clear of the sliding doors and tank mounts. Check the hood height and gap widths in flight. The comet intake comes later.",
               "link": [
-                  "/asset-diary/argosy/refinery-spine/",
-                  "See the refinery build"
+                  "/asset-diary/argosy/refinery-spine/#argosy-spine-stepped-roof",
+                  "See the stepped roof concept"
                 ]
               },
               {

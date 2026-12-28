@@ -362,6 +362,13 @@
         "title": "The exchangers in flight",
         "note": "The long starboard barrels stay in view as the hangar door rises. On port, the shorter upper barrel makes room for two pipes to sweep under the nameplate.",
         "alt": "Two long heat exchangers above the open S03 hangar, with ivory tanks below and the rounded truss motor to the right against Jupiter."
+      },
+      {
+        "id": "stepped-roof",
+        "revision": "G01 v09 B",
+        "title": "A stepped roof over the refinery",
+        "note": "A tall hood over the aft machinery steps down toward the truss motor. Two gaps between the ceramic covers leave the pipes visible along the roof.",
+        "alt": "Side concept of the Argosy with a raised, vented hood on the left and two lower ivory covers leading to the rounded motor on the right."
       }
     ]
   },
