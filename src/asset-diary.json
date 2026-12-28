@@ -371,6 +371,13 @@
           "title": "Three doors to a side",
           "note": "Each door slides out from the hull before the guides lift it above the berth. Seen together, the six doors share the tanks’ faded ivory and teal, but each has its own chips, streaks and repairs.",
           "alt": "Three open starboard bays above five spherical fuel tanks. The raised doors carry the numbers S01, S02 and S03."
+        },
+        {
+          "id": "low-opening",
+          "revision": "AS04 · G02 v07",
+          "title": "A lower door above the tanks",
+          "note": "At 38 metres high, the opening leaves the refinery pipes in view even with the door raised. This study sets the long sill and door proportions for a berth with a framed pump bank and a watch gallery.",
+          "alt": "Two long ceramic doors closed and one raised above the spherical tanks, with Bunker 0028 inside the open berth and exposed pipework above."
         }
     ]
   }

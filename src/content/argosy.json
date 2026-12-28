@@ -58,7 +58,7 @@
         "src": "/media/argosy/bow-a03.webp",
         "alt": "A03 concept with five tanks visible beneath the refinery and an open truss spanning the dark gap to a broad, shallow gold dome."
       },
-      "next": "The short motor housing and its exposed pipework are approved in flight. Next come the long, low hangars above the tanks. Test the openings on both sides with Bunker 0028, keeping the gaps between the refinery plates open to view.",
+      "next": "The low hangar opening is settled. Fit the pump bank and watch gallery inside the new frame, then check the view from Bunker 0028 as it crosses the sill.",
       "groups": [
         {
           "name": "Moving the laser array",
@@ -191,7 +191,11 @@
             {
               "name": "Hangar proportions and count",
               "status": "In progress",
-              "task": "Compare long, shallow openings about a third to half the height of a main tank. The ceramic doors slide out before lifting. Three hangars per side remain a trial. Check the view from the approaching tanker, its clearance over the fuel seal and the space above the tanks before settling the dimensions or count."
+              "task": "Keep the 170-metre opening just 38 metres high. The low door leaves the refinery pipes visible above it when raised. Three hangars per side remain a spacing trial.",
+              "link": [
+                "/asset-diary/argosy/refuelling-bays/#argosy-bays-low-opening",
+                "See the low opening"
+              ]
             },
             {
               "name": "Bay frames",
@@ -214,7 +218,7 @@
             {
               "name": "Sliding ceramic doors",
               "status": "Approved",
-              "task": "The original doors pulled 16 metres clear of the hull and rose 80 metres. Keep that order of movement and size the travel to the new opening.",
+              "task": "The low door pulls 16 metres clear of the hull, then rises 43 metres. The earlier tall doors rose 80 metres.",
               "link": [
                 "/asset-diary/argosy/refuelling-bays/#argosy-bays-door-coating",
                 "See the replacement plate"
@@ -259,7 +263,7 @@
             {
               "name": "Hangar frame and hull connection",
               "status": "In progress",
-              "task": "Fit each shallow frame to the steel spine above the tanks. Keep the guides clear of service lines and check that the door can rise without hiding the ship’s name."
+              "task": "Fit a framed bank of pumps at one end of the low opening and a watch gallery at the other. Keep the tanker’s path clear between them and check the guides against the pipework above the tanks."
             },
             {
               "name": "Berth lights and docking sequence",
