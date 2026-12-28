@@ -231,6 +231,13 @@
         "title": "Room for a socket",
         "note": "The flange bolts leave a gap where the return pipe bends across the joint. Above it, the cooling fins and bolted rims stay still as the seven swept blades turn inside each pump.",
         "alt": "Close view of two pumps with silver rims, recessed bolts and ochre blades. A coupling follows the bend of the upper pipe above a broad bolted return."
+      },
+      {
+        "id": "pump-finish",
+        "revision": "G04 v06 · C",
+        "title": "Grain around the bend",
+        "note": "The brushed nickel follows the curve of each return pipe. The ceramic shares the bay doors’ ivory finish, with a different pattern of paint loss on each removable plate.",
+        "alt": "Two dark pump rims with ochre blades sit above a brushed metal elbow. An ochre bypass crosses the pipes between worn ivory plates and the copper drive."
       }
     ]
   },

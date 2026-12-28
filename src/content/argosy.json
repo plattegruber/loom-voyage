@@ -177,10 +177,10 @@
             {
               "name": "Pipe runs between plates",
               "status": "In progress",
-              "task": "Fifteen fixed lines run along each side of the motor housing. Two large returns separate the upper feeds from the lower bypasses. Each pair of seven-blade pumps turns in opposite directions at 14 and 8 rpm. The bolted flanges, pipe unions and finned pump cases are approved. Match the steel to the fuel tank fittings and keep wear around the joints lighter than on the ceramic.",
+              "task": "Fifteen fixed lines run along each side of the motor housing. Two large returns separate the upper feeds from the lower bypasses. Each pair of seven-blade pumps turns in opposite directions at 14 and 8 rpm. The approved finish carries the brushed grain around the bends and leaves the metal cleaner than the ceramic. Check the plate seams and moving pump rims in flight.",
               "link": [
-                "/asset-diary/argosy/truss-motor/#argosy-motor-pump-hardware",
-                "See the pump hardware"
+                "/asset-diary/argosy/truss-motor/#argosy-motor-pump-finish",
+                "See the pump finish"
               ]
             }
           ]
