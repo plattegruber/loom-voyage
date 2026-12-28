@@ -58,7 +58,7 @@
         "src": "/media/argosy/bow-a03.webp",
         "alt": "A03 concept with five tanks visible beneath the refinery and an open truss spanning the dark gap to a broad, shallow gold dome."
       },
-      "next": "The low hangar opening is settled. Fit the pump bank and watch gallery inside the new frame, then check the view from Bunker 0028 as it crosses the sill.",
+      "next": "The gallery and pumps now frame the low tanker berth. Close shots will follow the crew into the watch room and down to the working deck.",
       "groups": [
         {
           "name": "Moving the laser array",
@@ -263,7 +263,16 @@
             {
               "name": "Hangar frame and hull connection",
               "status": "In progress",
-              "task": "Fit a framed bank of pumps at one end of the low opening and a watch gallery at the other. Keep the tanker’s path clear between them and check the guides against the pipework above the tanks."
+              "task": "The watch gallery faces a bank of three pumps across the tanker lane. The sliding guides clear the pipes above the tanks. Check how the frame joins the adjoining hull plates during final assembly."
+            },
+            {
+              "name": "Watch room and working deck",
+              "status": "In progress",
+              "task": "Build the controls, fittings and access routes for close shots at crew height. Keep the central lane clear. Bunker 0028 takes fuel through one receiver underneath. The role of the parked arms is still open.",
+              "link": [
+                "/asset-diary/argosy/refuelling-bays/#argosy-bays-low-gallery",
+                "See the pump bank and gallery"
+              ]
             },
             {
               "name": "Berth lights and docking sequence",

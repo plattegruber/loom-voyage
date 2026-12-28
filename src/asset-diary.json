@@ -378,6 +378,13 @@
           "title": "A lower door above the tanks",
           "note": "At 38 metres high, the opening leaves the refinery pipes in view even with the door raised. This study sets the long sill and door proportions for a berth with a framed pump bank and a watch gallery.",
           "alt": "Two long ceramic doors closed and one raised above the spherical tanks, with Bunker 0028 inside the open berth and exposed pipework above."
+        },
+        {
+          "id": "low-gallery",
+          "revision": "AS04 · G03 v13",
+          "title": "A watch gallery above the tanker",
+          "note": "From the sill, the watch gallery on the left and three tall pumps on the right mark the two sides of the berth. Bunker 0028 settles between the parked arms onto a fuel seal in the deck.",
+          "alt": "Bunker 0028 on the centre rails beneath a raised ceramic door, with an elevated gallery, a pair of jointed arms and three upright vessels in a steel frame."
         }
     ]
   }
