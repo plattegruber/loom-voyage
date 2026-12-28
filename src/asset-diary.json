@@ -348,6 +348,13 @@
         "title": "Switchgear on the port wall",
         "note": "Hydraulic rams move the heavy switches above the pipes. The crew can reach the smaller toggles, gauges and guarded stops from the walkway below.",
         "alt": "Port wall above P02 with overhead switchgear, linked valve controls, service ledges and a lower walkway lined with small control panels."
+      },
+      {
+        "id": "exchanger-finish",
+        "revision": "G04 v09",
+        "title": "Wear around the lifting handles",
+        "note": "Grime gathers under the lifting handles and leaves much of the ivory clear. The teal stripe and Argosy lettering have chipped away in places, while the pipework still catches a clean highlight.",
+        "alt": "Port heat exchanger with a mottled patch beneath the right lifting handle, worn Argosy lettering and a chipped teal stripe above two metal pipes."
       }
     ]
   },
