@@ -191,7 +191,7 @@
             {
               "name": "Hangar proportions and count",
               "status": "In progress",
-              "task": "Keep the 170-metre opening just 38 metres high. The low door leaves the refinery pipes visible above it when raised. Three hangars per side remain a spacing trial.",
+              "task": "The approved low hangar has a 170-metre opening just 38 metres high. Its door leaves the refinery pipes visible when raised. Three hangars per side remain a spacing trial.",
               "link": [
                 "/asset-diary/argosy/refuelling-bays/#argosy-bays-low-opening",
                 "See the low opening"
@@ -267,17 +267,17 @@
             },
             {
               "name": "Watch room and working deck",
-              "status": "In progress",
-              "task": "The approved service deck puts three isolation wheels within reach below the watch room. Twin fans sit behind the central louvres. The approved finish pairs worn teal wheel rims with cleaner metal fittings. Check both against the fuel tanks in flight. Keep the lane clear for Bunker 0028 and its single underside receiver. The role of the parked arms remains open.",
+              "status": "Approved",
+              "task": "The low tanker hangar passed its flight review. Work lights pick out the three isolation wheels below the watch room, the pump bank and both parked arms. Bunker 0028 takes fuel through a single receiver underneath.",
               "link": [
-                "/asset-diary/argosy/refuelling-bays/#argosy-bays-low-deck",
-                "See the service deck and fans"
+                "/asset-diary/argosy/refuelling-bays/#argosy-bays-low-flight",
+                "See Bunker 0028 in the hangar"
               ]
             },
             {
               "name": "Berth lights and docking sequence",
               "status": "In progress",
-              "task": "The Argosy actor schedules berths and triggers door and lighting cues. Test white lights for available berths, red for occupied ones and amber before movement. Check approach guidance and clearances with a shuttle and Bunker 0028 in flight."
+              "task": "Bunker 0028 cleared the door before it lowered in the flight test. The Argosy actor still needs to schedule berths and trigger door and lighting cues. Test white for available, red for occupied and amber before movement. Check shuttle clearance and decide how the parked arms will work."
             }
           ]
         }
