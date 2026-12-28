@@ -327,6 +327,13 @@
         "title": "A low cover on starboard",
         "note": "Recessing one return pipe lets the two long barrels stand out above the doors. The port side will carry a different arrangement.",
         "alt": "Starboard blockout in Loom with two long silver barrels beneath an ivory cover and the S03 door raised below."
+      },
+      {
+        "id": "port",
+        "revision": "G02 v09 P1",
+        "title": "Offset exchangers on port",
+        "note": "The port bank sits farther aft. Its shorter upper barrel leaves two bends in view beneath the forward nameplate, making the two sides easy to tell apart.",
+        "alt": "Port side of the Argosy with staggered steel barrels above P02, two sweeping pipes and the ivory nameplate near the motor."
       }
     ]
   },

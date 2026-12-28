@@ -140,8 +140,8 @@
             {
               "name": "Fuel processing plant",
               "status": "In progress",
-              "task": "The starboard side keeps two long heat exchangers above the low hangars. A recessed return pipe leaves both barrels visible under the ceramic cover. Port and starboard will have different machinery layouts. The port design remains open, with the same connections at the motor and room for the doors to rise.",
-              "link": ["/asset-diary/argosy/refinery-spine/#argosy-spine-starboard", "See the starboard blockout"]
+              "task": "On port, the exchangers sit farther aft. The shorter upper barrel leaves room for two pipes to sweep under the forward nameplate. Starboard keeps two long barrels above the hangars and a recessed return. Both sides feed the same motor. Next, fit the pipe supports and removable covers around the rising doors.",
+              "link": ["/asset-diary/argosy/refinery-spine/#argosy-spine-port", "See the port blockout"]
             },
             {
               "name": "Refinery spine and shell",
