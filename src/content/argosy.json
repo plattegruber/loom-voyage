@@ -58,7 +58,7 @@
         "src": "/media/argosy/bow-a03.webp",
         "alt": "A03 concept with five tanks visible beneath the refinery and an open truss spanning the dark gap to a broad, shallow gold dome."
       },
-      "next": "All four handrail crossings stayed clear as the laser array moved through its 80-metre stroke. We still need to check whether a suited crew member can reach both tether loops at the turn and how the motor covers come off.",
+      "next": "Staggered ceramic plates leave the refinery machinery visible between them. The next study pairs a shorter motor housing with long, low hangars above the tanks. The laser array, truss and working motor stay in place.",
       "groups": [
         {
           "name": "Moving the laser array",
@@ -129,9 +129,19 @@
           "name": "Rebuilding the refinery",
           "parts": [
             {
+              "name": "Rounded motor housing",
+              "status": "In progress",
+              "task": "Shorten the ceramic jacket around the existing motor. Keep the copper windings, couplings, plumbing, four mounting feet and crew access routes in place. Check how each cover comes off."
+            },
+            {
+              "name": "Fuel processing plant",
+              "status": "In progress",
+              "task": "Follow the ice from the intake to the processing equipment and storage tanks. Space the machinery along the hull. Let a pair of pipes disappear under one plate and emerge beside a bank of valves at the next gap."
+            },
+            {
               "name": "Refinery spine and shell",
               "status": "In progress",
-              "task": "Leave gaps between the curved plates for exposed pipework. Check how the shell meets the bays on both sides, how the rear locking band comes off and how much room the moving laser array needs.",
+              "task": "Stagger the upper and lower plates along one steel spine. Cut back their edges around the machinery. Keep the tanks evenly spaced below and vary the roofline above.",
               "link": [
                   "/asset-diary/argosy/refinery-spine/",
                   "See the refinery build"
@@ -154,7 +164,7 @@
             {
               "name": "Tank cradles and fuel lines",
               "status": "In progress",
-              "task": "Keep the tank rows suspended beneath the hull. Review the extra decals and cleaner metal on the tank, then vary the markings across the rows. Trace the outlets to the small-ship posts and the separate tanker connection.",
+              "task": "Keep both rows of main tanks beneath the spine. Leave daylight around the saddles and trace the lines from the plant down to storage and across to the hangars.",
               "link": [
                 "/asset-diary/argosy/fuel-tank/",
                 "Fuel tank design"
@@ -163,17 +173,22 @@
             {
               "name": "Pipe runs between plates",
               "status": "In progress",
-              "task": "Compare a long narrow channel with wider stepped openings. Let the pipes continue behind each plate and leave room to reach the couplings."
+              "task": "Expose the main headers where they cross from one section to the next. Leave room to reach the couplings behind the ceramic edges."
             }
           ]
         },
         {
-          "name": "Refuelling bays",
+          "name": "Low hangars and reusable bay equipment",
           "parts": [
+            {
+              "name": "Hangar proportions and count",
+              "status": "In progress",
+              "task": "Try three long, shallow hangars per side. Keep each opening about a third to half the height of a main tank. Check the spacing and door travel before settling the number."
+            },
             {
               "name": "Bay frames",
               "status": "Approved",
-              "task": "Three frames line each side of the refinery. Gaps between the guides leave room for service pipes and their couplings.",
+              "task": "The earlier layout used three frames on each side. Keep these as a reference for pipe clearance and the way the sliding guides meet the hull.",
               "link": [
                 "/asset-diary/argosy/refuelling-bays/#argosy-bays-six-bays",
                 "See the open bays"
@@ -182,7 +197,7 @@
             {
               "name": "Small-ship refuelling posts",
               "status": "Approved",
-              "task": "S01 and P01 each have two posts for visiting small ships. Each post has its own fuel connection.",
+              "task": "The six-bay study put two posts in each of S01 and P01. Their location on the revised ship remains open.",
               "link": [
                 "/asset-diary/argosy/refuelling-bays/#argosy-bays-six-bays",
                 "See the refuelling posts"
@@ -191,7 +206,7 @@
             {
               "name": "Sliding ceramic doors",
               "status": "Approved",
-              "task": "Each of the six doors pulls 16 metres clear of the hull and rises 80 metres without tilting. The ivory and teal coatings match the tanks, with a different pattern of wear on every door.",
+              "task": "The original doors pulled 16 metres clear of the hull and rose 80 metres. Keep that order of movement and size the travel to the new opening.",
               "link": [
                 "/asset-diary/argosy/refuelling-bays/#argosy-bays-door-coating",
                 "See the replacement plate"
@@ -227,16 +242,16 @@
             {
               "name": "Tanker berth",
               "status": "Approved",
-              "task": "S03 has a dedicated rail bed for Bunker 0028. Its tracks run either side of the fuel seal, 8.9 metres apart.",
+              "task": "The S03 rail bed for Bunker 0028 sets the starting point for the low tanker berth. The rails sit 8.9 metres apart, either side of the fuel seal.",
               "link": [
                 "/asset-diary/argosy/refuelling-bays/#argosy-bays-six-bays",
                 "See the S03 berth"
               ]
             },
             {
-              "name": "Hull connections around the bays",
+              "name": "Hangar frame and hull connection",
               "status": "In progress",
-              "task": "Fit the refinery shell and supports to the six frames. Check that the plate edges clear the moving doors and leave the pipe couplings accessible."
+              "task": "Fit each shallow frame to the steel spine above the tanks. Keep the guides clear of service lines and check that the door can rise without hiding the ship’s name."
             },
             {
               "name": "Berth lights and docking sequence",
