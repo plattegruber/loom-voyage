@@ -203,6 +203,20 @@
         "title": "Four clamps on each foot",
         "note": "Four steel clamps grip the two exposed edges of each truss foot. Even with the array pulled all the way in, a socket can reach each stud and come straight back out.",
         "alt": "Four short steel clamps reach over the top and left edges of a truss foot beside the copper windings. Hexagonal nuts face outwards."
+      },
+      {
+        "id": "split-cover",
+        "revision": "G01 v07 · B",
+        "title": "A shorter jacket around the motor",
+        "note": "Two rounded ceramic panels leave the pipe elbow in view. Shortening the cover gives the refinery more room along the spine while the motor and truss stay in place.",
+        "alt": "Concept view of a copper drive at the end of the refinery. A silver elbow passes through a gap between rounded ivory panels above the low tanker hangar."
+      },
+      {
+        "id": "rounded-housing",
+        "revision": "G02 v06 · 02",
+        "title": "A closer fit around the drive",
+        "note": "The fuller curve hides more of the dark band behind the motor, making the drive look shorter. The housing now takes up 110 metres along the spine, freeing 150 metres for the fuel plant.",
+        "alt": "Unreal blockout of the Argosy above Jupiter. Two rows of curved ivory plates wrap around the copper drive, leaving a pair of pipes visible beside the truss."
       }
     ]
   },

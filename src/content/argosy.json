@@ -131,12 +131,16 @@
             {
               "name": "Rounded motor housing",
               "status": "In progress",
-              "task": "Shorten the ceramic jacket around the existing motor. Keep the copper windings, couplings, plumbing, four mounting feet and crew access routes in place. Check how each cover comes off."
+              "task": "The split housing now extends 110 metres along the spine, down from 260. Its fuller curve closes the gap behind the drive while leaving the paired pipes visible. Keep the motor, truss, four feet and crew routes in place. Check the pipe connections and how each ceramic panel lifts clear.",
+              "link": [
+                "/asset-diary/argosy/truss-motor/#argosy-motor-rounded-housing",
+                "See the rounded housing in Loom"
+              ]
             },
             {
               "name": "Fuel processing plant",
               "status": "In progress",
-              "task": "Follow the ice from the intake to the processing equipment and storage tanks. Space the machinery along the hull. Let a pair of pipes disappear under one plate and emerge beside a bank of valves at the next gap."
+              "task": "Use the 150 metres recovered from the motor housing for processing equipment. Follow the ice from the intake to the storage tanks. Let pipes disappear under one ceramic plate and emerge beside a bank of valves at the next gap."
             },
             {
               "name": "Refinery spine and shell",
@@ -159,7 +163,7 @@
             {
               "name": "Ice intake and transfer carriage",
               "status": "In progress",
-              "task": "Try the comet ice intake opposite the dome, clear of the tanks and tanker berth. Check that a Dredger can release its ice into the sliding jaws and back clear before the carriage withdraws."
+              "task": "Reserve the rear of the ship opposite the laser array for a large comet ice intake. The jaw and carriage design can wait until the motor housing, plant and hangars are settled."
             },
             {
               "name": "Tank cradles and fuel lines",
@@ -183,7 +187,7 @@
             {
               "name": "Hangar proportions and count",
               "status": "In progress",
-              "task": "Try three long, shallow hangars per side. Keep each opening about a third to half the height of a main tank. Check the spacing and door travel before settling the number."
+              "task": "Keep the hangars low and shallow on both sides. The doors slide out before lifting. The current study tests three openings per side, each 170 metres wide and 38 metres high. Check tanker clearance before settling the count and dimensions."
             },
             {
               "name": "Bay frames",
