@@ -341,6 +341,13 @@
         "title": "Service decks above the hangars",
         "note": "Pinned cradles carry the exchangers. The smaller pipes meet the mains through their own sockets, leaving room below for crews to reach the valves.",
         "alt": "Offset port exchangers beneath removable ivory covers, with railings and a valve station above the P02 hangar."
+      },
+      {
+        "id": "tertiary",
+        "revision": "G03 v17",
+        "title": "Switchgear on the port wall",
+        "note": "Hydraulic rams move the heavy switches above the pipes. The crew can reach the smaller toggles, gauges and guarded stops from the walkway below.",
+        "alt": "Port wall above P02 with overhead switchgear, linked valve controls, service ledges and a lower walkway lined with small control panels."
       }
     ]
   },
