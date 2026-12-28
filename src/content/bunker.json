@@ -5,9 +5,9 @@
     "Bunker 0028"
   ],
   "category": "Work vessels",
-  "role": "Delivery tanker",
+  "role": "Retired tanker",
   "size": "30 m",
-  "summary": "One tanker serves the ships too large to call at Argosy. Its number is painted on the door of the berth.",
+  "summary": "Before Drone Thrusters carried whole tanks, Bunker 0028 made every delivery from Argosy. The number over the old door belongs to this boat.",
   "cover": {
     "src": "/media/bunker/outbound.webp",
     "alt": "Bunker 0028 reversing out of its berth, beside the number painted on Argosy’s hull."
@@ -34,6 +34,7 @@
     {
       "heading": "The Second Queue",
       "paragraphs": [
+        "The Second Queue follows a working day on the original service. The dedicated tanker has since retired.",
         "Four boats can fill up together at Argosy. Round the other side of the tanks is a fifth berth with a number over the door. If you can see straight through to the rails, somebody else has the tanker."
       ],
       "kind": "film",

@@ -32,8 +32,8 @@
       "value": "4"
     },
     {
-      "key": "Tanker",
-      "value": "Bunker 0028"
+      "key": "Tank exchange",
+      "value": "Drone Thrusters"
     }
   ],
   "sections": [
@@ -58,7 +58,7 @@
         "src": "/media/argosy/bow-a03.webp",
         "alt": "A03 concept with five tanks visible beneath the refinery and an open truss spanning the dark gap to a broad, shallow gold dome."
       },
-      "next": "The gallery and pumps now frame the low tanker berth. Close shots will follow the crew into the watch room and down to the working deck.",
+      "next": "The next change is under the refinery. Drone Thrusters will take whole fuel tanks to the primary ships. The earlier films preserve the Bunker service.",
       "groups": [
         {
           "name": "Moving the laser array",
@@ -175,7 +175,7 @@
             {
               "name": "Tank cradles and fuel lines",
               "status": "In progress",
-              "task": "Keep both rows of main tanks beneath the spine. Leave daylight around the saddles and trace the lines from the plant down to storage and across to the hangars.",
+              "task": "The ten main spheres need to leave their seats. Show the feed closing and retracting, the swarm taking the load and the catches opening. Check the path past the four smaller reserves. Keep the worker quay supplied throughout the exchange.",
               "link": [
                 "/asset-diary/argosy/fuel-tank/",
                 "Fuel tank design"
@@ -259,9 +259,9 @@
               ]
             },
             {
-              "name": "Tanker berth",
+              "name": "Original tanker berth",
               "status": "Approved",
-              "task": "The S03 rail bed for Bunker 0028 sets the starting point for the low tanker berth. The rails sit 8.9 metres apart, either side of the fuel seal.",
+              "task": "The S03 test established the rail spacing and floor seal for Bunker 0028. The low bay remains part of the ship’s design history. The new tank exchange happens outside.",
               "link": [
                 "/asset-diary/argosy/refuelling-bays/#argosy-bays-six-bays",
                 "See the S03 berth"
@@ -284,7 +284,7 @@
             {
               "name": "Berth lights and docking sequence",
               "status": "In progress",
-              "task": "Bunker 0028 cleared the door before it lowered in the flight test. The Argosy actor still needs to schedule berths and trigger door and lighting cues. Test white for available, red for occupied and amber before movement. Check shuttle clearance and decide how the parked arms will work."
+              "task": "Reserve the release lane before a tank moves. Check the workers’ approaches while the swarm is outside. Test white for available, red for occupied and amber before movement."
             }
           ]
         }
@@ -293,7 +293,7 @@
     {
       "heading": "Four posts and a door",
       "paragraphs": [
-        "Watch the Welder drift past the row of tanks. The Skiff at the nearest post has to clear the line before another ship can come alongside. Over on the far side, Bunker has a door to itself."
+        "Watch the Welder drift past the tanks. The Skiff at the nearest post has to clear the line before another ship can come alongside. This earlier film also shows the separate door once reserved for Bunker."
       ],
       "image": {
         "src": "/media/bunker/queue.webp",
@@ -301,7 +301,7 @@
       },
       "clip": {
         "src": "/films/second-queue.mp4",
-        "label": "Watch The Second Queue · 1 min 56 s"
+        "label": "Archive · The Second Queue · 1 min 56 s"
       }
     },
     {
@@ -438,11 +438,23 @@
       "heading": "The store below",
       "paragraphs": [
         "A boat can leave the quay with a full tank while the last catch is still behind the intake doors. The plant separates usable material from each fragment and turns it into chemical propellants. The spheres beneath the works hold finished stock between deliveries.",
-        "Ten large vessels hang in two ranks. Look underneath to see four smaller ones tucked between them. Trace the insulated pipes aft along the spine. The smaller branch runs down the worker quay. The heavy lines turn across the ship and drop through the deck."
+        "Ten large vessels hang in two rows. Look underneath to see four smaller reserves tucked between them. The reserves stay with the works. Any one of the ten main spheres can leave."
       ],
       "image": {
         "src": "/media/argosy/tank-district.webp",
         "alt": "Teal bands run around the storage spheres beneath the trusses and fuel lines."
+      }
+    },
+    {
+      "heading": "An empty place in the row",
+      "paragraphs": [
+        "Follow the teal band along the underside of Argosy. If it breaks halfway along a row, a whole tank is out on delivery.",
+        "A swarm of Drone Thrusters fastens to the loaded sphere. The feed shuts, the coupling draws back and the stays come free. The tank moves out from under the ship, still wearing the refinery’s name.",
+        "At Winter’s Tithe a second swarm is already unseating the empty. The two tanks pass on separate courses. Once the full sphere locks into Tithe, it stays there until the next exchange. The empty comes back to the gap in Argosy’s row for a refill."
+      ],
+      "image": {
+        "src": "/media/asset-diary/argosy-p03/finish.webp",
+        "alt": "Store P03 with a faded Argosy mark, a teal belt and two triangular steel stays."
       }
     },
     {
@@ -464,6 +476,7 @@
     {
       "heading": "A berth for one ship",
       "paragraphs": [
+        "The original fuel service used a single tanker. The following views record how the old berth worked.",
         "The number painted beside the opening belongs to the only tanker that fits it. Bunker 0028 slides straight into the side of the refinery, beneath an uninterrupted stretch of deck. The two runners on its keel line up with the bright rails on the floor.",
         "The tanker pauses with its belly fitting sixty centimetres above the seat. It settles onto the seal, the orange witness turns and the fuel starts to flow. To leave, Bunker lifts just far enough to clear the fitting and reverses along the same rails.",
         "At Winter’s Tithe the same fitting faces down towards a moving arm. That end of the run can reach up to the tanker. Here the connection stays fixed inside the hull."
@@ -516,10 +529,11 @@
   ],
   "thumbnail": "/media/argosy/bow-over-jupiter-thumb.webp",
   "related": [
-    "bunker",
-    "dredger",
+    "skate",
+    "tithe",
     "economy",
-    "tithe"
+    "dredger",
+    "bunker"
   ],
   "studies": [
     {

@@ -49,7 +49,8 @@
     {
       "heading": "A delivery from Argosy",
       "paragraphs": [
-        "Bunker brings propellant out to the station. The two hooks on the wrist have to pass the widest part of the flange before they slide in. Only then does the tanker open its valve."
+        "The refinery sends a full sphere to Winter’s Tithe. While it approaches, a second swarm of Drone Thrusters takes the empty tank away. The replacement locks to the station and feeds it directly.",
+        "This earlier film shows the old Bunker connection. Two hooks had to reach around the flange before the tanker could open its valve."
       ],
       "image": {
         "src": "/media/bunker/contact.webp",
@@ -57,7 +58,7 @@
       },
       "clip": {
         "src": "/films/second-queue.mp4",
-        "label": "Watch The Second Queue · 1 min 56 s"
+        "label": "Archive · The Second Queue · 1 min 56 s"
       }
     }
   ],
@@ -65,6 +66,7 @@
   "film": "/films/tithe.mp4",
   "thumbnail": "/media/tithe/thumb.webp",
   "related": [
+    "argosy",
     "bunker",
     "lantern",
     "carillon",

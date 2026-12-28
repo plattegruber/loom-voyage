@@ -27,7 +27,7 @@
       "value": "55 m"
     },
     {
-      "key": "Carried drones",
+      "key": "Drone Thrusters",
       "value": "6"
     },
     {
@@ -59,7 +59,9 @@
     {
       "heading": "Six berths",
       "paragraphs": [
-        "Each drone clips onto the rigid boom to recharge. The red light at the end gives the pilot a way to count them in silhouette."
+        "A Skate carries six Drone Thrusters. Look along the tail boom for the red lights at their charging clips.",
+        "Four peel away and take a corner each beneath a case. The pilot waits for all four shoes to lock before opening the yellow jaws. The Welder moves in sideways, lowers its hoist and takes the case from above. Only then do the four let go.",
+        "A Drone Thruster can lend its engines to whatever it grips. At Argosy, whole swarms move the fuel tanks beneath the refinery."
       ],
       "image": {
         "src": "/media/skate/rail.webp",
@@ -104,6 +106,7 @@
   "related": [
     "welder",
     "test-sled",
-    "physalia"
+    "physalia",
+    "argosy"
   ]
 }
