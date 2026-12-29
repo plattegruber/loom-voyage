@@ -5,6 +5,7 @@ import Register from '../../components/Register.astro';
 import Plates from '../../components/Plates.astro';
 import Card from '../../components/Card.astro';
 import ComponentPlan from '../../components/ComponentPlan.astro';
+import {inProgress} from '../../diary.js';
 import {anchor,entries,get,link,gallery} from '../../wiki.js';
 export function getStaticPaths(){return entries.map(entry=>({params:{id:entry.id},props:{entry}}))}
 const {entry:e}=Astro.props;
@@ -36,7 +37,7 @@ const mention=t=>terms.find(([term])=>term===t)?.[1];
         {e.sections.map(s=><section id={anchor(s)}>
           {s.kind==='film'&&<div class="kicker mono">Film</div>}
           {s.kind==='fleet'&&<div class="kicker mono">Fleet register</div>}
-          {s.kind==='design-notes'&&<div class="kicker mono">Living design note · {s.edition} · In progress</div>}
+          {s.kind==='design-notes'&&<div class="kicker mono">Living design note · {s.edition} · {s.groups?.length && inProgress(s)===0 ? 'Approved' : 'In progress'}</div>}
           <h2>{s.heading}</h2>
           {s.paragraphs.map(p=><p>{p.split(match).map(t=>mention(t)?<a href={link(mention(t))}>{t}</a>:t)}</p>)}
           {s.image&&<a class="illustration" href={s.image.src} data-photo data-label={s.heading}><img src={s.image.src} loading="lazy" alt={s.image.alt}/><span class="expand"><Icon name="expand" size={16}/></span></a>}

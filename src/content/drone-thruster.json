@@ -31,16 +31,16 @@
       "paragraphs": [
         "The frame carries thrust from the main engine to the shoe. The insulated tanks hang on either side, leaving the centre open for the engine to tilt."
       ],
-      "next": "The next flight review checks how the shoe locks, how far the bell can tilt and how the finish reads in sunlight and shadow.",
+      "next": "DT-01 passed its flight review in Unreal. The shoe rises 340 mm, the four catches close and the yellow band moves last.",
       "groups": [
         {
           "name": "Flight hardware",
           "parts": [
             {
               "name": "DT-01 Drone Thruster",
-              "status": "In progress",
-              "task": "One editable Blender file holds the whole drone, including the sliding catches and braided fuel lines. The approved in-service finish pairs grey insulation with polished fittings and a heat-tinted bell. The flight review in Unreal remains open.",
-              "link": ["/asset-diary/drone-thruster/dt-01/#dt-01-finish", "Inspect the in-service finish"]
+              "status": "Approved",
+              "task": "One editable Blender file holds the whole drone, including the sliding catches and braided fuel lines. The in-service finish pairs grey insulation with polished fittings and a heat-tinted bell. The bell can tilt 30° in any direction without touching the frame.",
+              "link": ["/asset-diary/drone-thruster/dt-01/#dt-01-flight", "See DT-01 in flight"]
             }
           ]
         }

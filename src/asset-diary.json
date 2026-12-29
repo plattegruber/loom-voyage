@@ -599,6 +599,13 @@
         "title": "In service",
         "note": "The tank straps press dark seams into the grey insulation. Tools polish the flats on the fuel fittings. Repeated heating leaves blue and gold on the engine skirt, below the last hoop.",
         "alt": "DT-01 with grey tank covers, bright hose fittings, a narrow yellow lock band and a blue and bronze tint around the lower bell."
+      },
+      {
+        "id": "flight",
+        "revision": "G05 v01",
+        "title": "Low sun over Jupiter",
+        "note": "Low sunlight picks out the pivot below the braided lines. As the bell tilts, a highlight travels across the blue and bronze skirt while the nozzle stays dark.",
+        "alt": "DT-01 in orbit above Jupiter, with sunlight on the yellow lock band, paired fuel lines and the collar above the engine bell."
       }
     ]
   }
