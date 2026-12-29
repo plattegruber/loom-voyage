@@ -164,7 +164,11 @@
             {
               "name": "Ice intake and transfer carriage",
               "status": "In progress",
-              "task": "Start with the large circular maw at the rear, opposite the laser array. Use the original mockup to judge the rim and recessed throat against the hull. Keep the Dredger approach clear. The doors and transfer carriage come after the shape of the opening is settled.",
+              "task": "A continuous steel rim and four diagonal buffers frame the circular opening at the rear, opposite the laser array. Leave the centre clear for the Dredger. Check the depth of the recess and the fit against the hull before designing the doors and transfer carriage.",
+              "link": [
+                "/asset-diary/argosy/comet-intake/#argosy-intake-direction",
+                "See the steel intake rim"
+              ],
               "reference": {
                 "id": "intake-maw",
                 "src": "/media/argosy/intake-maw.webp",

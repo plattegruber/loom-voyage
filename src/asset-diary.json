@@ -506,5 +506,21 @@
           "alt": "Bunker 0028 seated on the central rails of the low hangar in Unreal, between two articulated arms. The watch room and service deck are on the left, twin fans in the centre and three pumps on the right."
         }
     ]
+  },
+  {
+    "id": "argosy-intake",
+    "slug": "comet-intake",
+    "title": "Comet intake",
+    "entry": "argosy",
+    "subject": "Ice transfer",
+    "approvals": [
+      {
+        "id": "direction",
+        "revision": "AS08 · G01 v11 A",
+        "title": "Initial render",
+        "note": "Four steel buffers break the circle of the original intake. A few work lights pick out the ribs inside the drum. From the Dredger, the centre stays dark and clear.",
+        "alt": "A tug and a fragment of ice approach the Argosy’s steel intake. Four diagonal blocks sit just inside the rim, with small pools of amber light farther in."
+      }
+    ]
   }
 ]
