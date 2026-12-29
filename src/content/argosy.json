@@ -58,7 +58,7 @@
         "src": "/media/argosy/bow-a03.webp",
         "alt": "A03 concept with five tanks visible beneath the refinery and an open truss spanning the dark gap to a broad, shallow gold dome."
       },
-      "next": "The next change is under the refinery. Drone Thrusters will take whole fuel tanks to the primary ships. The earlier films preserve the Bunker service.",
+      "next": "The six low hangars are back in service. Their parked robot arms will replace the temporary refuelling piston. The hanging tanks stay aboard until Drone Thrusters can ferry them to the primary ships. The earlier films preserve the Bunker service.",
       "groups": [
         {
           "name": "Moving the laser array",
@@ -268,6 +268,15 @@
               ]
             },
             {
+              "name": "Articulated refuelling arms",
+              "status": "In progress",
+              "task": "Use the existing parked robot arms to refuel visiting ships. Give the arms working joints, a fuel coupling and flexible lines. Fit equivalent arms in the other bays where needed and give each visiting hull a matching receiver. This replaces the separate floor piston. Check reach, hose routing and clearance through each door before approving the retrofit.",
+              "link": [
+                "/asset-diary/argosy/refuelling-bays/#argosy-bays-low-flight",
+                "See the original parked arms"
+              ]
+            },
+            {
               "name": "Original tanker berth",
               "status": "Approved",
               "task": "The S03 test established the rail spacing and floor seal for Bunker 0028. The low bay remains part of the ship’s design history. The new tank exchange happens outside.",
@@ -284,7 +293,7 @@
             {
               "name": "Watch room and working deck",
               "status": "Approved",
-              "task": "The low tanker hangar passed its flight review. Work lights pick out the three isolation wheels below the watch room, the pump bank and both parked arms. Bunker 0028 takes fuel through a single receiver underneath.",
+              "task": "The original low tanker hangar passed its flight review. Work lights pick out the three isolation wheels below the watch room, the pump bank and both parked arms. In that study, Bunker 0028 took fuel through a single receiver underneath.",
               "link": [
                 "/asset-diary/argosy/refuelling-bays/#argosy-bays-low-flight",
                 "See Bunker 0028 in the hangar"
