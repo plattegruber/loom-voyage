@@ -504,6 +504,13 @@
           "title": "Bunker 0028 comes alongside",
           "note": "In flight, the arms and valve wheels disappeared into shadow. Lights along the landing strips brought the joints back into view. Bunker 0028 cleared the doorway with just over a second to spare before the door began to lower.",
           "alt": "Bunker 0028 seated on the central rails of the low hangar in Unreal, between two articulated arms. The watch room and service deck are on the left, twin fans in the centre and three pumps on the right."
+        },
+        {
+          "id": "moving-base",
+          "revision": "AS04 · Service G01 v01 · B",
+          "title": "Bring the arm to the ship",
+          "note": "The Dredger keeps its approach and stop. A carriage will bring the arm into line with the fuel hatch before the wrist turns in.",
+          "alt": "Plan view of a proposed arm pedestal sliding 15.73 metres across S03 to meet the side of the stationary Dredger."
         }
     ]
   },

@@ -270,10 +270,10 @@
             {
               "name": "Articulated refuelling arms",
               "status": "In progress",
-              "task": "Use the existing parked robot arms to refuel visiting ships. Give the arms working joints, a fuel coupling and flexible lines. Fit equivalent arms in the other bays where needed and give each visiting hull a matching receiver. This replaces the separate floor piston. Check reach, hose routing and clearance through each door before approving the retrofit.",
+              "task": "Keep the Dredger's stop and move the arm instead. The carriage in S03 must travel 15.73 metres to bring the wrist into the same plane as the fuel port. Check the rail, moving feeds, door clearance and engagement before fitting the other bays. The arms will replace the separate floor piston.",
               "link": [
-                "/asset-diary/argosy/refuelling-bays/#argosy-bays-low-flight",
-                "See the original parked arms"
+                "/asset-diary/argosy/refuelling-bays/#argosy-bays-moving-base",
+                "See the chosen carriage layout"
               ]
             },
             {
