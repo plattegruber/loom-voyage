@@ -134,25 +134,23 @@
       }
     },
     {
-      "heading": "Two hands on the ice",
-      "paragraphs": ["Winter’s Tithe keeps a comet at her bow. Her researchers draw samples through a borehole. A Dredger has to give its catch away whole. That explains the curious short reach of the arms. They stop well before the middle of the rock.", "At the Argosy intake, the refinery reaches in from the sides and grips the exposed half. A band of bare ice separates the two sets of fingers. For a moment, both machines hold the same rock.", "The Skiff does much the same thing with a sealed letter. Ice makes a more awkward parcel. First the shoes slide out of their hollows. Then the elbows swing wide and the Dredger backs straight out. You can see daylight through the cradle."],
+      "heading": "Letting go of the ice",
+      "kind": "two-hands-on-the-ice",
+      "paragraphs": [
+        "The Dredger makes its last correction while it still holds the ice. Once the catch is lined up with the centre of Argosy’s intake, the tug and its load coast together.",
+        "Watch the silver shoes slide out of their hollows. The elbows swing wide, then the tug brakes. A gap opens between the cradle and the ice as the fragment drifts into the dark."
+      ],
       "image": {
         "src": "/media/dredger/07-release.webp",
-        "alt": "The empty cradle with the knuckles swung wide and both sliding shoes drawn back."
+        "alt": "Dredger 07 with its empty cradle open, both knuckles swung wide and the shoes drawn back."
       },
       "technical": {
-        "kind": "Fit test · Dredger 07 and Argosy",
-        "title": "Where the two hands meet",
-        "intro": "The intake lip is zero. The carriage presents the centre of the catch 14 m outside it. With a full ten-metre sphere there are still nine metres of clear distance between the nearest ice and the lip.",
-        "columns": ["Carriage", "Measurement"],
-        "rows": [
-          ["Clear throat", "16 × 16 m"],
-          ["Open width", "14.746 m"],
-          ["Room per side when centred", "0.627 m"],
-          ["Travel to the inner stop", "39 m"],
-          ["Final catch centre", "25 m inside"]
-        ],
-        "notes": ["The carriage stops 81 cm short of the middle of the ice. The Dredger’s shoes draw back before the knuckles open. At full release the tug’s hardware ends about 1.32 m on its own side of the middle. Together those setbacks leave a strip of bare ice just over two metres wide.", "In the shared fit study the two sets of jaws cleared each other at all five sampled poses. Only the carriage’s replaceable contact faces touched the test fragment. A new piece of ice needs its own check."]
+        "kind": "Flight · release",
+        "title": "Why the gap opens",
+        "intro": "At release, the ice and the Dredger share the same velocity. Opening the fingers lets them move independently.",
+        "notes": [
+          "The braking jets fire wide of the fragment. The tug slows while the ice carries on at the speed it had when the shoes let go."
+        ]
       }
     },
     {
@@ -179,11 +177,6 @@
     }
   ],
   "studies": [
-    {
-      "src": "/media/dredger/receiving-shoes.webp",
-      "alt": "Overhead view of bare ice between the tug fingers and the carriage shoes.",
-      "label": "Shared grip"
-    },
     {
       "src": "/media/dredger/post-02-seal.webp",
       "alt": "Two green bands on the extended filling head at the open fuel socket.",

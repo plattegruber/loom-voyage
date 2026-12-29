@@ -164,7 +164,7 @@
             {
               "name": "Fixed comet intake",
               "status": "Approved",
-              "task": "The intake projects 80 metres from the rear of the hull, opposite the laser array. Four diagonal buffers carry bolted wear plates with yellow gauges. Lifting pockets let crews remove individual rim plates. Steel supports bridge the gaps between the rings. Keep the stepped throat very dim. From the Dredger, the ice disappears into the mouth while the amber markers stay visible. The yellow edges and grips show repeated handling. The broad steel plates stay cleaner, with dark fields behind the numbers to cut glare. Keep the plain shoulders behind the collar.",
+              "task": "The intake projects 80 metres from the rear of the hull, opposite the laser array. Four diagonal buffers carry bolted wear plates with yellow gauges. Lifting pockets let crews remove individual rim plates. Steel supports bridge the gaps between the rings. The Dredger releases the ice outside the rim. Let it drift into darkness while the amber guides stay visible. This replaces the door and carriage design. Leave everything beyond the visible throat unmodelled. The yellow edges and grips show repeated handling. The broad steel plates stay cleaner, with dark fields behind the numbers to cut glare. Keep the plain shoulders behind the collar.",
               "link": [
                 "/asset-diary/argosy/comet-intake/#argosy-intake-flight",
                 "See the intake in flight"
@@ -175,15 +175,6 @@
                 "alt": "A small tug and a chunk of ice beside the vast ring of the Argosy’s intake, opposite the golden laser array.",
                 "caption": "Original intake maw mockup. The rim and recessed throat are the reference here. The upper platform and flush array belong to an earlier design."
               }
-            },
-            {
-              "name": "Intake doors and transfer carriage",
-              "status": "In progress",
-              "task": "Leave the path through the four buffers clear. The pilot study shows a ten-metre piece of ice travelling 39 metres into shadow. The doors, moving carriage and final lighting still need to work together during a handoff.",
-              "link": [
-                "/asset-diary/argosy/comet-intake/#argosy-intake-flight",
-                "See the pilot’s view of the approach"
-              ]
             },
             {
               "name": "Tank cradles and fuel lines",
@@ -401,56 +392,48 @@
     {
       "heading": "The ice comes aboard",
       "paragraphs": [
-        "Every few hours a Dredger brings a fragment to the dark end of the works. The carriage comes out to meet it. The tug keeps its grip while two shoes close on the other half of the ice.",
-        "Look for a stripe of untouched ice between the two machines. The tug’s fingers open away from it. Only when the boat has backed clear does the carriage take the fragment through the doors."
+        "Every few hours a Dredger lines up with the four buffers at the dark end of Argosy. The tug opens its fingers just short of the rim. The ice keeps going.",
+        "From the tug, watch the last pale edge of the fragment slip out of sight. The amber guides stay put. For a moment they’re the only way to tell where the mouth is."
       ],
       "image": {
-        "src": "/media/argosy/double-grip.webp",
-        "alt": "Dredger 07 and the extended carriage grip opposite shoulders of the same fragment outside the intake."
+        "src": "/media/asset-diary/argosy-intake/flight.webp",
+        "alt": "The Argosy’s open intake above three views from a Dredger as the ice fades into darkness."
       },
       "clip": {
-        "src": "/films/argosy-return.mp4",
-        "label": "Watch a Dredger bring in the ice"
+        "src": "/films/argosy-ice-study.mp4",
+        "label": "Watch the ice disappear · 6 seconds"
       },
       "technical": {
-        "kind": "Intake · shared fit",
-        "title": "Two hands on one catch",
-        "intro": "The carriage presents the centre of the ice 14 m beyond the lip. Even the largest ten-metre catch leaves nine metres between the ice and the doorway.",
+        "kind": "Intake · pilot view",
+        "title": "A clear path through the rim",
+        "intro": "The four steel buffers stay fixed. The Dredger sets the fragment’s course before opening its grip.",
         "columns": [
-          "At the intake",
+          "In the lighting study",
           "Distance"
         ],
         "rows": [
           [
-            "Clear throat",
-            "16 × 16 m"
+            "Intake projection",
+            "80 m"
           ],
           [
-            "Open carriage width",
-            "14.75 m"
+            "Test fragment diameter",
+            "10 m"
           ],
           [
-            "Gap with both grips engaged",
-            "1.58 m"
-          ],
-          [
-            "Gap after release",
-            "2.13 m"
-          ],
-          [
-            "Carriage travel",
+            "Travel shown",
             "39 m"
           ]
         ],
         "notes": [
-          "The gaps were measured along the approach axis with Dredger 07 and the same test fragment throughout the exchange. The contact faces have to suit the shoulders of each new catch."
+          "The study follows the ice until the light falls away. The fragment keeps moving after it disappears from view."
         ]
       }
     },
     {
       "heading": "The store below",
       "paragraphs": [
-        "A boat can leave the quay with a full tank while the last catch is still behind the intake doors. The plant separates usable material from each fragment and turns it into chemical propellants. The spheres beneath the works hold finished stock between deliveries.",
+        "A boat can leave the quay with a full tank while the last catch is still being processed. The plant separates usable material from each fragment and turns it into chemical propellants. The spheres beneath the works hold finished stock between deliveries.",
         "Ten large vessels hang in two rows of five. Each has one valve at the top for Argosy and a cluster of valves underneath for the receiving ship. The four small reserve tanks in earlier views have been dropped from the design."
       ],
       "image": {
