@@ -571,6 +571,13 @@
         "title": "Exposed fuel lines",
         "note": "A single clamp holds both braided lines against the upright. The cyan traces in the drawing show the route from the insulated tank to the engine fittings.",
         "alt": "Front schematic of DT-01 with two exposed fuel lines highlighted in cyan and a close view of their shared clamp."
+      },
+      {
+        "id": "blockout",
+        "revision": "G02 v01 01",
+        "title": "Straight truss",
+        "note": "Tall tanks sit behind broad service covers on either side of the straight frame. The X-braces meet above the engine swivel, leaving the bell free to tilt.",
+        "alt": "Three-quarter view of the DT-01 blockout showing the tall tanks, two sweeping fuel lines and the X-brace above the central bell."
       }
     ]
   }
