@@ -657,6 +657,13 @@
         "title": "Satin copper",
         "note": "The grain of the satin copper follows all three bands around the bend. Pale ceramic tiles line the outer edge, and small rub marks show where the crew work the cover releases.",
         "alt": "Three satin copper bands curve back under a row of ivory tiles. Silver clamps cross the bands beside dark recessed covers and white ring eight markings."
+      },
+      {
+        "id": "seated",
+        "revision": "G05 v01",
+        "title": "The magnet in its seat",
+        "note": "At deck height, stars show through the centre of the seated magnet. The three copper bands stay in view all the way around the bend, inside the curve of the support arms.",
+        "alt": "Three copper bands curve around a long opening above a yellow handrail. A pair of pale braced arms cups the sunlit end of the magnet."
       }
     ]
   },
@@ -701,6 +708,13 @@
         "title": "Ceramic-coated rails",
         "note": "Pale, replaceable covers bridge the ceramic-coated rails. A single amber mark picks out the top of the hub, while the lock pin shines where it slides through the steel eye.",
         "alt": "Three pale covers span the curved rails of an open truss beside the copper magnet. Dark braces lead down to a round steel hub with an amber mark near the top."
+      },
+      {
+        "id": "seated",
+        "revision": "G05 v01",
+        "title": "The closing stroke",
+        "note": "Once the lifting frame clears, the arms close around the ceramic jacket. Each pin slides through its steel eye only after the crank seats.",
+        "alt": "Pale cover plates bridge the curved rails above a round hub. Short struts meet the ceramic jacket of the copper magnet, with a second hub and arm to the right."
       }
     ]
   }

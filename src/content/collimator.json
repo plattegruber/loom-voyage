@@ -108,7 +108,7 @@
         "A Welder can finish a joint and leave the bay open to space for months. The lattice is the first delivery. It carries the superconducting magnets that will give the ring its grip on the charged gas from Io.",
         "The crews build each bay in stages. They can test the pipes, inspect the power connections and fit the last plate while the next crew is still welding bare steel. Only a closed ring can widen the catch. Only then do the permanent districts open."
       ],
-      "next": "We’ve approved the ceramic-coated rails on the support arms alongside the satin copper of the ring eight magnet. We still need to compare wear on neighbouring arms and magnets in motion before the final in-engine review.",
+      "next": "We approved the ring eight magnet and its supports together in Unreal. The installation study shows how the parts fit and move, with different wear across three bays. The hoist, receiver, truss and service connections remain provisional, as does the wider assembly. The drones follow a preset path and the ring stays unpowered.",
       "groups": [
         {
           "name": "Structure",
@@ -121,7 +121,7 @@
             {
               "name": "Lattice and receiver",
               "status": "In progress",
-              "task": "Each chord arrives separately. Permanent restraints take the load before the Drone Thrusters leave. Check the last approach and give every drone a clear route out."
+              "task": "Each chord arrives separately. Permanent restraints take the load before the Drone Thrusters leave. Check the last approach and give every drone a clear route out. Check the hoist and drone shoes against the full swing of the arms."
             }
           ]
         },
@@ -130,20 +130,20 @@
           "parts": [
             {
               "name": "Superconducting magnets",
-              "status": "In progress",
-              "task": "Keep the rounded ends, staggered joints and recessed cover B. Each of the four removable ceramic panels is 50 mm thick. Slotted ties join the stepped seats behind the pad rows. Keep the access studs within tool reach. The approved finish pairs sealed satin copper with pale ceramic tiles, exposed links and dark service covers. Keep wear local to the contact points. For the fit test, we opened the jaws, withdrew the screws and lifted the upper panel clear before sliding it along the magnet. The crew still need a way to hold the loose parts and reach the cooling connections.",
+              "status": "Approved",
+              "task": "The 46 m magnet seats between the open arms. Slotted ties join the stepped seats behind the pad rows. Four removable ceramic panels, each 50 mm thick, fit around the rounded ends. Keep the staggered joints, recessed cover B and tool access to the studs. Pale tiles, exposed links and dark service covers break up the sealed satin copper. Wear follows the contact points. To remove the upper panel, open the jaws, withdraw the screws and lift the panel clear before sliding it along the magnet.",
               "link": [
-                "/asset-diary/collimator/magnet/#collimator-magnet-satin",
-                "See the satin copper finish."
+                "/asset-diary/collimator/magnet/#collimator-magnet-seated",
+                "See the seated magnet."
               ]
             },
             {
               "name": "Coil supports",
-              "status": "In progress",
-              "task": "The approved finish pairs ceramic-coated rails with pale replaceable covers. Leave the crank eye in bare steel and put one amber index mark on the hub. Keep wear at contact points and check neighbouring arms for repeated marks. Each of the four through-pins slides in only after its crank seats. A gold collar shows when the pin is home. The pins withdraw before the arms swing open. Travel takes 1.5 seconds each way. The lower handholds and upper tether eyes stay on the fixed hubs. Route the service line clear of the arms and check the full stroke against the drone shoes.",
+              "status": "Approved",
+              "task": "The arms take 1.5 seconds to close and the same time to open. Each of the four through-pins slides in after its crank seats. A gold collar shows when the pin is home. All four pins withdraw before the arms open. The lower handholds and upper tether eyes stay on the fixed hubs. Pale replaceable covers span the ceramic-coated rails. The crank eye stays bare steel and a single amber mark picks out the top of the hub.",
               "link": [
-                "/asset-diary/collimator/coil-supports/#collimator-coil-supports-ceramic",
-                "See the ceramic-coated rails."
+                "/asset-diary/collimator/coil-supports/#collimator-coil-supports-seated",
+                "See the arms in place."
               ]
             }
           ]
@@ -154,7 +154,7 @@
             {
               "name": "Insulated lines",
               "status": "In progress",
-              "task": "Cooling lines run past the bearing faces to the magnets. Find a path that keeps the couplings clear of the carriage."
+              "task": "Cooling lines run past the bearing faces to the magnets. Find a path that keeps the couplings clear of the carriage. Route the lines clear of the moving arms and leave room for the crew to reach the cooling connections and secure loose parts during panel removal."
             },
             {
               "name": "Refrigeration plant",
