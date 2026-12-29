@@ -638,5 +638,21 @@
         "alt": "Unreal blockout of a long copper magnet with rounded ends and a slot through its centre. A tiny suited figure stands on the deck below."
       }
     ]
+  },
+  {
+    "id": "collimator-coil-supports",
+    "slug": "coil-supports",
+    "title": "Coil supports",
+    "entry": "collimator",
+    "subject": "Magnetic field",
+    "approvals": [
+      {
+        "id": "direction",
+        "revision": "G01 v01 A",
+        "title": "An open truss",
+        "note": "Follow the diagonal braces down the curve to the bearing. The fitter standing beside it gives the arm its scale. We chose this open frame for the first model, with removable panels over the outer edge. The copper jacket will have a separate review.",
+        "alt": "Concept of an ivory truss curving over a copper magnet. A suited fitter stands on the small platform between the round pivot and a pair of actuators."
+      }
+    ]
   }
 ]
