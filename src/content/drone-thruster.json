@@ -39,8 +39,8 @@
             {
               "name": "DT-01 Drone Thruster",
               "status": "In progress",
-              "task": "One editable Blender file holds the whole drone. The approved frame pairs tall tanks with broad service covers. Two exposed fuel lines share a clamp on the upright. The moving catches, hose connections and finish remain under review.",
-              "link": ["/asset-diary/drone-thruster/dt-01/#dt-01-blockout", "See the straight truss"]
+              "task": "One editable Blender file holds the whole drone. The straight truss, sliding catches, shared hose clamp and engine swivel are approved. The next pass adds fasteners, braided lines and folds in the tank insulation. The finish remains open.",
+              "link": ["/asset-diary/drone-thruster/dt-01/#dt-01-construction", "See the assembled thruster"]
             }
           ]
         }

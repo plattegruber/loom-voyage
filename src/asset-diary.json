@@ -578,6 +578,13 @@
         "title": "Straight truss",
         "note": "Tall tanks sit behind broad service covers on either side of the straight frame. The X-braces meet above the engine swivel, leaving the bell free to tilt.",
         "alt": "Three-quarter view of the DT-01 blockout showing the tall tanks, two sweeping fuel lines and the X-brace above the central bell."
+      },
+      {
+        "id": "construction",
+        "revision": "G03 v01",
+        "title": "Catches, clamp and swivel",
+        "note": "Four sliding catches sit around the raised contact ring. Below the X-brace, a split clamp guides both fuel lines to the fixed side of the engine swivel.",
+        "alt": "DT-01 with four catches around the top ring, recessed braces, two fuel lines held together at the left upright and a banded engine bell."
       }
     ]
   }
