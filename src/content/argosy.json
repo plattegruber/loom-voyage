@@ -175,7 +175,7 @@
             {
               "name": "Tank cradles and fuel lines",
               "status": "In progress",
-              "task": "The ten main spheres need to leave their seats. Show the feed closing and retracting, the swarm taking the load and the catches opening. Check the path past the four smaller reserves. Keep the worker quay supplied throughout the exchange.",
+              "task": "Keep ten main tanks in two rows and remove the four small reserves. Test one tank releasing and locking back into its cradle. One valve on top connects to Argosy. Keep the lower valves for other ships. The Drone Thruster handoff and delivery sequence remain open.",
               "link": [
                 "/asset-diary/argosy/fuel-tank/",
                 "Fuel tank design"
@@ -438,7 +438,7 @@
       "heading": "The store below",
       "paragraphs": [
         "A boat can leave the quay with a full tank while the last catch is still behind the intake doors. The plant separates usable material from each fragment and turns it into chemical propellants. The spheres beneath the works hold finished stock between deliveries.",
-        "Ten large vessels hang in two rows. Look underneath to see four smaller reserves tucked between them. The reserves stay with the works. Any one of the ten main spheres can leave."
+        "Ten large vessels hang in two rows of five. Each has one valve at the top for Argosy and a cluster of valves underneath for the receiving ship. The four small reserve tanks in earlier views have been dropped from the design."
       ],
       "image": {
         "src": "/media/argosy/tank-district.webp",
