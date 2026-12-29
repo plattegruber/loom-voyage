@@ -585,6 +585,13 @@
         "title": "Catches, clamp and swivel",
         "note": "Four sliding catches sit around the raised contact ring. Below the X-brace, a split clamp guides both fuel lines to the fixed side of the engine swivel.",
         "alt": "DT-01 with four catches around the top ring, recessed braces, two fuel lines held together at the left upright and a banded engine bell."
+      },
+      {
+        "id": "detail",
+        "revision": "G03 v02",
+        "title": "Braided feeds and insulated tanks",
+        "note": "Rubber inserts seat each braided line inside the shared clamp. Folds gather where the straps press into the tank insulation.",
+        "alt": "Two woven fuel lines curve from separate fittings on a strapped tank, through the split clamp and into the manifold below the bolted X-brace."
       }
     ]
   }
