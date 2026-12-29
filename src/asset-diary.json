@@ -694,6 +694,13 @@
         "title": "A lock for the arm",
         "note": "Once the crank seats, a captive pin slides through the fork and the eye between its cheeks. The gold collar comes into view when the pin is home.",
         "alt": "Unreal close-up of a steel pin passing through an ivory crank eye between the two grey cheeks of a fork. A gold collar projects from the near side beside the round hub."
+      },
+      {
+        "id": "ceramic",
+        "revision": "G04 v01 A",
+        "title": "Ceramic-coated rails",
+        "note": "Pale, replaceable covers bridge the ceramic-coated rails. A single amber mark picks out the top of the hub, while the lock pin shines where it slides through the steel eye.",
+        "alt": "Three pale covers span the curved rails of an open truss beside the copper magnet. Dark braces lead down to a round steel hub with an amber mark near the top."
       }
     ]
   }
