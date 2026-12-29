@@ -108,7 +108,7 @@
         "A Welder can finish a joint and leave the bay open to space for months. The lattice is the first delivery. It carries the superconducting magnets that will give the ring its grip on the charged gas from Io.",
         "The crews build each bay in stages. They can test the pipes, inspect the power connections and fit the last plate while the next crew is still welding bare steel. Only a closed ring can widen the catch. Only then do the permanent districts open."
       ],
-      "next": "The first concept pairs a stepped copper jacket with open saddles. Each stage of the model gets a separate review. Next we’ll test the size and silhouette of one magnet and the room the drones need to withdraw.",
+      "next": "We chose the round ends and proportions of the first magnet. Next we’ll build up its copper jacket panel by panel. The tools, lifting rig and every other component still have their own reviews ahead.",
       "groups": [
         {
           "name": "Structure",
@@ -131,10 +131,10 @@
             {
               "name": "Superconducting magnets",
               "status": "In progress",
-              "task": "The stepped copper jacket leaves an open slot through the middle. Check that the slot stays visible along a row of magnets and that the cooling lines can reach the underside.",
+              "task": "Keep the round bends and the long slot visible down the row. Work out where the jacket panels meet and how the crew can reach the cooling connections underneath.",
               "link": [
-                "/asset-diary/collimator/magnet/#collimator-magnet-direction",
-                "See the approved concept."
+                "/asset-diary/collimator/magnet/#collimator-magnet-blockout",
+                "See the approved magnet shape."
               ]
             },
             {

@@ -629,6 +629,13 @@
         "title": "An open saddle",
         "note": "The stepped copper jacket follows the long bend at each end of the coil. Open saddles leave the way in from above so the crew can lower the magnet between the supports.",
         "alt": "Concept of a copper coil suspended above two open ivory supports, with a suited worker on the walkway below and a row of fitted magnets receding over Jupiter."
+      },
+      {
+        "id": "blockout",
+        "revision": "G02 v01 01",
+        "title": "Rounded ends",
+        "note": "Three copper bands turn together at each end of the magnet. The opening through the centre follows the same curve. We chose these proportions for the magnet alone. The flat faces are placeholders for the jacket panels and their joints.",
+        "alt": "Unreal blockout of a long copper magnet with rounded ends and a slot through its centre. A tiny suited figure stands on the deck below."
       }
     ]
   }
