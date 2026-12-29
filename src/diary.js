@@ -19,6 +19,11 @@ export const universal = [
 ];
 
 const rules = {
+  collimator: [
+    ['Frame the magnet', 'Leave daylight between the lattice and the coil at the open end. Keep the outline of the winding clear of pipework and handrails when viewed along the ring.'],
+    ['Carry the services through', 'Follow a cold line or a power rail across the joint between bays. Give it a visible connection, a support on each side and room for the crew to reach the fitting.'],
+    ['Light the work face first', 'Keep the occupied camp and its access route legible against the dark rim. The windows of a permanent district stay dark until its ring closes.']
+  ],
   'drone-thruster': [
     ['Show who holds the load', 'Keep the contact face visible as it meets a case or a tank. Leave enough light behind the joint to see the gap close and open again.'],
     ['Distinguish approach from lift', 'Keep the main nozzle dark on approach. Once the shoe locks, the small jets stay dark through the lift and the handoff.']

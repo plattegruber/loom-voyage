@@ -99,6 +99,123 @@
         "src": "/media/collimator/lantern.webp",
         "alt": "A Lantern-class vessel leaving the throat with its own captive sun."
       }
+    },
+    {
+      "kind": "design-notes",
+      "heading": "What goes into the eighth ring",
+      "edition": "Ring eight",
+      "paragraphs": [
+        "A Welder can finish a joint and leave the bay open to space for months. The lattice is the first delivery. It carries the superconducting magnets that will give the ring its grip on the charged gas from Io.",
+        "The crews build each bay in stages. They can test the pipes, inspect the power connections and fit the last plate while the next crew is still welding bare steel. Only a closed ring can widen the catch. Only then do the permanent districts open."
+      ],
+      "next": "The next study follows one magnet from the open end into its supports. We’ll check how the drones withdraw, how the cooling lines connect and whether a repair crew can reach the joint after the plating goes on.",
+      "groups": [
+        {
+          "name": "Structure",
+          "parts": [
+            {
+              "name": "Pilot cable and carriage",
+              "status": "In progress",
+              "task": "A cable marks the future curve past the last strut. The assembly carriage moves on with the builders. Check how it takes hold of the new rail before it lets go of the old one."
+            },
+            {
+              "name": "Lattice and receiver",
+              "status": "In progress",
+              "task": "Each chord arrives separately. Permanent restraints take the load before the Drone Thrusters leave. Check the last approach and give every drone a clear route out."
+            }
+          ]
+        },
+        {
+          "name": "Magnetic field",
+          "parts": [
+            {
+              "name": "Superconducting magnets",
+              "status": "In progress",
+              "task": "The magnet is the main feature of an open bay. Compare arrangements that let us see the windings through the steelwork and follow the curve into the next bay."
+            },
+            {
+              "name": "Coil supports",
+              "status": "In progress",
+              "task": "The supports tie each magnet into the lattice. Check how crews bring the coil into its seat and where they can withdraw a fastening tool."
+            }
+          ]
+        },
+        {
+          "name": "Cryogenics",
+          "parts": [
+            {
+              "name": "Insulated lines",
+              "status": "In progress",
+              "task": "Cooling lines run past the bearing faces to the magnets. Find a path that keeps the couplings clear of the carriage."
+            },
+            {
+              "name": "Refrigeration plant",
+              "status": "In progress",
+              "task": "The cooling equipment serves the magnets along the rim. Check which parts stay in place and which the crew can exchange from the service deck."
+            }
+          ]
+        },
+        {
+          "name": "Power",
+          "parts": [
+            {
+              "name": "Busbars and switches",
+              "status": "In progress",
+              "task": "The electrical feed continues from bay to bay. Check the joints at the break between two sections and leave room to isolate one for service."
+            },
+            {
+              "name": "Circuit tests",
+              "status": "In progress",
+              "task": "Crews test the local connections as they work. Decide how an observer can tell a bay under test from a ring that has joined the catch."
+            }
+          ]
+        },
+        {
+          "name": "Heat rejection",
+          "parts": [
+            {
+              "name": "Radiator panels",
+              "status": "In progress",
+              "task": "The radiators shed waste heat into space. Compare their reach against the approach lanes and the shadow of the next bay."
+            }
+          ]
+        },
+        {
+          "name": "Protection",
+          "parts": [
+            {
+              "name": "Outer plates",
+              "status": "In progress",
+              "task": "Plating crews follow the welders and equipment crews. Check which joints need to stay exposed until inspection and which plates can close first."
+            },
+            {
+              "name": "Inspection hatches",
+              "status": "In progress",
+              "task": "Hatches give crews a way back to a buried coupling or switch. Test the opening against the handrails and the space a tool needs."
+            }
+          ]
+        },
+        {
+          "name": "Life on the rim",
+          "parts": [
+            {
+              "name": "Travelling camp",
+              "status": "In progress",
+              "task": "The builders move their quarters along the lattice. Check how the camp clears the next delivery and keeps a route open to the work face."
+            },
+            {
+              "name": "Service docks and passages",
+              "status": "In progress",
+              "task": "Crews need a continuous route from the dock to the machinery. Trace the walk to a coil support and a power switch in a plated bay."
+            },
+            {
+              "name": "Permanent districts",
+              "status": "In progress",
+              "task": "The permanent homes wait on the inside of the ring. Check the view from Old Town with the work lights on and the windows still dark."
+            }
+          ]
+        }
+      ]
     }
   ],
   "plans": [
