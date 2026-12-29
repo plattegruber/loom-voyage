@@ -652,6 +652,13 @@
         "title": "An open truss",
         "note": "Follow the diagonal braces down the curve to the bearing. The fitter standing beside it gives the arm its scale. We chose this open frame for the first model, with removable panels over the outer edge. The copper jacket will have a separate review.",
         "alt": "Concept of an ivory truss curving over a copper magnet. A suited fitter stands on the small platform between the round pivot and a pair of actuators."
+      },
+      {
+        "id": "blockout",
+        "revision": "G02 v01 01",
+        "title": "Eight braces around the bend",
+        "note": "Eight diagonal braces follow the curve from the tip of the arm to the bearing. Three covers span the full width of the arm, leaving gaps where the crew can see into the truss. We chose this layout for detailed modelling.",
+        "alt": "Unreal blockout of a white truss arching around the copper coil. Three panels bridge its curved rails above a grey pivot with yellow pins."
       }
     ]
   }

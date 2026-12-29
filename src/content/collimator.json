@@ -108,7 +108,7 @@
         "A Welder can finish a joint and leave the bay open to space for months. The lattice is the first delivery. It carries the superconducting magnets that will give the ring its grip on the charged gas from Io.",
         "The crews build each bay in stages. They can test the pipes, inspect the power connections and fit the last plate while the next crew is still welding bare steel. Only a closed ring can widen the catch. Only then do the permanent districts open."
       ],
-      "next": "We chose an open truss for the arm that holds the magnet in its saddle. Next we’ll model the arm and check how far it swings. The magnet’s rounded ends are settled. Its copper jacket still needs a separate review.",
+      "next": "We chose the arm with eight diagonal braces and three covers across the top. Next we’ll model the joints, the bearing and the fittings that let a crew remove each cover. The magnet’s copper jacket still needs a separate review.",
       "groups": [
         {
           "name": "Structure",
@@ -140,10 +140,10 @@
             {
               "name": "Coil supports",
               "status": "In progress",
-              "task": "Keep the outer curve of the arm. Use the current span of 2.49 m radially and 5.72 m axially to lay out the open truss. Leave the braces visible between removable protective panels. Try a 25 mm skin to see how the edges read. Check the full stroke against the drone shoes and trace a fitter’s route to the bearing and actuators.",
+              "task": "Keep the eight diagonals and three full-width covers within the current span of 2.49 m radially and 5.72 m axially. Show how each brace meets the curved rails. Try a 25 mm skin to see how the edges read. Check the full stroke against the drone shoes and trace a fitter’s route to the bearing and actuators.",
               "link": [
-                "/asset-diary/collimator/coil-supports/#collimator-coil-supports-direction",
-                "See the approved truss concept."
+                "/asset-diary/collimator/coil-supports/#collimator-coil-supports-blockout",
+                "See the approved arm layout."
               ]
             }
           ]
