@@ -108,7 +108,7 @@
         "A Welder can finish a joint and leave the bay open to space for months. The lattice is the first delivery. It carries the superconducting magnets that will give the ring its grip on the charged gas from Io.",
         "The crews build each bay in stages. They can test the pipes, inspect the power connections and fit the last plate while the next crew is still welding bare steel. Only a closed ring can widen the catch. Only then do the permanent districts open."
       ],
-      "next": "We’ve approved the arm lock, its timing and the fittings a crew member uses to reach it. The magnet still needs its own construction review. We need to show how the saddle pads transfer their load to the frame beneath the jacket while leaving the outer panels removable. Paint and in-game operation remain open.",
+      "next": "We’ve approved the magnet’s segmented jacket, rounded shoulders, split clamps and service cover B. Next we need to show how the backing behind the ceramic carries the load from the saddle pads to the frame while the panels stay removable. Paint and in-game operation remain open.",
       "groups": [
         {
           "name": "Structure",
@@ -131,10 +131,10 @@
             {
               "name": "Superconducting magnets",
               "status": "In progress",
-              "task": "Keep the round bends and the long slot visible down the row. Work out where the jacket panels meet and how the crew can reach the cooling connections underneath.",
+              "task": "Keep the round bends and the long slot visible down the row. Stagger the panel joints and leave the raised bar off the service cover. Work out how the crew will release the cover and reach the cooling connections underneath.",
               "link": [
-                "/asset-diary/collimator/magnet/#collimator-magnet-blockout",
-                "See the approved magnet shape."
+                "/asset-diary/collimator/magnet/#collimator-magnet-jacket",
+                "See the approved jacket and cover."
               ]
             },
             {

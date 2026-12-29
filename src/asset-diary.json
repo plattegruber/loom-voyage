@@ -636,6 +636,13 @@
         "title": "Rounded ends",
         "note": "Three copper bands turn together at each end of the magnet. The opening through the centre follows the same curve. We chose these proportions for the magnet alone. The flat faces are placeholders for the jacket panels and their joints.",
         "alt": "Unreal blockout of a long copper magnet with rounded ends and a slot through its centre. A tiny suited figure stands on the deck below."
+      },
+      {
+        "id": "jacket",
+        "revision": "G03 v01 B",
+        "title": "A recessed service cover",
+        "note": "Staggered joints follow the rounded shoulders of the ceramic jacket. We removed the raised bar from the service cover because it looked like an oversized handhold.",
+        "alt": "A figure for scale stands beside a dark rectangular cover set into a copper-coloured jacket panel. A small sliding tab sits at the left of the cover and a split clamp wraps around the magnet on the right."
       }
     ]
   },
