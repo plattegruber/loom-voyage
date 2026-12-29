@@ -9,8 +9,11 @@ const feature = {
   summary:'A Dredger sights home. Three Inspectors cross a hot seam. At Post 02, five kilometres of silver unfold in the distance.'
 };
 const tanker = entries.find(e=>e.id==='bunker');
-const films=[{...tanker,title:'The Second Queue',role:'Bunker 0028',size:'1 min 56 s',cover:tanker.cover},
-  feature,...entries.filter(e=>e.film && e!==tanker)];
+const works = entries.find(e=>e.id==='argosy');
+const films=[
+  {...works,title:'Landfall',role:'Argosy',size:'1 min 12 s'},
+  {...tanker,title:'The Second Queue',role:'Archive · Bunker 0028',size:'1 min 56 s',cover:tanker.cover},
+  {...feature,role:'Archive · Argosy'},...entries.filter(e=>e.film && e!==tanker && e!==works)];
 ---
 <Layout title="Films">
   <div class="wrap library"><div class="kicker mono">The Jovian fleet</div>

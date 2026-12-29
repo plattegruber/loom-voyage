@@ -4,61 +4,194 @@
   "aliases": [],
   "category": "Work vessels",
   "role": "Fuel works",
-  "size": "859 m",
-  "summary": "Argosy sends its own fleet of Dredgers out on beams of light. The boats bring home the ice that keeps Loom moving.",
+  "size": "1.34 km",
+  "summary": "Argosy sends its own fleet of Dredgers out on beams of light. They bring home the ice that keeps Loom moving.",
   "cover": {
-    "src": "/media/argosy/bow-over-jupiter.webp",
-    "alt": "The gold laser array arches over the refinery and its two banks of storage tanks against the clouds of Jupiter."
+    "src": "/media/argosy/66/landfall.webp",
+    "alt": "The round intake, white refinery and two banks of spherical tanks seen against the cloud belts of Jupiter."
   },
   "facts": [
     {
-      "key": "Hull length",
-      "value": "859 m"
-    },
-    {
-      "key": "Fleet",
-      "value": "Dredgers"
+      "key": "Overall length",
+      "value": "About 1.34 km"
     },
     {
       "key": "Projectors",
       "value": "287"
     },
     {
+      "key": "Array travel",
+      "value": "80 m"
+    },
+    {
       "key": "Storage",
-      "value": "14 spheres"
+      "value": "10 spheres"
     },
     {
-      "key": "Local posts",
-      "value": "4"
+      "key": "Hangars",
+      "value": "6"
     },
     {
-      "key": "Tank exchange",
-      "value": "Drone Thrusters"
+      "key": "Home fleet",
+      "value": "Dredgers"
     }
   ],
   "sections": [
     {
-      "heading": "Beam watch",
-      "paragraphs": [
-        "Watch the dark gaps between the gold faces. A whole stretch of the laser array tilts away, then catches the light again. Far out beyond the local traffic, another Dredger is presenting five kilometres of silver sail to the refinery.",
-        "Tens of thousands of Argosy’s boats can be away at once. Only some of them need the beam at any given time. The others are coasting, matching a fragment’s drift or bringing their catch home."
-      ],
       "kind": "film",
-      "poster": "/media/argosy/beam-shift.webp"
+      "heading": "Landfall",
+      "poster": "/media/argosy/66/approach.webp",
+      "paragraphs": [
+        "From the Dredger, home is a black circle edged in white. After years away, the crew of 07 have one last job. Put ten metres of ice through the middle of that circle.",
+        "Watch the gap between the ice and the red bow. The tug fires forward to slow down. The ice keeps the last three metres per second they shared."
+      ]
+    },
+    {
+      "heading": "The ice comes aboard",
+      "paragraphs": [
+        "The last chance to steer the fragment comes while the fingers are still closed. Once they open, the four buffers around the mouth give the crew a bearing and very little else. A clean delivery touches none of them.",
+        "It takes just over sixteen seconds for the centre of the fragment to cross the lip. The tug brakes for twelve of them. By the time the ice is inside, the crew are already easing the boat sideways."
+      ],
+      "image": {
+        "src": "/media/argosy/66/throat.webp",
+        "alt": "A pale fragment has separated from the Dredger and is crossing the rim of the dark intake."
+      },
+      "technical": {
+        "kind": "Flight · Dredger 07",
+        "title": "The last sixteen seconds",
+        "intro": "Distances are measured down the axis of the intake from the centre of the fragment.",
+        "columns": [
+          "At release",
+          "Distance or speed"
+        ],
+        "rows": [
+          [
+            "Distance to the lip",
+            "48.33 m"
+          ],
+          [
+            "Closing speed",
+            "3 m/s"
+          ],
+          [
+            "Tug braking distance",
+            "18 m"
+          ]
+        ],
+        "notes": [
+          "The intake lip lies 936.67 m from the ship’s reference point. The release is at 985 m. The tug keeps moving for 18 m after it lets go."
+        ]
+      }
+    },
+    {
+      "heading": "A place in line",
+      "paragraphs": [
+        "The ice has arrived. The boat still has most of a kilometre to go before it can refuel. Even an empty-handed Dredger needs a berth, a tankful of propellant and a clear lane back out.",
+        "There are three low hangars on each side of Argosy. A pilot asks for fuel before committing to an approach. The watch checks the ship’s berth register. If all six lanes are taken, the next caller waits outside the approach lanes. The watch calls the queue forward as each departing ship clears its lane.",
+        "Look for the wash of light on the pipework. Amber warns of movement. A cool white opening admits the visitor. Green lasts only as long as fuel is flowing."
+      ],
+      "image": {
+        "src": "/media/argosy/66/quay.webp",
+        "alt": "White light picks out the overhead fittings and the sill of an open low hangar."
+      },
+      "clip": {
+        "src": "/films/argosy-s01.mp4",
+        "label": "Watch the quay open for traffic"
+      }
+    },
+    {
+      "heading": "The store below",
+      "paragraphs": [
+        "Count the spheres from one side and you get five. The other five hide behind them. Each wears its berth number low on the shell, where a crew coming up from below can read it.",
+        "A Skiff takes on fuel here. The plan for primary ships is to send the entire sphere. One team of Drone Thrusters will carry a full tank out while a second brings the empty one back. Even the empty tank needs a reservation. Its slot under Argosy must stay clear until it comes home."
+      ],
+      "image": {
+        "src": "/media/argosy/66/reserve.webp",
+        "alt": "Numbered spherical tanks hang beneath the service deck in two parallel rows."
+      }
+    },
+    {
+      "heading": "An eye in every hexagon",
+      "paragraphs": [
+        "A Dredger can be years from home and still keep a shift busy here. At the appointed time its crew presents five kilometres of sail. Aboard Argosy, a patch of gold goes dark.",
+        "One projector at a time breaks its old bearing, turns and takes up the new one. Follow the dark patch across the bank. By the time the last aperture dims, the first ones are sending light again."
+      ],
+      "image": {
+        "src": "/media/argosy/66/gold.webp",
+        "alt": "Rows of hexagonal gold faces surround individual blue projector apertures."
+      },
+      "clip": {
+        "src": "/films/argosy-beam.mp4",
+        "label": "Watch the beam handover"
+      },
+      "technical": {
+        "kind": "Optics · motion study",
+        "title": "How close can two faces pass?",
+        "intro": "The model groups 287 heads into twelve tracking sectors. The centres of adjacent heads are 22.42 m apart. The corners move sideways as each face turns about two axes.",
+        "notes": [
+          "Across 744 neighbouring pairs, the smallest measured gap between projected plate edges was just over 36 cm. The check used all 336 frames of the study. The new film follows the projectors in real time."
+        ]
+      }
+    },
+    {
+      "heading": "Behind the laser array",
+      "paragraphs": [
+        "The small corrections happen out on the gold faces. For a sweep across the sky, the whole array has to come round. Its weight hangs from a single gimbal at the end of a long, open truss.",
+        "Watch Jupiter through the rings. Two sliding sections carry the dome eighty metres along the spine while the refinery stays on its heading."
+      ],
+      "image": {
+        "src": "/media/argosy/66/bearing.webp",
+        "alt": "The gimbal and telescoping truss silhouetted against Jupiter, seen from behind the array."
+      },
+      "technical": {
+        "kind": "Structure · motion study",
+        "title": "Two joints share the travel",
+        "intro": "Each joint slides 40 metres. The two move together, taking 80 seconds to extend the array fully.",
+        "columns": [
+          "Part",
+          "Range in the model"
+        ],
+        "rows": [
+          [
+            "Telescoping truss",
+            "80 m"
+          ],
+          [
+            "Gimbal yaw",
+            "±15°"
+          ],
+          [
+            "Gimbal pitch",
+            "±15°"
+          ]
+        ],
+        "notes": [
+          "The 80 m figure measures the two sliding sections together. The outer edge of the dome also moves when the gimbal tilts. The parked ship measures about 1,344 m overall, from the lip of the intake to the far side of the array."
+        ]
+      }
+    },
+    {
+      "heading": "The outgoing watch",
+      "paragraphs": [
+        "From the refinery the Dredger soon dwindles to a point. In the telescope the crew can still make out its exhaust. Soon the brightest thing in the field will be the sail."
+      ],
+      "image": {
+        "src": "/media/argosy/66/loom.webp",
+        "alt": "Argosy seen in company with Physalia and the immense rings of the Ashgrove Collimator."
+      }
     },
     {
       "kind": "design-notes",
-      "heading": "Argosy’s laser array",
-      "edition": "A03",
+      "heading": "The working refinery",
+      "edition": "66",
       "paragraphs": [
-        "Argosy’s 287 laser projectors sit on a broad, shallow dome. A single open truss spans the gap between the dome and the ship.",
-        "The truss slowly extends and retracts along the centreline. A gimbal at its outer end tips the whole dome to aim the array. Each projector still turns on its own bearing to follow a sail."
+        "The ship now carries six low hangars, a clear intake for drifting ice and ten storage spheres. The old dedicated tanker, Bunker, survives in the film archive."
       ],
       "image": {
-        "src": "/media/argosy/bow-a03.webp",
-        "alt": "A03 concept with five tanks visible beneath the refinery and an open truss spanning the dark gap to a broad, shallow gold dome."
+        "src": "/media/argosy/66/profile.webp",
+        "alt": "Side elevation showing the projecting array, the long body of the refinery and the five near-side tanks."
       },
-      "next": "The six low hangars are back in service. Their parked robot arms will replace the temporary refuelling piston. The hanging tanks stay aboard until Drone Thrusters can ferry them to the primary ships. The earlier films preserve the Bunker service.",
+      "next": "In S03 the arm will travel to the Dredger’s fuel port while the tug keeps its usual stop. The ten storage spheres stay on their mounts until the Drone Thruster teams can exchange a full tank for an empty one.",
       "groups": [
         {
           "name": "Moving the laser array",
@@ -141,7 +274,10 @@
               "name": "Fuel processing plant",
               "status": "Approved",
               "task": "Both exchanger banks passed the flight check with the tanks and moving hangar doors. Starboard has two long barrels and a recessed return. On port, the shorter upper barrel leaves room for two pipes to sweep under the forward nameplate. Both banks feed the same motor. Patchy grime marks the ivory covers around the lifting handles. The teal stripes and lettering are chipped. To see all nine port control stations below the four switchgear banks, keep the hangar doors shut.",
-              "link": ["/asset-diary/argosy/refinery-spine/#argosy-spine-exchanger-flight", "See the exchangers in flight"]
+              "link": [
+                "/asset-diary/argosy/refinery-spine/#argosy-spine-exchanger-flight",
+                "See the exchangers in flight"
+              ]
             },
             {
               "name": "Refinery spine and shell",
@@ -152,13 +288,13 @@
                 "See the finished spine in flight"
               ]
             },
-              {
-                "name": "Crew access handrails",
-                "status": "Approved",
-                "task": "Four braced crossings run 37 metres from the galleries to the truss feet. Pinned mounts, inboard fasteners and paired orange tether loops repeat on each route. Check gloved reach and the tether handoff in a future astronaut study, along with the rail cart for carrying tools.",
-                "link": [
-                  "/asset-diary/argosy/crew-handrails/#argosy-handrails-rail-flight",
-                  "See the handrails in flight"
+            {
+              "name": "Crew access handrails",
+              "status": "Approved",
+              "task": "Four braced crossings run 37 metres from the galleries to the truss feet. Pinned mounts, inboard fasteners and paired orange tether loops repeat on each route. Check gloved reach and the tether handoff in a future astronaut study, along with the rail cart for carrying tools.",
+              "link": [
+                "/asset-diary/argosy/crew-handrails/#argosy-handrails-rail-flight",
+                "See the handrails in flight"
               ]
             },
             {
@@ -307,249 +443,70 @@
           ]
         }
       ]
-    },
-    {
-      "heading": "Four posts and a door",
-      "paragraphs": [
-        "Watch the Welder drift past the tanks. The Skiff at the nearest post has to clear the line before another ship can come alongside. This earlier film also shows the separate door once reserved for Bunker."
-      ],
-      "image": {
-        "src": "/media/bunker/queue.webp",
-        "alt": "A Welder waits above the storage tanks while small ships take on fuel along Argosy’s quay."
-      },
-      "clip": {
-        "src": "/films/second-queue.mp4",
-        "label": "Archive · The Second Queue · 1 min 56 s"
-      }
-    },
-    {
-      "heading": "Between arrivals",
-      "paragraphs": [
-        "It’s possible to spend a whole watch on the laser array without seeing a boat. At this distance a change of course out in the dark looks like a small turn of the projector in front of you. The light from that turn may still be on its way when the watch changes."
-      ],
-      "image": {
-        "src": "/media/argosy/signal-watch.webp",
-        "alt": "A single projector turns in its gold mounting, with the bright ring of the aperture in close view."
-      },
-      "clip": {
-        "src": "/films/between-arrivals-coast.mp4",
-        "label": "Watch Between Arrivals · 1 min"
-      }
-    },
-    {
-      "heading": "Across the bank",
-      "paragraphs": [
-        "From the end of the row you can tell which bearings have moved by the light on their edges. A stripe of sunlight slips off the gold. For a second you can see right through to the supporting ribs."
-      ],
-      "image": {
-        "src": "/media/argosy/signal-turn.webp",
-        "alt": "Seen along the array, rows of gold projectors turn from shadow into sunlight."
-      }
-    },
-    {
-      "heading": "An eye in every hexagon",
-      "paragraphs": [
-        "The blue circle at the centre of each gold hexagon is the mouth of a laser projector. Follow one as the surrounding faces tilt. The aperture turns with the gold plate, on a bearing of its own.",
-        "The long sweep across the array comes from a succession of small movements. One group picks up a departing boat while its neighbours finish with another. Viewed from the quay, the whole dome seems to ripple."
-      ],
-      "image": {
-        "src": "/media/argosy/projectors.webp",
-        "alt": "Sunlight glints off the gold faces as the rows turn, exposing the bearings behind the blue apertures."
-      },
-      "technical": {
-        "kind": "Optics · motion study",
-        "title": "How close can two faces pass?",
-        "intro": "The model groups 287 heads into twelve tracking sectors. The centres of adjacent heads are 22.42 m apart. The corners move sideways as each face turns about two axes.",
-        "notes": [
-          "Across 744 neighbouring pairs, the smallest measured gap between projected plate edges was just over 36 cm. The check used all 336 frames of the study. The film compresses the changes of target so the motion is easy to follow."
-        ]
-      }
-    },
-    {
-      "kind": "behind-the-bow",
-      "heading": "Behind the laser array",
-      "paragraphs": [
-        "Follow the truss out from the refinery. The first pair of roller guides stays with the hull. The second pair rides on the middle section, carrying the innermost rails and the gimbal farther out.",
-        "The broad ivory band at the end of the truss houses two rings. One turns the dome from side to side and the other tips it up and down. Each projector can still follow a different sail."
-      ],
-      "image": {
-        "src": "/media/asset-diary/argosy-bow/secondary.webp",
-        "alt": "Three sections of open truss connect the refinery to the gimbal behind the laser array."
-      },
-      "technical": {
-        "kind": "Structure · motion study",
-        "title": "Two joints share the travel",
-        "intro": "Each joint slides 40 metres. The two move together, taking 80 seconds to extend the array fully.",
-        "columns": [
-          "Part",
-          "Range in the model"
-        ],
-        "rows": [
-          [
-            "Telescoping truss",
-            "80 m"
-          ],
-          [
-            "Gimbal yaw",
-            "±15°"
-          ],
-          [
-            "Gimbal pitch",
-            "±15°"
-          ]
-        ],
-        "notes": [
-          "The motion study uses simplified projector heads. The drives and cooling connections still need a clearance check against the surrounding frame."
-        ]
-      }
-    },
-    {
-      "heading": "The ice comes aboard",
-      "paragraphs": [
-        "Every few hours a Dredger lines up with the four buffers at the dark end of Argosy. The tug opens its fingers just short of the rim. The ice keeps going.",
-        "From the tug, watch the last pale edge of the fragment slip out of sight. The amber guides stay put. For a moment they’re the only way to tell where the mouth is."
-      ],
-      "image": {
-        "src": "/media/asset-diary/argosy-intake/flight.webp",
-        "alt": "The Argosy’s open intake above three views from a Dredger as the ice fades into darkness."
-      },
-      "clip": {
-        "src": "/films/argosy-ice-study.mp4",
-        "label": "Watch the ice disappear · 6 seconds"
-      },
-      "technical": {
-        "kind": "Intake · pilot view",
-        "title": "A clear path through the rim",
-        "intro": "The four steel buffers stay fixed. The Dredger sets the fragment’s course before opening its grip.",
-        "columns": [
-          "In the lighting study",
-          "Distance"
-        ],
-        "rows": [
-          [
-            "Intake projection",
-            "80 m"
-          ],
-          [
-            "Test fragment diameter",
-            "10 m"
-          ],
-          [
-            "Travel shown",
-            "39 m"
-          ]
-        ],
-        "notes": [
-          "The study follows the ice until the light falls away. The fragment keeps moving after it disappears from view."
-        ]
-      }
-    },
-    {
-      "heading": "The store below",
-      "paragraphs": [
-        "A boat can leave the quay with a full tank while the last catch is still being processed. The plant separates usable material from each fragment and turns it into chemical propellants. The spheres beneath the works hold finished stock between deliveries.",
-        "Ten large vessels hang in two rows of five. Each has one valve at the top for Argosy and a cluster of valves underneath for the receiving ship. The four small reserve tanks in earlier views have been dropped from the design."
-      ],
-      "image": {
-        "src": "/media/argosy/tank-district.webp",
-        "alt": "Teal bands run around the storage spheres beneath the trusses and fuel lines."
-      }
-    },
-    {
-      "heading": "An empty place in the row",
-      "paragraphs": [
-        "Follow the teal band along the underside of Argosy. If it breaks halfway along a row, a whole tank is out on delivery.",
-        "A swarm of Drone Thrusters fastens to the loaded sphere. The feed shuts and the coupling draws back. Two pins slide clear, leaving the cradle on Argosy as the tank moves away, still wearing the refinery’s name.",
-        "At Winter’s Tithe a second swarm is already unseating the empty. The two tanks pass on separate courses. Once the full sphere locks into Tithe, it stays there until the next exchange. The empty comes back to the gap in Argosy’s row for a refill."
-      ],
-      "image": {
-        "src": "/media/asset-diary/argosy-p03/finish.webp",
-        "alt": "Store P03 with a faded Argosy mark, a teal belt and two triangular steel stays."
-      }
-    },
-    {
-      "heading": "The worker quay",
-      "paragraphs": [
-        "The Dredger has delivered enough ice to dwarf its own hull. It still has to fold its grapple, take a place in the queue and draw propellant from finished stock. The entry on Economy follows the fuel from the Dredger fleet to the ships that use it.",
-        "A Skiff pulls up to one of four independent posts along the open quay. Each short filling head crosses the last few metres to the visiting ship. Follow the painted line past the work lamps and you can see which berth will be free next.",
-        "Two green bands come on at the coupling. The first means the collar has locked. The second means fuel is moving. On departure they go dark in reverse order."
-      ],
-      "image": {
-        "src": "/media/argosy/four-posts.webp",
-        "alt": "Dredger at Post 02 with red Skiffs at the other three posts along the quay."
-      },
-      "clip": {
-        "src": "/films/argosy-post-01.mp4",
-        "label": "Follow one Skiff through Post 01"
-      }
-    },
-    {
-      "heading": "A berth for one ship",
-      "paragraphs": [
-        "The original fuel service used a single tanker. The following views record how the old berth worked.",
-        "The number painted beside the opening belongs to the only tanker that fits it. Bunker 0028 slides straight into the side of the refinery, beneath an uninterrupted stretch of deck. The two runners on its keel line up with the bright rails on the floor.",
-        "The tanker pauses with its belly fitting sixty centimetres above the seat. It settles onto the seal, the orange witness turns and the fuel starts to flow. To leave, Bunker lifts just far enough to clear the fitting and reverses along the same rails.",
-        "At Winter’s Tithe the same fitting faces down towards a moving arm. That end of the run can reach up to the tanker. Here the connection stays fixed inside the hull."
-      ],
-      "image": {
-        "src": "/media/bunker/inbound.webp",
-        "alt": "Bunker’s twin engines push the tanker towards the opening marked 0028."
-      },
-      "technical": {
-        "kind": "Berth 0028 · fit study",
-        "title": "Seventy centimetres on each side",
-        "intro": "A 12.8 m slot takes an 11.4 m wide hull. The tanker enters lengthways, with its widest points already aligned before it crosses the lip.",
-        "notes": [
-          "The two runners sit 4.45 m either side of the centreline. The receiver projects 555 mm below them. Its seal and the two rail tops meet the ship together."
-        ]
-      }
-    },
-    {
-      "heading": "Under the keel",
-      "paragraphs": [
-        "Look down the rails. The bright rim between the runners belongs to the ship. The dark ring beneath it stays in the floor when the tanker leaves."
-      ],
-      "image": {
-        "src": "/media/bunker/seat.webp",
-        "alt": "A narrow strip of darkness separates the silver face under Bunker from Argosy’s fixed socket."
-      }
     }
   ],
   "plans": [
     {
-      "src": "/media/argosy/elevation.webp",
-      "alt": "Argosy in elevation, looking across the worker quay towards the gold arch.",
-      "label": "Worker side"
+      "src": "/media/argosy/66/bank.webp",
+      "alt": "A broad view of the gold projectors on their curved support.",
+      "label": "The projector bank"
     }
   ],
-  "film": "/films/argosy.mp4",
+  "film": "/films/argosy-landfall.mp4",
   "chapters": [
     [
       0,
-      "Track"
+      "Landfall"
     ],
     [
-      108,
-      "Retarget"
+      168,
+      "Approach"
     ],
     [
-      204,
-      "Full arch"
+      552,
+      "Release"
+    ],
+    [
+      768,
+      "Intake"
+    ],
+    [
+      1152,
+      "Berths"
+    ],
+    [
+      1320,
+      "Beam watch"
     ]
   ],
-  "thumbnail": "/media/argosy/bow-over-jupiter-thumb.webp",
+  "thumbnail": "/media/argosy/66/card.webp",
   "related": [
-    "skate",
-    "tithe",
-    "economy",
     "dredger",
-    "bunker"
+    "drone-thruster",
+    "economy",
+    "skiff",
+    "skate"
   ],
   "studies": [
     {
-      "src": "/media/argosy/beam-shift.webp",
-      "alt": "Gold projector faces turning at different angles on the laser array.",
-      "label": "Changing targets"
+      "src": "/media/argosy/66/trim.webp",
+      "alt": "The Dredger braking alongside the ice, viewed past the edge of the intake.",
+      "label": "Separation"
+    },
+    {
+      "src": "/media/argosy/66/return.webp",
+      "alt": "White jets fan out from the loaded boat with the dark throat of the refinery ahead.",
+      "label": "Into the dark"
+    },
+    {
+      "src": "/media/argosy/66/threshold.webp",
+      "alt": "An empty service lane beneath the raised door of S01, with pipes, two fans and the berth control room.",
+      "label": "The first berth"
+    },
+    {
+      "src": "/media/argosy/66/drive.webp",
+      "alt": "A wave of reflected light across the honeycomb of the projector array.",
+      "label": "Beam watch"
     }
   ]
 }
