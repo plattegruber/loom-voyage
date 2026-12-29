@@ -108,7 +108,7 @@
         "A Welder can finish a joint and leave the bay open to space for months. The lattice is the first delivery. It carries the superconducting magnets that will give the ring its grip on the charged gas from Io.",
         "The crews build each bay in stages. They can test the pipes, inspect the power connections and fit the last plate while the next crew is still welding bare steel. Only a closed ring can widen the catch. Only then do the permanent districts open."
       ],
-      "next": "The next study follows one magnet from the open end into its supports. We’ll check how the drones withdraw, how the cooling lines connect and whether a repair crew can reach the joint after the plating goes on.",
+      "next": "The first concept pairs a stepped copper jacket with open saddles. Each stage of the model gets a separate review. Next we’ll test the size and silhouette of one magnet and the room the drones need to withdraw.",
       "groups": [
         {
           "name": "Structure",
@@ -131,12 +131,20 @@
             {
               "name": "Superconducting magnets",
               "status": "In progress",
-              "task": "The magnet is the main feature of an open bay. Compare arrangements that let us see the windings through the steelwork and follow the curve into the next bay."
+              "task": "The stepped copper jacket leaves an open slot through the middle. Check that the slot stays visible along a row of magnets and that the cooling lines can reach the underside.",
+              "link": [
+                "/asset-diary/collimator/magnet/#collimator-magnet-direction",
+                "See the approved concept."
+              ]
             },
             {
               "name": "Coil supports",
               "status": "In progress",
-              "task": "The supports tie each magnet into the lattice. Check how crews bring the coil into its seat and where they can withdraw a fastening tool."
+              "task": "Open saddles give the lift crew a clear way into the bay from above. Check the closing stroke, tool access and clearance around the drone shoes.",
+              "link": [
+                "/asset-diary/collimator/magnet/#collimator-magnet-direction",
+                "See the approved concept."
+              ]
             }
           ]
         },

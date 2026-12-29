@@ -615,5 +615,21 @@
         "alt": "DT-01 in orbit above Jupiter, with sunlight on the yellow lock band, paired fuel lines and the collar above the engine bell."
       }
     ]
+  },
+  {
+    "id": "collimator-magnet",
+    "slug": "magnet",
+    "title": "Ring eight magnet",
+    "entry": "collimator",
+    "subject": "Magnetic field",
+    "approvals": [
+      {
+        "id": "direction",
+        "revision": "G01 v01 A",
+        "title": "An open saddle",
+        "note": "The stepped copper jacket follows the long bend at each end of the coil. Open saddles leave the way in from above so the crew can lower the magnet between the supports.",
+        "alt": "Concept of a copper coil suspended above two open ivory supports, with a suited worker on the walkway below and a row of fitted magnets receding over Jupiter."
+      }
+    ]
   }
 ]
