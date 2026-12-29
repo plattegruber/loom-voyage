@@ -7,9 +7,8 @@
   "size": "4 m",
   "summary": "A Drone Thruster is a rocket engine that can find its own load. It flies independently, grips a reinforced seat and lends its thrust to whatever it holds.",
   "cover": {
-    "src": "/media/drone-thruster/title.svg",
-    "alt": "DT-01 Drone Thruster",
-    "textOnly": true
+    "src": "/media/drone-thruster/low-sun.webp",
+    "alt": "DT-01 above Jupiter, with low sunlight on the braided fuel lines, yellow lock band and heat-tinted engine bell."
   },
   "facts": [
     {"key": "Main engines", "value": "1 per drone"},
