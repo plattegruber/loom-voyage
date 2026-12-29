@@ -164,7 +164,7 @@
             {
               "name": "Ice intake and transfer carriage",
               "status": "In progress",
-              "task": "Reserve the rear of the ship opposite the laser array for a large comet ice intake. In the original mockup, a tug guides ice toward the circular maw at the left. The jaws and transfer carriage remain open for a later study.",
+              "task": "Start with the large circular maw at the rear, opposite the laser array. Use the original mockup to judge the rim and recessed throat against the hull. Keep the Dredger approach clear. The doors and transfer carriage come after the shape of the opening is settled.",
               "reference": {
                 "id": "intake-maw",
                 "src": "/media/argosy/intake-maw.webp",
