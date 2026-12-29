@@ -27,7 +27,7 @@
       "value": "55 m"
     },
     {
-      "key": "Drone Thrusters",
+      "key": "Handling drones",
       "value": "6"
     },
     {
@@ -59,9 +59,8 @@
     {
       "heading": "Six berths",
       "paragraphs": [
-        "A Skate carries six Drone Thrusters. Look along the tail boom for the red lights at their charging clips.",
-        "Four peel away and take a corner each beneath a case. The pilot waits for all four shoes to lock before opening the yellow jaws. The Welder moves in sideways, lowers its hoist and takes the case from above. Only then do the four let go.",
-        "A Drone Thruster can lend its engines to whatever it grips. At Argosy, whole swarms move the fuel tanks beneath the refinery."
+        "Look along the tail boom for the red lights at the six charging clips. Each marks a berth for a handling drone.",
+        "Four peel away and take a corner each beneath a case. The pilot waits for all four shoes to lock before opening the yellow jaws. The Welder moves in sideways, lowers its hoist and takes the case from above. Only then do the four let go."
       ],
       "image": {
         "src": "/media/skate/rail.webp",

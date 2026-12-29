@@ -5,7 +5,7 @@ import Register from '../../components/Register.astro';
 import Plates from '../../components/Plates.astro';
 import Card from '../../components/Card.astro';
 import ComponentPlan from '../../components/ComponentPlan.astro';
-import {anchor,entries,get,link} from '../../wiki.js';
+import {anchor,entries,get,link,gallery} from '../../wiki.js';
 export function getStaticPaths(){return entries.map(entry=>({params:{id:entry.id},props:{entry}}))}
 const {entry:e}=Astro.props;
 const related=e.related.map(get);
@@ -23,14 +23,14 @@ const mention=t=>terms.find(([term])=>term===t)?.[1];
       <div><div class="kicker mono">{e.role}{e.size&&<> <b>/</b> {e.size}</>}</div><h1>{e.title}</h1></div>
       <p>{e.summary}</p>
     </div>
-    <a href={e.cover.src} data-photo data-label={e.title} class="mainArt">
+    {!e.cover.textOnly&&<a href={e.cover.src} data-photo data-label={e.title} class="mainArt">
       <img src={e.cover.src} alt={e.cover.alt} fetchpriority="high"/><span class="expand"><Icon name="expand"/></span>
-    </a>
+    </a>}
     {e.facts.length>0&&<dl>{e.facts.map(f=><div><dt class="mono">{f.key}</dt><dd>{f.value}</dd></div>)}</dl>}
     <div class="reader">
       <aside><div class="mono">In this entry</div>
         {sections.map(([id,name])=><a href={'#'+id}>{name}</a>)}
-        <a href={'/gallery/?entry='+e.id}>View gallery <Icon name="up" size={14}/></a>
+        {gallery.some(item=>item.entry.id===e.id)&&<a href={'/gallery/?entry='+e.id}>View gallery <Icon name="up" size={14}/></a>}
       </aside>
       <article>
         {e.sections.map(s=><section id={anchor(s)}>

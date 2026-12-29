@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="DT-01 Drone Thruster">
+  <path fill="#10161b" d="M0 0H800V450H0Z"/>
+  <path stroke="#52606b" d="M60 67H740M60 383H740"/>
+  <text x="55" y="265" fill="#f2f1ea" font-size="174" font-family="monospace" font-weight="bold" letter-spacing="-8">DT-01</text>
+  <text x="64" y="328" fill="#d9b679" font-size="27" font-family="monospace" letter-spacing="6">DRONE THRUSTER</text>
+</svg>

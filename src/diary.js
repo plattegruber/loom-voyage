@@ -19,6 +19,10 @@ export const universal = [
 ];
 
 const rules = {
+  'drone-thruster': [
+    ['Show who holds the load', 'Keep the contact face visible as it meets a case or a tank. Leave enough light behind the joint to see the gap close and open again.'],
+    ['Distinguish approach from lift', 'Keep the main nozzle dark on approach. Once the shoe locks, the small jets stay dark through the lift and the handoff.']
+  ],
   argosy: [
     ['Keep optical surfaces pristine', 'The crew meticulously maintains the lasers and gold plating. Keep lenses clear and reflections sharp across the gold. Let exposed housings and access panels show their age.'],
     ['Weather ceramic more than metal', 'Let the ivory coating fade to mill grey in broad, uneven patches. Keep adjacent metalwork cleaner, with small chips around fasteners and polished edges where gloves or tools make contact.'],
@@ -28,7 +32,8 @@ const rules = {
   ]
 };
 
-export const subjects = [...new Set(assets.map(a=>a.entry))].map(id=>{
+const planned = Object.keys(rules).filter(id=>get(id) && componentPlan(get(id)));
+export const subjects = [...new Set([...assets.map(a=>a.entry), ...planned])].map(id=>{
   const entry = get(id);
   if (!entry || !rules[id]?.length) throw new Error('Missing diary subject or style rules for '+id);
   return {...entry, rules:rules[id], components:assets.filter(a=>a.entry===id)};

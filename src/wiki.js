@@ -11,7 +11,7 @@ export const number = i => String(i).padStart(2,'0');
 export const thumb = e => e.thumbnail || e.cover.src;
 export const anchor = s => s.kind || s.heading.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/-$/,'');
 export const gallery = entries.flatMap(e=> [
-  {...e.cover, label:e.title},
+  ...(e.cover.textOnly ? [] : [{...e.cover, label:e.title}]),
   ...e.sections.filter(s=>s.image).map(s=>({...s.image,label:s.heading})),
   ...(e.studies||[]),
   ...e.plans, ...(e.stages||[]),

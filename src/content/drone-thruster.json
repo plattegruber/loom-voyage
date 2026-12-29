@@ -1,0 +1,52 @@
+{
+  "id": "drone-thruster",
+  "title": "Drone Thruster",
+  "aliases": ["Drone Thrusters"],
+  "category": "Work vessels",
+  "role": "Detachable engine",
+  "size": "4 m",
+  "summary": "A Drone Thruster is a rocket engine that can find its own load. It flies independently, grips a reinforced seat and lends its thrust to whatever it holds.",
+  "cover": {
+    "src": "/media/drone-thruster/title.svg",
+    "alt": "DT-01 Drone Thruster",
+    "textOnly": true
+  },
+  "facts": [
+    {"key": "Main engines", "value": "1 per drone"},
+    {"key": "Propellant tanks", "value": "2"},
+    {"key": "Contact", "value": "Retractable shoe"}
+  ],
+  "sections": [
+    {
+      "heading": "The last gap",
+      "paragraphs": [
+        "On approach the big bell stays dark. Small jets turn the drone until the shoe faces its seat. The catches reach past the rim and draw the two faces together. A narrow strip of light disappears at the joint.",
+        "The small jets cut out at lock. When several drones share a load, the main engines wait for every shoe to lock and the load to come free. At Argosy a swarm can move a whole fuel tank this way."
+      ]
+    },
+    {
+      "kind": "design-notes",
+      "heading": "One independent vessel",
+      "edition": "DT-01",
+      "paragraphs": [
+        "The frame carries thrust from the main engine to the shoe. The insulated tanks hang on either side, leaving the centre open for the engine to tilt."
+      ],
+      "next": "The first study follows the gap between shoe and seat until the catches draw the two faces together.",
+      "groups": [
+        {
+          "name": "Flight hardware",
+          "parts": [
+            {
+              "name": "DT-01 Drone Thruster",
+              "status": "In progress",
+              "task": "One editable Blender file will hold the complete drone. Check the reach of the shoe, the release of the catches and the clearance between the tilting bell and its fuel lines."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "plans": [],
+  "film": null,
+  "related": ["argosy", "tithe"]
+}

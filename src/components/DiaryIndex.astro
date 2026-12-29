@@ -18,7 +18,7 @@ const title=subject?.title || 'Asset diary';
 ---
 <Layout title={subject?title+' · Asset diary':title}
   description={subject?'Component plan, style rules and illustrated approvals for '+title+'.':'Follow the component plans, design rules and approvals for Loom’s ships and equipment.'}
-  image={items[0].src}>
+  image={items[0]?.src ?? subject?.cover.src}>
   <slot/>
   <div class="wrap library workshop">
     {subject ? <nav class="mono" aria-label="Breadcrumb"><a href="/asset-diary/"><Icon name="left" size={14}/> Asset diary</a></nav>
@@ -45,6 +45,7 @@ const title=subject?.title || 'Asset diary';
       </section>
       <section aria-labelledby="index">
         <h2 class="mono" id="index">{subject?'Approval histories':'Subjects'}</h2>
+        {subject && !items.length && <p>Approved studies will appear here after the first review.</p>}
         {items.map(item=>
           <a class="study" href={item.href}>
             <img src={item.src} alt=""/>

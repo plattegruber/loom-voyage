@@ -7,7 +7,7 @@ import Icon from '../components/Icon.astro';
   <div class="wrap library">
     <div class="kicker mono">The Jovian fleet</div>
     <div class="heading"><h1>Gallery</h1>
-      <select aria-label="Filter by entry"><option value="">All entries</option>{entries.map(e=><option value={e.id}>{e.title}</option>)}</select>
+      <select aria-label="Filter by entry"><option value="">All entries</option>{entries.filter(e=>gallery.some(item=>item.entry.id===e.id)).map(e=><option value={e.id}>{e.title}</option>)}</select>
     </div>
     <div class="cards">
       {gallery.map(({entry:e,src,alt,label})=><figure data-id={e.id}>
