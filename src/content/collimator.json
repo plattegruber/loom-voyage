@@ -108,7 +108,7 @@
         "A Welder can finish a joint and leave the bay open to space for months. The lattice is the first delivery. It carries the superconducting magnets that will give the ring its grip on the charged gas from Io.",
         "The crews build each bay in stages. They can test the pipes, inspect the power connections and fit the last plate while the next crew is still welding bare steel. Only a closed ring can widen the catch. Only then do the permanent districts open."
       ],
-      "next": "We’ve approved the backing behind the saddle pads and the access hardware on the magnet. Next we’ll compare the finish on the exposed ceramic with the sheltered metalwork and check where the pads leave contact marks.",
+      "next": "We’ve approved the satin copper finish on the ring eight magnet. The support arms still need a finish of their own. We’ll check the assembled magnets in motion for repeated wear patterns before the final in-engine review.",
       "groups": [
         {
           "name": "Structure",
@@ -131,10 +131,10 @@
             {
               "name": "Superconducting magnets",
               "status": "In progress",
-              "task": "Keep the rounded ends, staggered joints and recessed cover B. Each of the four removable ceramic panels is 50 mm thick. Slotted ties join the stepped seats behind the pad rows. Keep the access studs within tool reach. For the fit test, we opened the jaws, withdrew the screws and lifted the upper panel clear before sliding it along the magnet. The crew still need a way to hold the loose parts and reach the cooling connections.",
+              "task": "Keep the rounded ends, staggered joints and recessed cover B. Each of the four removable ceramic panels is 50 mm thick. Slotted ties join the stepped seats behind the pad rows. Keep the access studs within tool reach. The approved finish pairs sealed satin copper with pale ceramic tiles, exposed links and dark service covers. Keep wear local to the contact points. For the fit test, we opened the jaws, withdrew the screws and lifted the upper panel clear before sliding it along the magnet. The crew still need a way to hold the loose parts and reach the cooling connections.",
               "link": [
-                "/asset-diary/collimator/magnet/#collimator-magnet-backing",
-                "See the exposed backing and studs."
+                "/asset-diary/collimator/magnet/#collimator-magnet-satin",
+                "See the satin copper finish."
               ]
             },
             {
