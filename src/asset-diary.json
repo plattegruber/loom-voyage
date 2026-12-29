@@ -592,6 +592,13 @@
         "title": "Braided feeds and insulated tanks",
         "note": "Rubber inserts seat each braided line inside the shared clamp. Folds gather where the straps press into the tank insulation.",
         "alt": "Two woven fuel lines curve from separate fittings on a strapped tank, through the split clamp and into the manifold below the bolted X-brace."
+      },
+      {
+        "id": "finish",
+        "revision": "G04 v01 B",
+        "title": "In service",
+        "note": "The tank straps press dark seams into the grey insulation. Tools polish the flats on the fuel fittings. Repeated heating leaves blue and gold on the engine skirt, below the last hoop.",
+        "alt": "DT-01 with grey tank covers, bright hose fittings, a narrow yellow lock band and a blue and bronze tint around the lower bell."
       }
     ]
   }
