@@ -659,6 +659,13 @@
         "title": "Eight braces around the bend",
         "note": "Eight diagonal braces follow the curve from the tip of the arm to the bearing. Three covers span the full width of the arm, leaving gaps where the crew can see into the truss. We chose this layout for detailed modelling.",
         "alt": "Unreal blockout of a white truss arching around the copper coil. Three panels bridge its curved rails above a grey pivot with yellow pins."
+      },
+      {
+        "id": "hub",
+        "revision": "G03 v01",
+        "title": "The hinge and its inspection lid",
+        "note": "Four keepers hold the inspection lid on the face of the hub. The two sockets near its top edge take a tool for pulling the lid straight out. We also chose the pinned braces, paired drives and three replaceable pads on each saddle. The arm still needs its own lock.",
+        "alt": "Unreal close-up of the round hinge beside the copper coil. Four short bars cross the rim of the centre lid. Two actuator rods rise to pivots on the right."
       }
     ]
   }
