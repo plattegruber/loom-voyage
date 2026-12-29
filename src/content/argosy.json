@@ -164,10 +164,10 @@
             {
               "name": "Ice intake and transfer carriage",
               "status": "In progress",
-              "task": "A continuous steel rim and four diagonal buffers frame the circular opening at the rear, opposite the laser array. Leave the centre clear for the Dredger. Check the depth of the recess and the fit against the hull before designing the doors and transfer carriage.",
+              "task": "The intake projects 80 metres from the rear of the hull, opposite the laser array. Four diagonal buffers sit inside the steel rim. Keep the stepped throat very dim. From the Dredger, the ice should slip out of sight as it enters the maw. Leave the centre clear for the transfer. The doors and carriage are still to come.",
               "link": [
-                "/asset-diary/argosy/comet-intake/#argosy-intake-direction",
-                "See the steel intake rim"
+                "/asset-diary/argosy/comet-intake/#argosy-intake-depth",
+                "See the 80-metre intake in Loom"
               ],
               "reference": {
                 "id": "intake-maw",
