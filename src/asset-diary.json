@@ -40,6 +40,13 @@
         "title": "Paint and wear",
         "note": "A newer panel interrupts the worn mill grey below the belt. Above it, the lettering has lost flecks of navy where the two plates meet.",
         "alt": "Finished P03 model with faded Argosy lettering, a chipped teal band and patches of exposed grey metal."
+      },
+      {
+        "id": "pin-release",
+        "revision": "AS07 · G01 v10",
+        "title": "Releasing P03",
+        "note": "Watch the centre of the yellow ring. The pin withdraws into the cradle before the tank moves away. On return, both pins lock before the upper feed reconnects. We tested the motion on P03 alone.",
+        "alt": "Three views of the same catch show the pin seated, the empty yellow ring and the ring moving down with the tank."
       }
     ]
   },

@@ -175,10 +175,10 @@
             {
               "name": "Tank cradles and fuel lines",
               "status": "In progress",
-              "task": "Keep ten main tanks in two rows and remove the four small reserves. Test one tank releasing and locking back into its cradle. One valve on top connects to Argosy. Keep the lower valves for other ships. The Drone Thruster handoff and delivery sequence remain open.",
+              "task": "Ten tanks hang in two rows of five. On P03 the upper feed retracts, then two pins slide out of the tank’s mounting eyes. The cradle stays aboard. On return both pins lock before the feed reconnects. The lower valves travel with the tank. The other nine stations and the Drone Thruster handoff remain open.",
               "link": [
-                "/asset-diary/argosy/fuel-tank/",
-                "Fuel tank design"
+                "/asset-diary/argosy/fuel-tank/#argosy-p03-pin-release",
+                "See the P03 release test"
               ]
             },
             {
@@ -449,7 +449,7 @@
       "heading": "An empty place in the row",
       "paragraphs": [
         "Follow the teal band along the underside of Argosy. If it breaks halfway along a row, a whole tank is out on delivery.",
-        "A swarm of Drone Thrusters fastens to the loaded sphere. The feed shuts, the coupling draws back and the stays come free. The tank moves out from under the ship, still wearing the refinery’s name.",
+        "A swarm of Drone Thrusters fastens to the loaded sphere. The feed shuts and the coupling draws back. Two pins slide clear, leaving the cradle on Argosy as the tank moves away, still wearing the refinery’s name.",
         "At Winter’s Tithe a second swarm is already unseating the empty. The two tanks pass on separate courses. Once the full sphere locks into Tithe, it stays there until the next exchange. The empty comes back to the gap in Argosy’s row for a refill."
       ],
       "image": {
