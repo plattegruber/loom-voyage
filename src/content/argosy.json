@@ -145,13 +145,13 @@
             },
             {
               "name": "Refinery spine and shell",
-              "status": "In progress",
-              "task": "The aft covers carry the same worn ivory and teal as the tanks. Fresh lifting instructions cross the older paint. Clamps hold the pipe returns below the roofline. Check the latches and covers in flight before signing off the shell. The comet intake comes later.",
+              "status": "Approved",
+              "task": "The pipe crowns stay exposed above the recessed grating. The stepped ceramic covers carry the same worn ivory and teal as the tanks. The S01 door slides out and rises clear of the pipe returns. The rear frame awaits the comet intake.",
               "link": [
-                  "/asset-diary/argosy/refinery-spine/#argosy-spine-cover-finish",
-                  "See the weathered covers"
-                ]
-              },
+                "/asset-diary/argosy/refinery-spine/#argosy-spine-shell-flight",
+                "See the finished spine in flight"
+              ]
+            },
               {
                 "name": "Crew access handrails",
                 "status": "Approved",
