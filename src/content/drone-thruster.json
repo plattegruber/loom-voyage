@@ -31,7 +31,7 @@
       "paragraphs": [
         "The frame carries thrust from the main engine to the shoe. The insulated tanks hang on either side, leaving the centre open for the engine to tilt."
       ],
-      "next": "The first study follows the gap between shoe and seat until the catches draw the two faces together.",
+      "next": "Two exposed fuel lines curve around the upright. The next study checks how much room they leave for the main engine to tilt.",
       "groups": [
         {
           "name": "Flight hardware",
@@ -39,7 +39,8 @@
             {
               "name": "DT-01 Drone Thruster",
               "status": "In progress",
-              "task": "One editable Blender file will hold the complete drone. Check the reach of the shoe, the release of the catches and the clearance between the tilting bell and its fuel lines."
+              "task": "One editable Blender file holds the whole drone. The approved design leaves both braided lines visible under one clamp. The frame proportions, shoe travel and clearance around the bell are still under review.",
+              "link": ["/asset-diary/drone-thruster/dt-01/#dt-01-direction", "See the exposed fuel lines"]
             }
           ]
         }

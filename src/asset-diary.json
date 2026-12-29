@@ -557,5 +557,21 @@
         "alt": "The steel intake on the Argosy in flight, above three pilot views of a chunk of ice disappearing into the dark throat."
       }
     ]
+  },
+  {
+    "id": "dt-01",
+    "slug": "dt-01",
+    "title": "DT-01 Drone Thruster",
+    "entry": "drone-thruster",
+    "subject": "Independent flight hardware",
+    "approvals": [
+      {
+        "id": "direction",
+        "revision": "G01 v01 A",
+        "title": "Exposed fuel lines",
+        "note": "A single clamp holds both braided lines against the upright. The cyan traces in the drawing show the route from the insulated tank to the engine fittings.",
+        "alt": "Front schematic of DT-01 with two exposed fuel lines highlighted in cyan and a close view of their shared clamp."
+      }
+    ]
   }
 ]
