@@ -108,7 +108,7 @@
         "A Welder can finish a joint and leave the bay open to space for months. The lattice is the first delivery. It carries the superconducting magnets that will give the ring its grip on the charged gas from Io.",
         "The crews build each bay in stages. They can test the pipes, inspect the power connections and fit the last plate while the next crew is still welding bare steel. Only a closed ring can widen the catch. Only then do the permanent districts open."
       ],
-      "next": "We’ve approved the magnet’s segmented jacket, rounded shoulders, split clamps and service cover B. Next we need to show how the backing behind the ceramic carries the load from the saddle pads to the frame while the panels stay removable. Paint and in-game operation remain open.",
+      "next": "We’ve approved the backing behind the saddle pads and the access hardware on the magnet. Next we’ll compare the finish on the exposed ceramic with the sheltered metalwork and check where the pads leave contact marks.",
       "groups": [
         {
           "name": "Structure",
@@ -131,10 +131,10 @@
             {
               "name": "Superconducting magnets",
               "status": "In progress",
-              "task": "Keep the round bends and the long slot visible down the row. Stagger the panel joints and leave the raised bar off the service cover. Work out how the crew will release the cover and reach the cooling connections underneath.",
+              "task": "Keep the rounded ends, staggered joints and recessed cover B. Each of the four removable ceramic panels is 50 mm thick. Slotted ties join the stepped seats behind the pad rows. Keep the access studs within tool reach. For the fit test, we opened the jaws, withdrew the screws and lifted the upper panel clear before sliding it along the magnet. The crew still need a way to hold the loose parts and reach the cooling connections.",
               "link": [
-                "/asset-diary/collimator/magnet/#collimator-magnet-jacket",
-                "See the approved jacket and cover."
+                "/asset-diary/collimator/magnet/#collimator-magnet-backing",
+                "See the exposed backing and studs."
               ]
             },
             {
