@@ -108,7 +108,7 @@
         "A Welder can finish a joint and leave the bay open to space for months. The lattice is the first delivery. It carries the superconducting magnets that will give the ring its grip on the charged gas from Io.",
         "The crews build each bay in stages. They can test the pipes, inspect the power connections and fit the last plate while the next crew is still welding bare steel. Only a closed ring can widen the catch. Only then do the permanent districts open."
       ],
-      "next": "The truss joints, hinge, drives and saddles have passed their design review. Next we’ll model the lock that holds the arm closed and check how a fitter reaches it. We still need to work out how the structure behind the magnet’s removable jacket takes the load from the pads. The magnet has its own review ahead.",
+      "next": "We’ve approved the arm lock, its timing and the fittings a crew member uses to reach it. The magnet still needs its own construction review. We need to show how the saddle pads transfer their load to the frame beneath the jacket while leaving the outer panels removable. Paint and in-game operation remain open.",
       "groups": [
         {
           "name": "Structure",
@@ -140,10 +140,10 @@
             {
               "name": "Coil supports",
               "status": "In progress",
-              "task": "Give the arm a lock separate from the four keepers on the inspection lid. Trace a fitter’s route to the lock and leave room for a gloved hand and a tool. Route the service line clear of the moving arm and check the full stroke against the drone shoes.",
+              "task": "Each of the four through-pins slides in only after its crank seats. A gold collar shows when the pin is home. The pins withdraw before the arms swing open. Travel takes 1.5 seconds each way. The lower handholds and upper tether eyes stay on the fixed hubs. Route the service line clear of the arms and check the full stroke against the drone shoes.",
               "link": [
-                "/asset-diary/collimator/coil-supports/#collimator-coil-supports-hub",
-                "See the approved hinge and drives."
+                "/asset-diary/collimator/coil-supports/#collimator-coil-supports-lock",
+                "See the approved arm lock."
               ]
             }
           ]

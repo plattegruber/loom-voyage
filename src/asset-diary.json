@@ -666,6 +666,13 @@
         "title": "The hinge and its inspection lid",
         "note": "Four keepers hold the inspection lid on the face of the hub. The two sockets near its top edge take a tool for pulling the lid straight out. We also chose the pinned braces, paired drives and three replaceable pads on each saddle. The arm still needs its own lock.",
         "alt": "Unreal close-up of the round hinge beside the copper coil. Four short bars cross the rim of the centre lid. Two actuator rods rise to pivots on the right."
+      },
+      {
+        "id": "lock",
+        "revision": "G03 v02",
+        "title": "A lock for the arm",
+        "note": "Once the crank seats, a captive pin slides through the fork and the eye between its cheeks. The gold collar comes into view when the pin is home.",
+        "alt": "Unreal close-up of a steel pin passing through an ivory crank eye between the two grey cheeks of a fork. A gold collar projects from the near side beside the round hub."
       }
     ]
   }
