@@ -789,6 +789,13 @@
         "title": "Five openings in the arch",
         "note": "Five round openings follow the curve of the lower brace. The broad ribs between them keep the outline easy to follow even where one arch overlaps the next.",
         "alt": "Unreal blockout of a rising stair above a curved brace with five round openings. A second arch is visible behind it."
+      },
+      {
+        "id": "construction",
+        "revision": "G03 v01",
+        "title": "Collars and crosspieces",
+        "note": "Bolts hold a stepped collar around each opening. Look past the ribs between them and you can see light coming through the grated stair above.",
+        "alt": "Unreal view from below the bridge. Stepped metal rings line the openings in two parallel arches. A grated stair with amber handrails crosses in front of Jupiter."
       }
     ]
   }

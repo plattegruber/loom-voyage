@@ -108,7 +108,7 @@
         "A Welder can finish a joint and leave the bay open to space for months. The lattice is the first delivery. It carries the superconducting magnets that will give the ring its grip on the charged gas from Io.",
         "The crews build each bay in stages. They can test the pipes, inspect the power connections and fit the last plate while the next crew is still welding bare steel. Only a closed ring can widen the catch. Only then do the permanent districts open."
       ],
-      "next": "We approved the ring eight magnet and its supports together in Unreal. The receiving truss has joined them in the shared kit. We chose five continuous portal frames for each span. Brushed alloy keeps the frames visible in the magnet’s shadow. The crew can clip their tethers to the eyes below the walkway lamps. We chose a pierced arch for the bearing bridge. A separate stair climbs from the truss walkway to the magnet deck. We settled on five round openings in the lower brace. Next we’ll work out how it attaches to the truss and how the crew can remove it. The hoist and long service runs remain open. The ring stays unpowered.",
+      "next": "We approved the ring eight magnet and its supports together in Unreal. The receiving truss has joined them in the shared kit. We chose five continuous portal frames for each span. Brushed alloy keeps the frames visible in the magnet’s shadow. The crew can clip their tethers to the eyes below the walkway lamps. We chose a pierced arch for the bearing bridge. A separate stair climbs from the truss walkway to the magnet deck. We settled on five round openings in the lower brace. We approved the bridge construction, including the sliding locks and the hinged crew gate. Next we’ll compare finishes around the pin seats and along the stair. The hoist and long service runs remain open. The ring stays unpowered.",
       "groups": [
         {
           "name": "Structure",
@@ -130,10 +130,10 @@
             {
               "name": "Bearing bridge",
               "status": "In progress",
-              "task": "We chose the proportions of the curved brace with five round openings. The bridge has two seats at the magnet deck and a bronze pin at the head of the arch. A separate stair gives the crew a way up. We still need to design the spreader that distributes the load across the truss ribs, the guides and locks for the removable brace, and the hardware for the crew gate.",
+              "task": "A stepped collar lines each of the five round openings. Diaphragms tie the sides of the arch together between the openings. We approved both seats, the spreader across the truss ribs, the sliding locks and the way the pins withdraw. The crew reaches the magnet deck by a grated stair with a hinged gate. The next step is to lay out the textures and test the finishes. Performance checks and the final decision on bringing the bridge into service are still ahead.",
               "link": [
-                "/asset-diary/collimator/bearing-bridge/#collimator-bearing-bridge-blockout",
-                "See the arch against the next span."
+                "/asset-diary/collimator/bearing-bridge/#collimator-bearing-bridge-construction",
+                "Look up through the stair grating."
               ]
             }
           ]
