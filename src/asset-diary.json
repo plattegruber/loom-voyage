@@ -856,5 +856,21 @@
         "alt": "Two curved silver jumpers connect the pale insulated lines to a copper magnet. Dark forked supports hold the lines above a walkway with an amber handrail."
       }
     ]
+  },
+  {
+    "id": "collimator-magnet-armour",
+    "slug": "magnet-armour",
+    "title": "Magnet armour",
+    "entry": "collimator",
+    "subject": "Protection",
+    "approvals": [
+      {
+        "id": "direction",
+        "revision": "G01 v01 A",
+        "title": "A wrap around both runs",
+        "note": "We chose the ceramic wrap for the dock side of the magnet. A narrow rim of copper traces the opening even after the last panel goes on.",
+        "alt": "Dock-side drawing of a 46 m magnet. Pale panels surround both runs and leave a slim copper edge inside the long central opening. Open lattice arms flank the ends."
+      }
+    ]
   }
 ]
