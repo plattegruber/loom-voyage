@@ -108,7 +108,7 @@
         "A Welder can finish a joint and leave the bay open to space for months. The lattice is the first delivery. It carries the superconducting magnets that will give the ring its grip on the charged gas from Io.",
         "The crews build each bay in stages. They can test the pipes, inspect the power connections and fit the last plate while the next crew is still welding bare steel. Only a closed ring can widen the catch. Only then do the permanent districts open."
       ],
-      "next": "We approved the ring eight magnet and its supports together in Unreal. The receiving truss has joined them in the shared kit. We chose five continuous portal frames for each span. Brushed alloy keeps the frames visible in the magnet’s shadow. The crew can clip their tethers to the eyes below the walkway lamps. We chose a pierced arch for the bearing bridge. A separate stair climbs from the truss walkway to the magnet deck. We settled on five round openings in the lower brace. We approved the bridge construction, including the sliding locks and the hinged crew gate. We chose gunmetal for the bridge’s structural faces. The nickel rims stand out against the dark arch. We accepted the B1 bearing bridge in Unreal. From the foot of the crew stair, you can see the stars between the copper magnets. The hoist and long service runs remain open. The ring stays unpowered.",
+      "next": "We approved the ring eight magnet and its supports together in Unreal. The receiving truss has joined them in the shared kit. We chose five continuous portal frames for each span. Brushed alloy keeps the frames visible in the magnet’s shadow. The crew can clip their tethers to the eyes below the walkway lamps. We chose a pierced arch for the bearing bridge. A separate stair climbs from the truss walkway to the magnet deck. We settled on five round openings in the lower brace. We approved the bridge construction, including the sliding locks and the hinged crew gate. We chose gunmetal for the bridge’s structural faces. The nickel rims stand out against the dark arch. We accepted the B1 bearing bridge in Unreal. From the foot of the crew stair, you can see the stars between the copper magnets. We chose an overhead route for the insulated supply and return lines. The hoist and the other service runs remain open. The ring stays unpowered.",
       "groups": [
         {
           "name": "Structure",
@@ -167,7 +167,11 @@
             {
               "name": "Insulated lines",
               "status": "In progress",
-              "task": "With the bearing bridges in place, the crew can trace a supply line and a return line through three magnet bays. Each magnet needs its own disconnects so the crew can lift it out and leave both neighbours in place. The route is open. It must clear the carriage and moving arms, with room to reach the couplings and secure loose parts during panel removal."
+              "task": "We chose the overhead route across three magnet bays. The crew can follow both insulated lines from the stair. Each magnet needs its own disconnects so the crew can lift it out and leave both neighbours in place. We still need to size the lines, check access to the couplings and make sure the carriage, moving arms and removable panels clear the pipes. The crew also needs a place to secure loose parts during panel removal.",
+              "link": [
+                "/asset-diary/collimator/insulated-lines/#collimator-insulated-lines-direction",
+                "See the overhead route concept."
+              ]
             },
             {
               "name": "Refrigeration plant",

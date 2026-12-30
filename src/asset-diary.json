@@ -812,5 +812,21 @@
         "alt": "A dark steel staircase rises between lit amber handrails. Two immense copper coils curve in from either side, with the Milky Way visible above the landing."
       }
     ]
+  },
+  {
+    "id": "collimator-insulated-lines",
+    "slug": "insulated-lines",
+    "title": "Insulated lines",
+    "entry": "collimator",
+    "subject": "Cryogenics",
+    "approvals": [
+      {
+        "id": "direction",
+        "revision": "G01 v01 A",
+        "title": "An overhead route",
+        "note": "We chose concept A for the route of the supply and return lines. The two pipes run side by side above the service deck, in view from the crew stair.",
+        "alt": "Concept A shows two silver pipes crossing the face of a copper magnet above a walkway with amber rails. Short elbows turn up towards the coil."
+      }
+    ]
   }
 ]
