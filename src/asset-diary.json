@@ -745,6 +745,13 @@
         "title": "A pin at each corner",
         "note": "We left one corner uncovered so you can see the ribs inside the hollow frame. Beside it, a telescoping ram drives a pin through the joint when the next span arrives.",
         "alt": "An amber collar on the locking mechanism sits beside the exposed ribs of a truss corner. A person stands on the walkway below."
+      },
+      {
+        "id": "hardware",
+        "revision": "G03 v02",
+        "title": "Two lines beside the ram",
+        "note": "The two pipes stay fixed as the amber collar travels along the slide. The clamp screws face outwards so a fitter can reach them with a socket.",
+        "alt": "Two silver pipes bend around a telescoping ram. Clamps secure the pipes alongside the slide, between the bolted end cap and the truss frame."
       }
     ]
   }

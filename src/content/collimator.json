@@ -108,7 +108,7 @@
         "A Welder can finish a joint and leave the bay open to space for months. The lattice is the first delivery. It carries the superconducting magnets that will give the ring its grip on the charged gas from Io.",
         "The crews build each bay in stages. They can test the pipes, inspect the power connections and fit the last plate while the next crew is still welding bare steel. Only a closed ring can widen the catch. Only then do the permanent districts open."
       ],
-      "next": "We approved the ring eight magnet and its supports together in Unreal. The study shows how the parts fit, move and wear across three bays. We chose five continuous portal frames for the receiving truss. Four locking pins join each span to the next along the curve of the ring. The hoist, service connections and wider assembly remain provisional. The drones follow a preset path and the ring stays unpowered.",
+      "next": "We approved the ring eight magnet and its supports together in Unreal. The study shows how the parts fit, move and wear across three bays. We chose five continuous portal frames for the receiving truss. Four locking pins join each span to the next along the curve of the ring. The crew can clip their tethers to the eyes below the walkway lamps. The hoist, service connections and wider assembly remain provisional. The drones follow a preset path and the ring stays unpowered.",
       "groups": [
         {
           "name": "Structure",
@@ -121,10 +121,10 @@
             {
               "name": "Lattice and receiver",
               "status": "In progress",
-              "task": "Each 60 m test span has five hollow frames with removable covers and a sheltered walkway at mid-height. We approved the exposed ribs at one corner and the joints between spans. At each corner, a tongue slips into a fork and a ram drives a pin through both. Next we’ll check fasteners, seals and service access. Eight DT-01s have room to withdraw in a straight line. We still need to check the hoist and drone shoes through the full swing of the arms, then test nozzle movement, exhaust clearance and piloted departures.",
+              "task": "Each 60 m test span has five hollow frames with removable covers and a sheltered walkway at mid-height. We approved the exposed ribs at one corner and the joints between spans. At each corner, a tongue slips into a fork and a ram drives a pin through both. We approved the seals and fixed pipes on the rams, the recessed cover fasteners and the clamps, tether eyes and ladder grips along the walkway. Next we’ll compare how the exposed panels and sheltered joints wear. Eight DT-01s have room to withdraw in a straight line. We still need to check the hoist and drone shoes through the full swing of the arms, then test nozzle movement, exhaust clearance and piloted departures.",
               "link": [
-                "/asset-diary/collimator/receiving-truss/#collimator-receiving-truss-construction",
-                "See the corner joint."
+                "/asset-diary/collimator/receiving-truss/#collimator-receiving-truss-hardware",
+                "See the ram and its fittings."
               ]
             }
           ]
