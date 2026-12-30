@@ -738,6 +738,13 @@
         "title": "A continuous frame around the passage",
         "note": "We chose a single channel for each portal. The broad shoulders make the frames easy to count as you look down three adjoining spans.",
         "alt": "Blender blockout of five continuous steel portals with pale shoulders. A tiny figure on the amber-railed walkway gives the span a human scale."
+      },
+      {
+        "id": "construction",
+        "revision": "G03 v01",
+        "title": "A pin at each corner",
+        "note": "We left one corner uncovered so you can see the ribs inside the hollow frame. Beside it, a telescoping ram drives a pin through the joint when the next span arrives.",
+        "alt": "An amber collar on the locking mechanism sits beside the exposed ribs of a truss corner. A person stands on the walkway below."
       }
     ]
   }
