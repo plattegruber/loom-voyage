@@ -935,6 +935,13 @@
         "title": "Dark pockets and worn edges",
         "note": "The pockets beneath the saddle stay dark enough to pick out the gold fingers against them. Most of the red paint survives on the broad rail faces. Small scuffs catch the light along the edges and around the fittings.",
         "alt": "An overhead pickup grips the ivory cylinder between the gold catches. Dark rectangular pockets line the saddle, with small pale scuffs along the red rails."
+      },
+      {
+        "id": "acceptance",
+        "revision": "G05 v01",
+        "title": "The courier in flight",
+        "note": "The finished Skiff keeps the open frame and long fin of the original courier. In a separate live test with this model, all eight Skiffs delivered their sealed parcels and each delivery produced its own receipt.",
+        "alt": "A Skiff flies above Jupiter. Gold catches hold a sealed cylinder in a red frame between the short drive drum and a long blue solar fin."
       }
     ]
   }

@@ -4,10 +4,10 @@
   "category": "Couriers & crew",
   "role": "Mail courier",
   "size": "14 m",
-  "summary": "The Skiff carries one sealed dispatch at a time. For half a second the courier and the receiving lock both hold the same cylinder.",
+  "summary": "The Skiff carries one sealed dispatch at a time. For a moment the courier and the receiving lock both hold the same cylinder.",
   "cover": {
-    "src": "/media/skiff/skiff.webp",
-    "alt": "A red cage surrounds the ivory dispatch cylinder at the root of a long solar fin."
+    "src": "/media/asset-diary/skiff-07/acceptance.webp",
+    "alt": "A Skiff flies above Jupiter. Gold catches hold a sealed cylinder in a red frame between the short drive drum and a long blue solar fin."
   },
   "facts": [
     {
@@ -37,22 +37,30 @@
   ],
   "sections": [
     {
+      "heading": "Two stops",
+      "paragraphs": [
+        "At Post A, watch the gold fingers close around the end rings before the overhead jaws let go. At Post B, the jaws grip the cylinder first. Only then do the fingers swing clear.",
+        "This silent Unreal close-up shows two parked handoff studies. The film cuts straight from pickup to delivery, skipping the flight between posts."
+      ],
+      "kind": "film"
+    },
+    {
       "kind": "design-notes",
       "heading": "A sealed delivery",
       "edition": "Skiff 07",
       "paragraphs": [
         "Take this cylinder from Post A to Post B. That is the whole order. The courier needs to know which parcel to collect, where to deliver it and how much it weighs. The reason for sending it stays with the sender.",
-        "In the first route trial, two simple posts stand in for the correspondents. Argosy supplies fuel along the way. The cylinder has its own identity and mass. Once the catches close, the pilot has to brake for the weight of the hull, the remaining fuel and the parcel together."
+        "In the first route trial, two simple posts stand in for the correspondents. Argosy supplies fuel along the way. The cylinder has its own identity and mass. Once the catches close, the pilot has to brake for the combined mass of the hull, the remaining fuel and the parcel."
       ],
-      "next": "The finish is set. For the final live review in Unreal, watch the gold fingers against the dark saddle as the parcel lifts. The transfer film and photographs in the fleet guide show the earlier courier.",
+      "next": "The Skiff refit passed its final review in Unreal. In a separate live trial, eight couriers delivered eight parcels. The receiving post recorded a distinct receipt for each one.",
       "groups": [
         {
           "name": "Transfer gear",
           "parts": [
             {
               "name": "Open red cage",
-              "status": "In progress",
-              "task": "The upper rails leave the lift path clear. The pull handles and manifolds are in place. Check that the small bearing caps and service lines stay visible in the shadow of the frame.",
+              "status": "Approved",
+              "task": "Two upper rails leave the lift path clear. Small bearing caps and short service lines sit below the arms, with the pull handles on the outside of the frame.",
               "link": [
                 "/asset-diary/skiff/courier/#skiff-07-layout",
                 "See the A1 scale study"
@@ -60,8 +68,8 @@
             },
             {
               "name": "Paired gold catches",
-              "status": "In progress",
-              "task": "The hooks and clamps move independently. Keep the moving fingers brighter than the brass on the cylinder so the eye can follow their 74° sweep as the parcel changes hands.",
+              "status": "Approved",
+              "task": "The hooks and clamps move independently. The bright gold fingers swing through 74° while the brass rings on the cylinder stay still.",
               "link": [
                 "/asset-diary/skiff/courier/#skiff-07-direction",
                 "See the open bearing study"
@@ -69,8 +77,8 @@
             },
             {
               "name": "Dispatch cylinder and seal",
-              "status": "In progress",
-              "task": "Both sides of the sealed two-metre cylinder carry the same parcel number. Check that the stencil stays legible as the cylinder rises from the saddle into the lock.",
+              "status": "Approved",
+              "task": "Both sides of the sealed two-metre cylinder carry the same parcel number. The pickup sits between the end rings, leaving the fingers room to let go.",
               "link": [
                 "/asset-diary/skiff/courier/#skiff-07-construction",
                 "Follow parcel P1-0001 in Unreal"
@@ -83,8 +91,8 @@
           "parts": [
             {
               "name": "Drive drum and brake jets",
-              "status": "In progress",
-              "task": "Keep the thrust axes and the fuel connection in place. Check that the forward jets have a clear path and the filling head can still reach the gold band.",
+              "status": "Approved",
+              "task": "The short drum retains its forward brake jets and the gold band where Argosy connects the filling head.",
               "link": [
                 "/wiki/skiff/#post-01",
                 "See the Argosy coupling"
@@ -92,13 +100,17 @@
             },
             {
               "name": "Antenna mast",
-              "status": "In progress",
-              "task": "Preserve the thin profile above the drum. Check the foot and cable route up close and the clearance to the pickup gear when the cylinder lifts."
+              "status": "Approved",
+              "task": "The thin mast stands over the drum, clear of the pickup gear and the vertical path of the parcel.",
+              "link": [
+                "/asset-diary/skiff/courier/#skiff-07-acceptance",
+                "See the finished Skiff above Jupiter"
+              ]
             },
             {
               "name": "Eight-panel solar fin",
-              "status": "In progress",
-              "task": "Keep the long fin and its eight divisions. Check the root joint against the back of the cage and the panel spacing in a glancing view.",
+              "status": "Approved",
+              "task": "Eight blue panels extend astern in a red frame. The edge of the fin meets the cage just behind the cylinder.",
               "link": [
                 "/wiki/skiff/#eight-panels-astern",
                 "See the fin beside a crew member"
@@ -111,8 +123,8 @@
           "parts": [
             {
               "name": "Coatings and markings",
-              "status": "In progress",
-              "task": "Dark pockets beneath the saddle separate the gold moving parts from the frame. Check the markings in motion as the cage passes from hard sunlight into the shade of the quay.",
+              "status": "Approved",
+              "task": "Dark pockets beneath the saddle separate the gold moving parts from the frame. Small white markings pick out the edges of the red rails.",
               "link": [
                 "/asset-diary/skiff/courier/#skiff-07-finish",
                 "See the approved finish"
@@ -120,28 +132,26 @@
             },
             {
               "name": "Contact wear",
-              "status": "In progress",
-              "task": "Keep wear light across the broad red faces. Leave the seals dark and the contact surfaces polished. In the live transfer, check the highlights where the fingers meet the end rings."
+              "status": "Approved",
+              "task": "The broad red faces retain most of their paint. The polished contact surfaces catch the light beside the dark seals."
             }
           ]
         }
       ]
     },
     {
-      "heading": "The transfer",
-      "paragraphs": [
-        "Watch the two gold catches. They wait until the overhead jaws grip the cylinder, then swing out to clear the lift. The test fixture returns the same pod and waits for both catches to close before letting go."
-      ],
-      "kind": "film"
-    },
-    {
       "heading": "Two shafts, four fingers",
       "paragraphs": [
-        "Each shaft turns a pair of fingers through 74 degrees. They grip the end rings, leaving the centre of the cylinder free for the station’s jaws."
+        "Each shaft turns a pair of fingers through 74 degrees. They grip the end rings, leaving the centre of the cylinder free for the station’s jaws.",
+        "The detail views and drawings below show the earlier courier."
       ],
       "image": {
         "src": "/media/skiff/bearing.webp",
         "alt": "A gold catch sits on the transverse section of the bearing assembly."
+      },
+      "clip": {
+        "src": "/films/skiff.mp4",
+        "label": "Watch the earlier transfer rig return the cylinder"
       }
     },
     {
@@ -201,8 +211,7 @@
       "label": "Aft"
     }
   ],
-  "film": "/films/skiff.mp4",
-  "thumbnail": "/media/skiff/thumb.webp",
+  "film": "/films/skiff-two-stops.mp4",
   "related": [
     "physalia",
     "astronaut",
