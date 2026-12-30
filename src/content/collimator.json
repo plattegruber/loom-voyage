@@ -108,7 +108,7 @@
         "A Welder can finish a joint and leave the bay open to space for months. The lattice is the first delivery. It carries the superconducting magnets that will give the ring its grip on the charged gas from Io.",
         "The crews build each bay in stages. They can test the pipes, inspect the power connections and fit the last plate while the next crew is still welding bare steel. Only a closed ring can widen the catch. Only then do the permanent districts open."
       ],
-      "next": "We approved the ring eight magnet and its supports together in Unreal. The installation study shows how the parts fit and move, with different wear across three bays. The hoist, receiver, truss and service connections remain provisional, as does the wider assembly. The drones follow a preset path and the ring stays unpowered.",
+      "next": "We approved the ring eight magnet and its supports together in Unreal. The study shows how the parts fit, move and wear across three bays. We’re now comparing designs for the truss that receives the magnet. The truss, hoist, service connections and wider assembly remain provisional. The drones follow a preset path and the ring stays unpowered.",
       "groups": [
         {
           "name": "Structure",
@@ -121,7 +121,7 @@
             {
               "name": "Lattice and receiver",
               "status": "In progress",
-              "task": "Each chord arrives separately. Permanent restraints take the load before the Drone Thrusters leave. Check the last approach and give every drone a clear route out. Check the hoist and drone shoes against the full swing of the arms."
+              "task": "Each truss section arrives separately. One proposal gives a 60 m section eight attachment points for DT-01s. Check how the joints meet around the curve and how a fitter reaches them from the dock. The drones need a clear approach and room to leave once the permanent restraints take the load. Keep the hoist and drone shoes clear of the arms through their full swing."
             }
           ]
         },
