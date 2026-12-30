@@ -891,6 +891,13 @@
         "title": "The marks a drone leaves behind",
         "note": "We chose finish A for fresh panels and B for panels in service. Once a DT-01 lifts away, four pairs of scuffs and a faint ring show where it took hold.",
         "alt": "Close view of an R8 / DT-01 pickup plate. Paired dark marks surround a broken circle on the pale surface, with an ochre gauge near the lower edge."
+      },
+      {
+        "id": "acceptance",
+        "revision": "G05 v01",
+        "title": "The last skin",
+        "note": "We approved the installed armour in Unreal. A narrow strip of copper still catches the light inside the opening, tracing the same curve as the bare winding in the next bay.",
+        "alt": "A cream ceramic shell surrounds the central magnet above the dock. Two drones climb away against Jupiter, with the next copper winding exposed on the right."
       }
     ]
   }

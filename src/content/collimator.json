@@ -83,6 +83,36 @@
       }
     },
     {
+      "heading": "The last skin",
+      "paragraphs": [
+        "From the dock, you can tell which panels went on this shift. Look for the pale square in the middle of each one. The new grips are clean. The older ones carry four pairs of scuffs from the feet of a DT-01.",
+        "One drone can seat a side panel. The six panels across the roof each take two. Watch the shadow between the panel and the magnet narrow as the pair bring it home."
+      ],
+      "image": {
+        "src": "/media/collimator/roof-lift.webp",
+        "alt": "Two DT-01s lower a broad roof panel towards the last opening on the magnet."
+      },
+      "clip": {
+        "src": "/films/collimator-last-skin.mp4",
+        "label": "Watch The Last Skin · 30 seconds"
+      }
+    },
+    {
+      "heading": "Twenty-nine lifts",
+      "paragraphs": [
+        "Follow one bay from the bare winding to the last panel. In this time-lapse the crews work several faces at once. The opening down the middle stays clear. Through it you can still see the copper return.",
+        "The next bay is waiting. Even after the crews cover the last magnet, the eighth ring has to close before it can gather ions."
+      ],
+      "image": {
+        "src": "/media/collimator/panel-crews.webp",
+        "alt": "Drone crews fit pale panels around the left end of a copper winding while the right end is still bare."
+      },
+      "clip": {
+        "src": "/films/collimator-capping.mp4",
+        "label": "Watch the full installation · 10 seconds"
+      }
+    },
+    {
       "heading": "The last circuit",
       "paragraphs": [
         "Each closure widens the catch and shortens the time needed to kindle a sun. What once took decades will take years."
@@ -108,7 +138,7 @@
         "A Welder can finish a joint and leave the bay open to space for months. The lattice is the first delivery. It carries the superconducting magnets that will give the ring its grip on the charged gas from Io.",
         "The crews build each bay in stages. They can test the pipes, inspect the power connections and fit the last plate while the next crew is still welding bare steel. Only a closed ring can widen the catch. Only then do the permanent districts open."
       ],
-      "next": "We approved the ring eight magnet and its supports together in Unreal. The receiving truss has joined them in the shared kit. We chose five continuous portal frames for each span. Brushed alloy keeps the frames visible in the magnet’s shadow. The crew can clip their tethers to the eyes below the walkway lamps. We chose a pierced arch for the bearing bridge. A separate stair climbs from the truss walkway to the magnet deck. We settled on five round openings in the lower brace. We approved the bridge construction, including the sliding locks and the hinged crew gate. We chose gunmetal for the bridge’s structural faces. The nickel rims stand out against the dark arch. We accepted the B1 bearing bridge in Unreal. From the foot of the crew stair, you can see the stars between the copper magnets. We chose an overhead route for the insulated supply and return lines. Open forks support the pair. From the stair landing, the pale satin jackets stand out against the graphite saddles. Staggering the compensators leaves room for tools at both joints. We approved the installed lines and the motion of both jumpers in Unreal. Ten of the first fifteen components await owner review. We built editable models in Blender, textured them in Substance 3D Painter and inspected the first fifteen components together across three magnet bays in Unreal. We checked moving parts at 241 poses and tested a crew gauge 1.2 m wide and 2.4 m high at selected positions. Some fixed parts still overlap. The assembly is a visual study without engineering certification or gameplay integration. For the sixteenth component we chose removable ceramic armour that follows the magnet in one continuous curve. A strip of copper traces the opening on the dock side. We approved 29 removable panels per magnet, with 35 places for the drones to grip and 70 pins to guide the panels into their sockets. A used panel carries four pairs of scuffs where the drone touched down. Even a fully covered bay must wait for the ring to close before it can join the catch.",
+      "next": "We approved the ring eight magnet and its supports together in Unreal. The receiving truss has joined them in the shared kit. We chose five continuous portal frames for each span. Brushed alloy keeps the frames visible in the magnet’s shadow. The crew can clip their tethers to the eyes below the walkway lamps. We chose a pierced arch for the bearing bridge. A separate stair climbs from the truss walkway to the magnet deck. We settled on five round openings in the lower brace. We approved the bridge construction, including the sliding locks and the hinged crew gate. We chose gunmetal for the bridge’s structural faces. The nickel rims stand out against the dark arch. We accepted the B1 bearing bridge in Unreal. From the foot of the crew stair, you can see the stars between the copper magnets. We chose an overhead route for the insulated supply and return lines. Open forks support the pair. From the stair landing, the pale satin jackets stand out against the graphite saddles. Staggering the compensators leaves room for tools at both joints. We approved the installed lines and the motion of both jumpers in Unreal. Ten of the first fifteen components await owner review. We built editable models in Blender, textured them in Substance 3D Painter and inspected the first fifteen components together across three magnet bays in Unreal. We checked moving parts at 241 poses and tested a crew gauge 1.2 m wide and 2.4 m high at selected positions. Some fixed parts still overlap. The assembly is a visual study without engineering certification or gameplay integration. For the sixteenth component we chose removable ceramic armour that follows the magnet in one continuous curve. A strip of copper traces the opening on the dock side. We approved 29 removable panels per magnet, with 35 places for the drones to grip and 70 pins to guide the panels into their sockets. A used panel carries four pairs of scuffs where the drone touched down. We approved the installed armour in Unreal after watching a side panel and a roof panel settle onto their pins. Even a fully covered bay must wait for the ring to close before it can join the catch.",
       "groups": [
         {
           "name": "Structure",
@@ -220,11 +250,11 @@
             },
             {
               "name": "Magnet armour",
-              "status": "In progress",
-              "task": "After local checks, the lifting beam clears the magnet and DT-01s deliver the panels. On the dock side the panels follow both copper runs around the opening. The cooling crew keeps access to the lower connections on the far side. The roof goes on last and comes off first for a magnet exchange. Each side panel has one flat grip and two locating pins. Each roof panel has two grips and four pins. The placement study covers alignment only. Latching remains untested. We chose finish A for fresh panels and B for panels in service. The final check in Unreal will show how the wear reads as the drones approach and pull away.",
+              "status": "Approved",
+              "task": "After local checks, the lifting beam clears the magnet and DT-01s deliver the panels. On the dock side the panels follow both copper runs around the opening. The cooling crew keeps access to the lower connections on the far side. The roof goes on last and comes off first for a magnet exchange. Each side panel has one flat grip and two locating pins. Each roof panel has two grips and four pins. We approved the installed armour in Unreal, including the contrast between fresh grips and worn ones. The flights follow set paths. Live steering and physical latches remain untested.",
               "link": [
-                "/asset-diary/collimator/magnet-armour/#collimator-magnet-armour-surface",
-                "See the marks on a working grip."
+                "/asset-diary/collimator/magnet-armour/#collimator-magnet-armour-acceptance",
+                "See the finished bay."
               ]
             }
           ]
