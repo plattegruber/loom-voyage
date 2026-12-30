@@ -884,6 +884,13 @@
         "title": "A grip for every panel",
         "note": "We approved 29 removable panels for each magnet. One DT-01 can handle a side panel, but the six wide roof panels each take a pair of drones.",
         "alt": "A DT-01 sits flush against the pale ceramic armour above the copper winding. The next panel has a matching flat pickup area with a narrow metal rim and clipped corners."
+      },
+      {
+        "id": "surface",
+        "revision": "G04 v01 A and B",
+        "title": "The marks a drone leaves behind",
+        "note": "We chose finish A for fresh panels and B for panels in service. Once a DT-01 lifts away, four pairs of scuffs and a faint ring show where it took hold.",
+        "alt": "Close view of an R8 / DT-01 pickup plate. Paired dark marks surround a broken circle on the pale surface, with an ochre gauge near the lower edge."
       }
     ]
   }
