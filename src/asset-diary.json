@@ -826,6 +826,13 @@
         "title": "An overhead route",
         "note": "We chose concept A for the route of the supply and return lines. The two pipes run side by side above the service deck, in view from the crew stair.",
         "alt": "Concept A shows two silver pipes crossing the face of a copper magnet above a walkway with amber rails. Short elbows turn up towards the coil."
+      },
+      {
+        "id": "blockout",
+        "revision": "G02 v01 A2",
+        "title": "An open fork beneath the lines",
+        "note": "We chose the open fork silhouette for the pipe supports. A triangular gap repeats beneath the lower pipe all the way along the deck.",
+        "alt": "Unreal blockout of two pale pipes on forked supports with triangular openings. Two elbows curve towards the copper magnet above an amber handrail."
       }
     ]
   }
