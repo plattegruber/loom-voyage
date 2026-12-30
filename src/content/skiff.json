@@ -44,7 +44,7 @@
         "Take this cylinder from Post A to Post B. That is the whole order. The courier needs to know which parcel to collect, where to deliver it and how much it weighs. The reason for sending it stays with the sender.",
         "In the first route trial, two simple posts stand in for the correspondents. Argosy supplies fuel along the way. The cylinder has its own identity and mass. Once the catches close, the pilot has to brake for the weight of the hull, the remaining fuel and the parcel together."
       ],
-      "next": "The refit keeps the 14-metre outline. The first decision is to leave the bearings exposed so the eye can follow a catch all the way down to its shaft. The transfer film and photographs in the fleet guide show the earlier courier.",
+      "next": "The 14-metre outline, open rails and pull handles are set. The next pass will detail the moving hardware and the service lines. The transfer film and photographs in the fleet guide show the earlier courier.",
       "groups": [
         {
           "name": "Transfer gear",
@@ -52,10 +52,10 @@
             {
               "name": "Open red cage",
               "status": "In progress",
-              "task": "Leave daylight between the red beams and the moving arms. Route the service lines behind the fixed bearing caps. Check the saddle and both end joints against the three-metre transfer window.",
+              "task": "The upper rails leave the lift path clear. Keep the pull handles accessible and route service lines behind the small fixed caps so the jaw shafts remain visible. Check the saddle and both end joints against the three-metre transfer window.",
               "link": [
-                "/wiki/skiff/#clear-to-lift",
-                "See the empty saddle"
+                "/asset-diary/skiff/courier/#skiff-07-layout",
+                "See the A1 scale study"
               ]
             },
             {
