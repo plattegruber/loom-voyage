@@ -803,6 +803,13 @@
         "title": "Gunmetal on the arch",
         "note": "We chose gunmetal for the structural faces of the B1 bridge. A narrow rim of nickel catches the light around each opening in the dark steel.",
         "alt": "Two gunmetal arches rise to bolted pin seats on the right. Bright metal edges trace the circular openings below a stair with amber rails."
+      },
+      {
+        "id": "acceptance",
+        "revision": "G05 v01",
+        "title": "Between the copper magnets",
+        "note": "We accepted the B1 bearing bridge in Unreal. From the foot of the crew stair, the amber rails frame a strip of stars between the two magnets.",
+        "alt": "A dark steel staircase rises between lit amber handrails. Two immense copper coils curve in from either side, with the Milky Way visible above the landing."
       }
     ]
   }
