@@ -1,0 +1,23 @@
+---
+import Layout from '../components/Layout.astro';
+import Icon from '../components/Icon.astro';
+import {subjects,subjectUrl} from '../diary.js';
+---
+<Layout title="Development blog" description="Follow the design and construction of the Jovian fleet through the Loom asset diaries.">
+  <div class="wrap library">
+    <div class="kicker mono">Loom · Development blog</div>
+    <div class="heading"><h1>Building the fleet</h1></div>
+    <div class="cards">
+      {subjects.map(item=><a href={subjectUrl(item.id)}>
+        <img src={item.cover.src} alt={item.cover.alt} />
+        <div class="mono">Asset diary · {item.role}</div>
+        <h2>{item.title} <Icon name="up" /></h2>
+      </a>)}
+    </div>
+  </div>
+</Layout>
+<style>
+  img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:6px}
+  h2{display:flex;align-items:baseline;gap:12px;font-size:clamp(25px,2.5vw,41px)}
+  a .mono{margin:17px 0 4px;color:var(--gold)}
+</style>

@@ -1,74 +1,53 @@
 ---
 import Layout from '../components/Layout.astro';
 import Icon from '../components/Icon.astro';
-import Card from '../components/Card.astro';
-import {fleet,life,groups,get,link,number} from '../wiki.js';
-const features=['physalia','collimator','thebe','astronaut'].map(get);
+import {get} from '../wiki.js';
+const city=get('physalia');
 ---
-<Layout title="The Jovian fleet">
-  <section class="hero" aria-label="Featured entries" aria-roledescription="carousel">
-    <div aria-live="polite">
-      {features.map((e,i)=><div class:list={["slide",{megastructure:e.category==="Megastructures"}]} hidden={i>0}>
-        <img class="backdrop" src={e.cover.src} alt={e.cover.alt} loading={i?'lazy':'eager'} fetchpriority={i?'low':'high'}/>
-        <div class="wrap"><div class="intro">
-          <div class="mono kicker">Featured entry <b> / </b> {e.role}</div>
-          <h1 class:list={{long:e.title.length>12}}>{e.id==='physalia'?<>The <em>Physalia</em></>:e.title}</h1>
-          <p>{e.summary}</p>
-          <div class="actions"><a class="button" href={link(e)}>Read entry <Icon name="arrow" size={18}/></a>
-          <a class="film" data-film data-label={e.title} href={e.film}><span><Icon name="play" size={14}/></span>Watch film</a></div>
-        </div></div>
-      </div>)}
-    </div>
-    <div class="wrap switcher">
-      <div class="pager"><span class="mono"><b>01</b> / {number(features.length)}</span>
-        <button aria-label="Previous featured entry"><Icon name="left" size={16}/></button>
-        <button aria-label="Next featured entry"><Icon name="right" size={16}/></button>
+<Layout title="Life above Jupiter" description="Explore the Jovian fleet and follow the ships of Loom in real time.">
+  <section class="arrival">
+    <img src={city.cover.src} alt={city.cover.alt} fetchpriority="high" />
+    <div class="wrap">
+      <div class="mono kicker">The Jovian fleet</div>
+      <h1>Life above<br/><em>Jupiter</em></h1>
+      <p>Two hundred thousand people live under a glass canopy. A fleet keeps them alive.</p>
+      <div class="actions">
+        <a class="button" href="/wiki/">Explore the wiki <Icon name="arrow" size={18}/></a>
+        <a class="control" href="/films/">Watch films <Icon name="play" size={14}/></a>
       </div>
     </div>
-  </section>
-  <section id="fleet" class="wrap">
-    <div class="heading"><h2>Fleet index</h2><span class="mono" id="quantity" aria-live="polite">{fleet.length} entries</span>
-      <div class="mode"><button aria-pressed="true" title="Grid view" aria-label="Grid view"><Icon name="grid" size={17}/></button><button aria-pressed="false" title="List view" aria-label="List view"><Icon name="list" size={18}/></button></div>
-    </div>
-    <div class="filters" role="group" aria-label="Category">
-      {['All',...groups].map((name,i)=><button aria-pressed={i===0?'true':'false'}>{name}</button>)}
-    </div>
-    <div class="cards">{fleet.map(e=><Card entry={e}/>)}</div>
-  </section>
-  <section id="life" class="wrap">
-    <div class="heading"><h2>Life in Loom</h2></div>
-    <div class="cards list">{life.map(e=><Card entry={e}/>)}</div>
+    <a class="subject mono" href="/wiki/physalia/">01 &nbsp; / &nbsp; {city.title} <Icon name="up" size={14}/></a>
   </section>
 </Layout>
-<script>
-  const slides=[...document.querySelectorAll<HTMLElement>('.slide')];
-  let index=0;
-  document.querySelectorAll<HTMLButtonElement>('.pager button').forEach((b,i)=>b.onclick=()=>{
-    index=(index+(i?1:-1)+slides.length)%slides.length;
-    slides.forEach((s,j)=>s.hidden=index!==j);
-    document.querySelector('.pager b')!.textContent=String(index+1).padStart(2,'0');
-  });
-  const cards=[...document.querySelectorAll<HTMLElement>('#fleet .card')];
-  const filters=[...document.querySelectorAll<HTMLButtonElement>('.filters button')];
-  function filter(i:number){
-    filters.forEach((b,j)=>b.setAttribute('aria-pressed',String(j===i)));
-    cards.forEach(c=>c.hidden=i!==0&&c.dataset.group!==filters[i].textContent);
-    const count=cards.filter(c=>!c.hidden).length;
-    document.querySelector('#quantity')!.textContent=count+(count===1?' entry':' entries');
+<script is:inline>
+  function followOldIndex() {
+    if (['#fleet','#life'].includes(location.hash)) location.replace('/wiki/'+location.search+location.hash);
   }
-  filters.forEach((b,i)=>b.onclick=()=>filter(i));
-  const modes=document.querySelectorAll<HTMLButtonElement>('.mode button');
-  modes.forEach((b,i)=>b.onclick=()=>{
-    modes.forEach((el,j)=>el.setAttribute('aria-pressed',String(i===j)));
-    document.querySelector('#fleet .cards')!.classList.toggle('list',i===1);
-  });
-  document.querySelectorAll('a[href="/#fleet"]').forEach(a=>a.addEventListener('click',()=>filter(0)));
-  function activeNav(){
-    const current=['#fleet','#life'].includes(location.hash)?'/'+location.hash:'/';
-    document.querySelectorAll('.header nav a').forEach(a=>{
-      if(a.getAttribute('href')===current)a.setAttribute('aria-current','page');
-      else a.removeAttribute('aria-current');
-    });
-  }
-  window.addEventListener('hashchange',activeNav); activeNav();
+  followOldIndex();
+  window.addEventListener('hashchange',followOldIndex);
 </script>
+<style>
+  .arrival{min-height:max(600px,calc(100svh - 80px));isolation:isolate;position:relative;display:flex;align-items:center;background:#07090c}
+  .arrival img,.arrival::before,.arrival::after{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+  .arrival img{object-fit:cover;object-position:center;width:72%;left:auto;z-index:-3}
+  .arrival::before{content:'';background:linear-gradient(90deg,#07090c 28%,#07090cba 41%,transparent 68%),linear-gradient(transparent 65%,#07090cd9);z-index:-2}
+  .arrival::after{content:'';background:url('/stars.svg');mask-image:linear-gradient(90deg,#000,transparent 55%);opacity:.45}
+  h1{font-size:clamp(72px,7.6vw,145px);line-height:.98;margin:.26em 0;letter-spacing:-.055em}
+  em{color:var(--gold)}
+  p{max-width:34ch;font-size:clamp(16px,1.35vw,22px);color:#d8dbe1;text-wrap:balance}
+  .actions,.control,.subject{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+  .actions{gap:22px 30px}
+  .subject{position:absolute;right:var(--gutter);bottom:35px;color:var(--gold)}
+  :global(body:has(.arrival) footer){margin-top:0}
+  @media(max-width:780px){
+    .arrival{align-items:end;min-height:max(680px,calc(100svh - 110px));padding-bottom:55px}
+    .arrival img{width:100%;height:57%;object-position:center}
+    .arrival::before{background:linear-gradient(transparent 22%,#07090c 57%)}
+    .arrival::after{display:none}
+    .subject{top:18px;bottom:auto;font-size:10px}
+    h1{font-size:clamp(56px,12vw,78px)}
+    .actions{gap:15px}
+    .button{padding:12px;gap:8px}
+    .control{gap:4px}
+  }
+</style>

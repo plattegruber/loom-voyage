@@ -2,6 +2,8 @@
 
 An illustrated field guide to the Jovian fleet at [loom.voyage](https://loom.voyage/).
 
+The landing page lives at `/`. The field guide starts at `/wiki/` and existing article URLs stay under `/wiki/<id>/`. The development blog at `/blog/` links to the illustrated asset diaries. Legacy links to `/#fleet` and `/#life` open the corresponding wiki sections.
+
 ## Run locally
 
 Use Node.js 24.22.3 or a compatible newer LTS version.

@@ -1,0 +1,65 @@
+---
+import Layout from '../../components/Layout.astro';
+import Icon from '../../components/Icon.astro';
+import Card from '../../components/Card.astro';
+import {fleet,life,groups,get,link,number} from '../../wiki.js';
+const features=['physalia','collimator','thebe','astronaut'].map(get);
+---
+<Layout title="The Jovian fleet">
+  <section class="hero" aria-label="Featured entries" aria-roledescription="carousel">
+    <div aria-live="polite">
+      {features.map((e,i)=><div class:list={["slide",{megastructure:e.category==="Megastructures"}]} hidden={i>0}>
+        <img class="backdrop" src={e.cover.src} alt={e.cover.alt} loading={i?'lazy':'eager'} fetchpriority={i?'low':'high'}/>
+        <div class="wrap"><div class="intro">
+          <div class="mono kicker">Featured entry <b> / </b> {e.role}</div>
+          <h1 class:list={{long:e.title.length>12}}>{e.id==='physalia'?<>The <em>Physalia</em></>:e.title}</h1>
+          <p>{e.summary}</p>
+          <div class="actions"><a class="button" href={link(e)}>Read entry <Icon name="arrow" size={18}/></a>
+          <a class="film" data-film data-label={e.title} href={e.film}><span><Icon name="play" size={14}/></span>Watch film</a></div>
+        </div></div>
+      </div>)}
+    </div>
+    <div class="wrap switcher">
+      <div class="pager"><span class="mono"><b>01</b> / {number(features.length)}</span>
+        <button aria-label="Previous featured entry"><Icon name="left" size={16}/></button>
+        <button aria-label="Next featured entry"><Icon name="right" size={16}/></button>
+      </div>
+    </div>
+  </section>
+  <section id="fleet" class="wrap">
+    <div class="heading"><h2>Fleet index</h2><span class="mono" id="quantity" aria-live="polite">{fleet.length} entries</span>
+      <div class="mode"><button aria-pressed="true" title="Grid view" aria-label="Grid view"><Icon name="grid" size={17}/></button><button aria-pressed="false" title="List view" aria-label="List view"><Icon name="list" size={18}/></button></div>
+    </div>
+    <div class="filters" role="group" aria-label="Category">
+      {['All',...groups].map((name,i)=><button aria-pressed={i===0?'true':'false'}>{name}</button>)}
+    </div>
+    <div class="cards">{fleet.map(e=><Card entry={e}/>)}</div>
+  </section>
+  <section id="life" class="wrap">
+    <div class="heading"><h2>Life in Loom</h2></div>
+    <div class="cards list">{life.map(e=><Card entry={e}/>)}</div>
+  </section>
+</Layout>
+<script>
+  const slides=[...document.querySelectorAll<HTMLElement>('.slide')];
+  let index=0;
+  document.querySelectorAll<HTMLButtonElement>('.pager button').forEach((b,i)=>b.onclick=()=>{
+    index=(index+(i?1:-1)+slides.length)%slides.length;
+    slides.forEach((s,j)=>s.hidden=index!==j);
+    document.querySelector('.pager b')!.textContent=String(index+1).padStart(2,'0');
+  });
+  const cards=[...document.querySelectorAll<HTMLElement>('#fleet .card')];
+  const filters=[...document.querySelectorAll<HTMLButtonElement>('.filters button')];
+  function filter(i:number){
+    filters.forEach((b,j)=>b.setAttribute('aria-pressed',String(j===i)));
+    cards.forEach(c=>c.hidden=i!==0&&c.dataset.group!==filters[i].textContent);
+    const count=cards.filter(c=>!c.hidden).length;
+    document.querySelector('#quantity')!.textContent=count+(count===1?' entry':' entries');
+  }
+  filters.forEach((b,i)=>b.onclick=()=>filter(i));
+  const modes=document.querySelectorAll<HTMLButtonElement>('.mode button');
+  modes.forEach((b,i)=>b.onclick=()=>{
+    modes.forEach((el,j)=>el.setAttribute('aria-pressed',String(i===j)));
+    document.querySelector('#fleet .cards')!.classList.toggle('list',i===1);
+  });
+</script>
