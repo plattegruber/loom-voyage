@@ -877,6 +877,13 @@
         "title": "One continuous curve",
         "note": "We chose a smooth return at each end of the 46 m magnet. From across the bay the panels form a single loop, with a strip of copper visible along the opening.",
         "alt": "A blockout in Unreal shows pale armour curving around the copper winding. Narrow tile joints cross the face between deeper panel seams, with exposed lattice arms at both ends."
+      },
+      {
+        "id": "construction",
+        "revision": "G03 v01",
+        "title": "A grip for every panel",
+        "note": "We approved 29 removable panels for each magnet. One DT-01 can handle a side panel, but the six wide roof panels each take a pair of drones.",
+        "alt": "A DT-01 sits flush against the pale ceramic armour above the copper winding. The next panel has a matching flat pickup area with a narrow metal rim and clipped corners."
       }
     ]
   }
