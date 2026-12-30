@@ -108,7 +108,7 @@
         "A Welder can finish a joint and leave the bay open to space for months. The lattice is the first delivery. It carries the superconducting magnets that will give the ring its grip on the charged gas from Io.",
         "The crews build each bay in stages. They can test the pipes, inspect the power connections and fit the last plate while the next crew is still welding bare steel. Only a closed ring can widen the catch. Only then do the permanent districts open."
       ],
-      "next": "We approved the ring eight magnet and its supports together in Unreal. The study shows how the parts fit, move and wear across three bays. We’re now comparing designs for the truss that receives the magnet. The truss, hoist, service connections and wider assembly remain provisional. The drones follow a preset path and the ring stays unpowered.",
+      "next": "We approved the ring eight magnet and its supports together in Unreal. The study shows how the parts fit, move and wear across three bays. We chose an open passage through five frames for the truss that receives the magnet. Next we’ll test its proportions beside the coil. The hoist, service connections and wider assembly remain provisional. The drones follow a preset path and the ring stays unpowered.",
       "groups": [
         {
           "name": "Structure",
@@ -121,7 +121,11 @@
             {
               "name": "Lattice and receiver",
               "status": "In progress",
-              "task": "Each truss section arrives separately. One proposal gives a 60 m section eight attachment points for DT-01s. Check how the joints meet around the curve and how a fitter reaches them from the dock. The drones need a clear approach and room to leave once the permanent restraints take the load. Keep the hoist and drone shoes clear of the arms through their full swing."
+              "task": "Each truss section arrives separately. We chose five portal frames with a sheltered walkway at mid-height. The first model will test a 60 m span with eight attachment points for DT-01s. Check the joints around the curve and trace the fitter’s route from the dock to the end pins. The drones need a clear approach and room to leave once the permanent restraints take the load. Keep the hoist and drone shoes clear of the arms through their full swing.",
+              "link": [
+                "/asset-diary/collimator/receiving-truss/#collimator-receiving-truss-direction",
+                "See the truss concept."
+              ]
             }
           ]
         },

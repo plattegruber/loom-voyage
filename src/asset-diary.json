@@ -717,5 +717,21 @@
         "alt": "Pale cover plates bridge the curved rails above a round hub. Short struts meet the ceramic jacket of the copper magnet, with a second hub and arm to the right."
       }
     ]
+  },
+  {
+    "id": "collimator-receiving-truss",
+    "slug": "receiving-truss",
+    "title": "Receiving truss",
+    "entry": "collimator",
+    "subject": "Structure",
+    "approvals": [
+      {
+        "id": "direction",
+        "revision": "G01 v01 B",
+        "title": "A passage through five frames",
+        "note": "We chose five portal frames for the truss concept. A sheltered walkway runs halfway up the span, with a ladder down to the landing where the crew can reach the end joint.",
+        "alt": "Concept of five open steel frames with pale corner panels and amber handrails. A suited figure stands beside a ladder at the open end of the truss."
+      }
+    ]
   }
 ]
