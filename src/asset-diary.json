@@ -759,6 +759,13 @@
         "title": "Brushed alloy in the shadows",
         "note": "Brushed alloy catches the light along the uprights. From the walkway, a crew member can count the frames even in the shadow of the magnet.",
         "alt": "Blue light falls on the brushed metal uprights behind an amber handrail. A ladder climbs past the shaded walkway on the left."
+      },
+      {
+        "id": "acceptance",
+        "revision": "G05 v01",
+        "title": "Until the pins seat",
+        "note": "Eight DT-01s hold the 60 m span against its neighbour until all four pins seat. In the Unreal rehearsal, the drones then lift straight off their pads, leaving the walkway clear below.",
+        "alt": "A DT-01 lifts above the open frames of the receiving truss. Copper coils and their pale supports stand behind the drone."
       }
     ]
   }
