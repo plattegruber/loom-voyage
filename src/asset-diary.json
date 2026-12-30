@@ -921,6 +921,13 @@
         "title": "Open rails and pull handles",
         "note": "This v02 A1 scale study places a suited crew member beside the two-metre parcel. The refined v03 A1 layout keeps the pull handles and leaves a clear path straight up between the upper rails. Small bearing caps expose the jaw shafts below.",
         "alt": "In the v02 A1 scale study, a suited crew member floats beside the open red frame. The ivory cylinder sits above an exposed shaft between two gold catches."
+      },
+      {
+        "id": "construction",
+        "revision": "G03 v04",
+        "title": "One parcel, two sets of catches",
+        "note": "The gold clamps swing clear while the pickup hooks hold the sealed cylinder. In this Unreal frame, the stencil reads P1-0001 on the near side and the same parcel number appears on the far side. The manifolds are in place and the colours are still trial swatches.",
+        "alt": "The parcel marked P1-0001 hangs above the saddle inside the red Skiff frame. The near clamps have folded outwards, exposing the shaft and copper lines."
       }
     ]
   }

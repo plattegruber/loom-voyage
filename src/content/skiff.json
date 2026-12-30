@@ -44,7 +44,7 @@
         "Take this cylinder from Post A to Post B. That is the whole order. The courier needs to know which parcel to collect, where to deliver it and how much it weighs. The reason for sending it stays with the sender.",
         "In the first route trial, two simple posts stand in for the correspondents. Argosy supplies fuel along the way. The cylinder has its own identity and mass. Once the catches close, the pilot has to brake for the weight of the hull, the remaining fuel and the parcel together."
       ],
-      "next": "The 14-metre outline, open rails and pull handles are set. The next pass will detail the moving hardware and the service lines. The transfer film and photographs in the fleet guide show the earlier courier.",
+      "next": "The Skiff has passed its construction review in Unreal. Next we’ll check how light catches the moving fingers and where contact leaves a mark. The transfer film and photographs in the fleet guide show the earlier courier.",
       "groups": [
         {
           "name": "Transfer gear",
@@ -52,7 +52,7 @@
             {
               "name": "Open red cage",
               "status": "In progress",
-              "task": "The upper rails leave the lift path clear. Keep the pull handles accessible and route service lines behind the small fixed caps so the jaw shafts remain visible. Check the saddle and both end joints against the three-metre transfer window.",
+              "task": "The upper rails leave the lift path clear. The pull handles and manifolds are in place. Check that the small bearing caps and service lines stay visible in the shadow of the frame.",
               "link": [
                 "/asset-diary/skiff/courier/#skiff-07-layout",
                 "See the A1 scale study"
@@ -61,7 +61,7 @@
             {
               "name": "Paired gold catches",
               "status": "In progress",
-              "task": "Leave the shaft ends visible. Keep the moving fingers brighter than the brass on the cylinder so the eye can follow them as they swing clear. Check the full 74° sweep with the receiving jaws in place.",
+              "task": "The hooks and clamps move independently. Keep the moving fingers brighter than the brass on the cylinder so the eye can follow their 74° sweep as the parcel changes hands.",
               "link": [
                 "/asset-diary/skiff/courier/#skiff-07-direction",
                 "See the open bearing study"
@@ -70,7 +70,11 @@
             {
               "name": "Dispatch cylinder and seal",
               "status": "In progress",
-              "task": "Keep the removable cylinder two metres long and its end rings clear of the pickup seal. Check that a viewer can follow the same parcel from its seat into the receiving lock."
+              "task": "Both sides of the sealed two-metre cylinder carry the same parcel number. Check that the stencil stays legible as the cylinder rises from the saddle into the lock.",
+              "link": [
+                "/asset-diary/skiff/courier/#skiff-07-construction",
+                "Follow parcel P1-0001 in Unreal"
+              ]
             }
           ]
         },
@@ -108,7 +112,7 @@
             {
               "name": "Coatings and markings",
               "status": "In progress",
-              "task": "Keep the red frame, gold catches and ivory cylinder legible together. Compare the proposed coatings and service marks in hard sun and in the shade of the quay."
+              "task": "The first swatches show the red frame, gold catches and ivory cylinder together. Compare the coatings and service marks in hard sun and in the shade of the quay before settling on a finish."
             },
             {
               "name": "Contact wear",
