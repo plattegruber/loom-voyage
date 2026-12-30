@@ -870,6 +870,13 @@
         "title": "A wrap around both runs",
         "note": "We chose the ceramic wrap for the dock side of the magnet. A narrow rim of copper traces the opening even after the last panel goes on.",
         "alt": "Dock-side drawing of a 46 m magnet. Pale panels surround both runs and leave a slim copper edge inside the long central opening. Open lattice arms flank the ends."
+      },
+      {
+        "id": "silhouette",
+        "revision": "G02 v01 A1",
+        "title": "One continuous curve",
+        "note": "We chose a smooth return at each end of the 46 m magnet. From across the bay the panels form a single loop, with a strip of copper visible along the opening.",
+        "alt": "A blockout in Unreal shows pale armour curving around the copper winding. Narrow tile joints cross the face between deeper panel seams, with exposed lattice arms at both ends."
       }
     ]
   }
