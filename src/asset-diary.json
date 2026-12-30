@@ -768,5 +768,21 @@
         "alt": "A DT-01 lifts above the open frames of the receiving truss. Copper coils and their pale supports stand behind the drone."
       }
     ]
+  },
+  {
+    "id": "collimator-bearing-bridge",
+    "slug": "bearing-bridge",
+    "title": "Bearing bridge",
+    "entry": "collimator",
+    "subject": "Structure",
+    "approvals": [
+      {
+        "id": "direction",
+        "revision": "G01 v01 B",
+        "title": "A stair above a pierced arch",
+        "note": "We chose a curved brace with circular openings and a bronze pin. A separate stair climbs above it to the magnet deck, where the bridge meets two seats.",
+        "alt": "Bridge concept with a suited crew member climbing beside an amber handrail. A pierced steel arch curves up to a bronze pin beneath the copper coil."
+      }
+    ]
   }
 ]

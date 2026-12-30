@@ -108,7 +108,7 @@
         "A Welder can finish a joint and leave the bay open to space for months. The lattice is the first delivery. It carries the superconducting magnets that will give the ring its grip on the charged gas from Io.",
         "The crews build each bay in stages. They can test the pipes, inspect the power connections and fit the last plate while the next crew is still welding bare steel. Only a closed ring can widen the catch. Only then do the permanent districts open."
       ],
-      "next": "We approved the ring eight magnet and its supports together in Unreal. The receiving truss has joined them in the shared kit. We chose five continuous portal frames for each span. Brushed alloy keeps the frames visible in the magnet’s shadow. The crew can clip their tethers to the eyes below the walkway lamps. Next we’ll design the bearing bridge as a separate component. It must detach from the truss and give the crew a route to the magnet deck. The hoist and long service runs remain open. The ring stays unpowered.",
+      "next": "We approved the ring eight magnet and its supports together in Unreal. The receiving truss has joined them in the shared kit. We chose five continuous portal frames for each span. Brushed alloy keeps the frames visible in the magnet’s shadow. The crew can clip their tethers to the eyes below the walkway lamps. We chose a pierced arch for the bearing bridge. A separate stair climbs from the truss walkway to the magnet deck. Next we’ll test whether the crew can remove the lower brace. The hoist and long service runs remain open. The ring stays unpowered.",
       "groups": [
         {
           "name": "Structure",
@@ -130,10 +130,10 @@
             {
               "name": "Bearing bridge",
               "status": "In progress",
-              "task": "The bridge needs to carry the crew from the sheltered truss walkway to the magnet deck. We’ll compare routes and check how a fitter can reach and release the joint at the truss. The route and fastening method are still open.",
+              "task": "The bridge concept has two seats at the magnet deck and a bronze pin at the head of the arch. A separate stair gives the crew a way up. The bridge must detach from the truss. We still need to check the dimensions and see whether the pin can slide out sideways and the lower brace can come away clear of the stair.",
               "link": [
-                "/asset-diary/collimator/receiving-truss/#collimator-receiving-truss-finish",
-                "See where the crew starts."
+                "/asset-diary/collimator/bearing-bridge/#collimator-bearing-bridge-direction",
+                "See the pierced arch concept."
               ]
             }
           ]
