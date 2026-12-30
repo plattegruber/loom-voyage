@@ -7,7 +7,7 @@ import Wordmark from './Wordmark.astro';
 import {entries,link,thumb,get} from '../wiki.js';
 const {title,description='An illustrated wiki of the Jovian fleet, its crews, and the megastructures they build above Jupiter.',image=get('physalia').cover.src}=Astro.props;
 const path=Astro.url.pathname;
-const nav=[['Wiki','/wiki/'],['Gallery','/gallery/'],['Films','/films/'],['Blog','/blog/'],['Mission Control','https://control.loom.voyage/']];
+const nav=[['Wiki','/wiki/'],['Gallery','/gallery/'],['Films','/films/'],['Blog','/blog/'],['Roadmap','/roadmap/'],['Mission Control','https://control.loom.voyage/']];
 const active=path.startsWith('/wiki/')?'/wiki/':path.startsWith('/asset-diary/')?'/blog/':path;
 const search=entries.map(e=>({title:e.title,role:e.role,url:link(e),img:thumb(e),
   text:[e.title,e.category,e.role,e.summary,e.size,...e.facts.flatMap(f=>[f.key,f.value]),...e.sections.flatMap(s=>[
