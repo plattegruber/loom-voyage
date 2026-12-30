@@ -19,6 +19,10 @@ export const universal = [
 ];
 
 const rules = {
+  dredger: [
+    ['Protect the mirrors', 'Let the sail take its colour from the sky and Jupiter. Check the reflection both across the spread wing and along one strip as it clears its guides.'],
+    ['Show the years outside', 'Compare each exposed cover and pod with the surfaces under its clamps. Keep old paint in sheltered seams and polished metal where moving parts touch.']
+  ],
   skiff: [
     ['Keep the courier recognisable', 'Preserve the short barrel, open red cage and long, thin solar fin. Keep the space above the saddle clear so the empty courier has a distinct outline.'],
     ['Follow one cylinder', 'Leave the middle of the pod visible between the gold catches. Show the receiving jaws take hold before the fingers swing clear.']
