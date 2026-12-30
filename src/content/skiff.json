@@ -4,7 +4,7 @@
   "category": "Couriers & crew",
   "role": "Mail courier",
   "size": "14 m",
-  "summary": "The Skiff brings a single sealed message to Physalia. For half a second the ship and the mail lock both hold it.",
+  "summary": "The Skiff carries one sealed dispatch at a time. For half a second the courier and the receiving lock both hold the same cylinder.",
   "cover": {
     "src": "/media/skiff/skiff.webp",
     "alt": "A red cage surrounds the ivory dispatch cylinder at the root of a long solar fin."
@@ -36,6 +36,89 @@
     }
   ],
   "sections": [
+    {
+      "kind": "design-notes",
+      "heading": "A sealed delivery",
+      "edition": "Skiff 07",
+      "paragraphs": [
+        "Take this cylinder from Post A to Post B. That is the whole order. The courier needs to know which parcel to collect, where to deliver it and how much it weighs. The reason for sending it stays with the sender.",
+        "In the first route trial, two simple posts stand in for the correspondents. Argosy supplies fuel along the way. The cylinder has its own identity and mass. Once the catches close, the pilot has to brake for the weight of the hull, the remaining fuel and the parcel together."
+      ],
+      "next": "The refit keeps the 14-metre outline. First we’ll check that the occupied and empty cage read differently from across the quay. The transfer film and photographs in the fleet guide show the earlier courier.",
+      "groups": [
+        {
+          "name": "Transfer gear",
+          "parts": [
+            {
+              "name": "Open red cage",
+              "status": "In progress",
+              "task": "Keep the two beams outside the lift path. Check the saddle and the joints at each end against the full three-metre transfer window.",
+              "link": [
+                "/wiki/skiff/#clear-to-lift",
+                "See the empty saddle"
+              ]
+            },
+            {
+              "name": "Paired gold catches",
+              "status": "In progress",
+              "task": "Keep both shafts and the four fingers on their existing pivots. Check the full 74° swing with the receiving jaws already gripping the centre.",
+              "link": [
+                "/wiki/skiff/#film",
+                "Watch the transfer"
+              ]
+            },
+            {
+              "name": "Dispatch cylinder and seal",
+              "status": "In progress",
+              "task": "Keep the removable cylinder two metres long and its end rings clear of the pickup seal. Check that a viewer can follow the same parcel from its seat into the receiving lock."
+            }
+          ]
+        },
+        {
+          "name": "Flight hardware",
+          "parts": [
+            {
+              "name": "Drive drum and brake jets",
+              "status": "In progress",
+              "task": "Keep the thrust axes and the fuel connection in place. Check that the forward jets have a clear path and the filling head can still reach the gold band.",
+              "link": [
+                "/wiki/skiff/#post-01",
+                "See the Argosy coupling"
+              ]
+            },
+            {
+              "name": "Antenna mast",
+              "status": "In progress",
+              "task": "Preserve the thin profile above the drum. Check the foot and cable route up close and the clearance to the pickup gear when the cylinder lifts."
+            },
+            {
+              "name": "Eight-panel solar fin",
+              "status": "In progress",
+              "task": "Keep the long fin and its eight divisions. Check the root joint against the back of the cage and the panel spacing in a glancing view.",
+              "link": [
+                "/wiki/skiff/#eight-panels-astern",
+                "See the fin beside a crew member"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Service finishes",
+          "parts": [
+            {
+              "name": "Coatings and markings",
+              "status": "In progress",
+              "task": "Keep the red frame, gold catches and ivory cylinder legible together. Compare the proposed coatings and service marks in hard sun and in the shade of the quay."
+            },
+            {
+              "name": "Contact wear",
+              "status": "In progress",
+              "task": "Trace where the fingers meet the end rings and where the pod settles into its saddle. Check those contact patches against the unworn paint behind the guards."
+            }
+          ]
+        }
+      ]
+    },
     {
       "heading": "The transfer",
       "paragraphs": [

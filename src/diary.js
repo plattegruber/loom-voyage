@@ -19,6 +19,10 @@ export const universal = [
 ];
 
 const rules = {
+  skiff: [
+    ['Keep the courier recognisable', 'Preserve the short barrel, open red cage and long, thin solar fin. Keep the space above the saddle clear so the empty courier has a distinct outline.'],
+    ['Follow one cylinder', 'Leave the middle of the pod visible between the gold catches. Show the receiving jaws take hold before the fingers swing clear.']
+  ],
   collimator: [
     ['Frame the magnet', 'Leave daylight between the lattice and the coil at the open end. Keep the outline of the winding clear of pipework and handrails when viewed along the ring.'],
     ['Carry the services through', 'Follow a cold line or a power rail across the joint between bays. Give it a visible connection, a support on each side and room for the crew to reach the fitting.'],
