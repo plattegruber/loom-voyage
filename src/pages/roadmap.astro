@@ -4,12 +4,12 @@ import Icon from '../components/Icon.astro';
 
 const stops = [
   {
-    id:'first-contact', short:'Argosy', name:'First contact', status:'In progress',
-    lead:'Eight Skiffs call for fuel. Argosy has six hangars. Follow Skiff 07, the first in line outside the quay.',
-    story:'Mission Control already keeps the queue in Elixir. Unreal has its own working harbour. We’re connecting them through Actor Sync. The watch will assign the berth. Unreal will confirm when the ship has physically cleared it.',
-    test:'Restart Unreal while a ship is leaving. The watch must keep running, the fuel must transfer once and Skiff 07 must wait until the lane is clear.',
+    id:'first-contact', short:'Argosy', name:'First contact', status:'Complete',
+    lead:'Skiff 07 is first in line. All six hangars are occupied. What happens if the lights go out?',
+    story:'Eight mail Skiffs carry parcels between two posts. When fuel runs low, a pilot diverts to Argosy with the parcel still aboard. Loom reserves a hangar. Unreal flies the approach and reports when the lane is clear.',
+    test:'We stopped Unreal while Skiff 01 was braking. The next bay kept pumping. We dropped the docking receipt and interrupted departure. The parcel stayed aboard, Argosy supplied 49.949 kg once, and 07 got H01 after 01 cleared the lane.',
     image:'/media/skiff/alongside.webp', alt:'A red mail Skiff alongside a service arm above Jupiter.',
-    film:'/films/skiff.mp4', filmTitle:'The mail Skiff', href:'https://control.loom.voyage/', link:'Open Mission Control'
+    film:'/films/skiff.mp4', filmTitle:'The mail Skiff', href:'https://control.loom.voyage/map/1', link:'Follow the fleet in Mission Control'
   },
   {
     id:'refinery', short:'Fuel', name:'The living refinery', status:'Next',
@@ -38,7 +38,7 @@ const stops = [
   {
     id:'broadcast', short:'Broadcast', name:'Go live', status:'Launch goal',
     lead:'Open Loom over coffee. Come back after lunch. See what changed while you were away.',
-    story:'The first broadcast will follow Argosy and Ashgrove on one shared clock. The fleet will keep working whether anyone is watching or not. Mission Control will let you investigate the decisions behind the picture.',
+    story:'The first broadcast will follow Argosy and Ashgrove on one shared clock. The fleet will keep working whether anyone is watching or not. Mission Control lets you investigate the decisions behind the picture.',
     test:'Keep a private broadcast running through a shift and an engine restart. Show viewers when the camera is offline, then pick up the same world when it returns.',
     image:'/media/argosy/66/loom.webp', alt:'Argosy, Physalia and the rings of the Collimator share the sky over Jupiter.',
     href:'/films/', link:'Watch the existing films'
@@ -52,7 +52,7 @@ const stops = [
       <div class="kicker mono">Development · The first broadcast</div>
       <h1>Roadmap</h1>
       <p>We’re building a world that keeps running when the cameras go dark. It starts with a little red ship waiting for fuel.</p>
-      <a class="button" href="#first-contact">Follow Skiff 07 <Icon name="arrow" size={18}/></a>
+      <a class="button" href="#refinery">Meet the living refinery <Icon name="arrow" size={18}/></a>
     </div>
   </section>
   <div class="wrap">
@@ -72,7 +72,7 @@ const stops = [
           <img src={s.image} alt={s.alt} width="1600" height="900" loading={i?'lazy':'eager'}/>
           <span><Icon name="play" size={16}/>Film study · {s.filmTitle}</span>
         </a> : <img src={s.image} alt={s.alt} width="1600" height="900" loading="lazy"/>}
-        <div class="test"><div class="mono">The test</div><p>{s.test}</p></div>
+        <div class="test"><div class="mono">{s.status==='Complete'?'Result':'The test'}</div><p>{s.test}</p></div>
       </div>
     </section>)}
     <section class="later">
@@ -96,8 +96,8 @@ const stops = [
   .track a{position:relative;font-size:15px;color:var(--dim);display:flex;gap:10px;align-items:baseline;padding:29px 0 12px}
   .track i{position:absolute;background:var(--bg);top:0;left:0;width:11px;height:11px;border:1px solid #838894;border-radius:100%;box-shadow:0 0 0 6px var(--bg)}
   .track a:last-child i{left:auto;right:0}
-  .track a:first-child i,.track a:hover i{background:var(--gold);border-color:var(--gold)}
-  .track a:first-child,.track a:hover,.stage,.more,.later a{color:var(--gold)}
+  .track a[href="#refinery"] i,.track a:hover i{background:var(--gold);border-color:var(--gold)}
+  .track a[href="#refinery"],.track a:hover,.stage,.more,.later a{color:var(--gold)}
   .stop,.later{display:grid;grid-template-columns:40% 52%;gap:8%;align-items:center;padding:clamp(50px,6vw,98px) 0}
   .stop+.stop,.later{border-top:1px solid var(--line)}
   .stop:target .stage{display:flex;align-items:center;gap:10px}
