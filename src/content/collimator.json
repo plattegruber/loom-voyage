@@ -108,7 +108,7 @@
         "A Welder can finish a joint and leave the bay open to space for months. The lattice is the first delivery. It carries the superconducting magnets that will give the ring its grip on the charged gas from Io.",
         "The crews build each bay in stages. They can test the pipes, inspect the power connections and fit the last plate while the next crew is still welding bare steel. Only a closed ring can widen the catch. Only then do the permanent districts open."
       ],
-      "next": "We approved the ring eight magnet and its supports together in Unreal. The receiving truss has joined them in the shared kit. We chose five continuous portal frames for each span. Brushed alloy keeps the frames visible in the magnet’s shadow. The crew can clip their tethers to the eyes below the walkway lamps. We chose a pierced arch for the bearing bridge. A separate stair climbs from the truss walkway to the magnet deck. We settled on five round openings in the lower brace. We approved the bridge construction, including the sliding locks and the hinged crew gate. We chose gunmetal for the bridge’s structural faces. The nickel rims stand out against the dark arch. We accepted the B1 bearing bridge in Unreal. From the foot of the crew stair, you can see the stars between the copper magnets. We chose an overhead route for the insulated supply and return lines. Open forks support the pair. From the stair landing, the pale satin jackets stand out against the graphite saddles. Staggering the compensators leaves room for tools at both joints. We approved the installed lines and the motion of both jumpers in Unreal. We’re reviewing the ten remaining components together across three magnet bays. We’ll check the proposed locations against the magnet lift path and crew routes. Electrical tests stay local. The ring stays unpowered.",
+      "next": "We approved the ring eight magnet and its supports together in Unreal. The receiving truss has joined them in the shared kit. We chose five continuous portal frames for each span. Brushed alloy keeps the frames visible in the magnet’s shadow. The crew can clip their tethers to the eyes below the walkway lamps. We chose a pierced arch for the bearing bridge. A separate stair climbs from the truss walkway to the magnet deck. We settled on five round openings in the lower brace. We approved the bridge construction, including the sliding locks and the hinged crew gate. We chose gunmetal for the bridge’s structural faces. The nickel rims stand out against the dark arch. We accepted the B1 bearing bridge in Unreal. From the foot of the crew stair, you can see the stars between the copper magnets. We chose an overhead route for the insulated supply and return lines. Open forks support the pair. From the stair landing, the pale satin jackets stand out against the graphite saddles. Staggering the compensators leaves room for tools at both joints. We approved the installed lines and the motion of both jumpers in Unreal. We’re reviewing the ten remaining components together across three magnet bays. The layout is set for review in Unreal. We still need to check moving parts and crew routes. The ring stays unpowered and takes no part in the catch.",
       "groups": [
         {
           "name": "Structure",
@@ -116,7 +116,7 @@
             {
               "name": "Pilot cable and carriage",
               "status": "In progress",
-              "task": "Try a carriage rail on the outer face of the receiving truss, with the pilot cable just beyond it. Check that the carriage grips the next rail before it releases the last one."
+              "task": "Two rollers straddle the taut pilot cable along the receiving truss. The carriage has two offset grips so one can cross the rail splice while the other holds. Check the handover at each joint."
             },
             {
               "name": "Lattice and receiver",
@@ -176,7 +176,7 @@
             {
               "name": "Refrigeration plant",
               "status": "In progress",
-              "task": "Test a fixed skid on the service side of the middle bay, just below the insulated lines. Check that the crew can slide out a cooler without blocking the walkway."
+              "task": "A low pump bench on a fixed skid keeps the opening in the copper magnet visible. The pump slides out beneath two taps on the service side of the middle bay. Check the upper connection and the drawer stops."
             }
           ]
         },
@@ -186,12 +186,12 @@
             {
               "name": "Busbars and switches",
               "status": "In progress",
-              "task": "Try a pair of insulated busbars across all three bays on the opposite side of the magnets from the cooling plant. Check whether a switch at the centre can isolate one section for service."
+              "task": "Across the magnet from the cooling bench, two insulated busbars feed the middle bay. Two switch blades pivot separately to isolate the test circuit. The blades still need more room to swing."
             },
             {
               "name": "Circuit tests",
               "status": "In progress",
-              "task": "Try a test socket and an amber indicator beside the switch in the middle bay. Check that the crew can see which local circuit is under test while the ring stays unpowered."
+              "task": "A plug slides into the test socket in the middle bay. The amber test lamp is the only light that comes on. It shows local contact. Check that it goes dark when the crew withdraws the plug."
             }
           ]
         },
@@ -201,7 +201,7 @@
             {
               "name": "Radiator panels",
               "status": "In progress",
-              "task": "Test folding panels on the outer edge of the refrigeration skid. Check the full swing against the bridge, the magnet lift path and the flight lanes."
+              "task": "Two banks of panels fold independently like concertinas beside the refrigeration skid. Coolant tubes turn back at each hinge. Check the hinge clearances as the panels unfold beyond the deck."
             }
           ]
         },
@@ -211,12 +211,12 @@
             {
               "name": "Outer plates",
               "status": "In progress",
-              "task": "Try removable plates over the busbars on the electrical side of each bay. Leave the joints between bays exposed for inspection and check the space beside the dock."
+              "task": "Shallow protective plates cover the busbars along the electrical side of each bay. They stop short of both ends so the crew can inspect the joints. Check tool access beside the dock."
             },
             {
               "name": "Inspection hatches",
               "status": "In progress",
-              "task": "Test a hatch in the plate over the local test switch. Check that the crew can reach the socket and withdraw the plug without blocking the walkway."
+              "task": "The locks withdraw before the two shutter leaves slide over the fixed panels on either side of the test point. Allow more clearance in the guides and check that the shutter closes over the stowed plug."
             }
           ]
         },
@@ -226,17 +226,17 @@
             {
               "name": "Travelling camp",
               "status": "In progress",
-              "task": "Try two tracks beneath the deck on the electrical side. Move the camp from a neighbouring bay to the middle berth and check that it clears the dock and the next delivery."
+              "task": "A train of pressure drums hangs from two tracks under the deck. The camp cleared the dock after we widened the floor opening. Check headroom where the crew steps across to the deck."
             },
             {
               "name": "Service docks and passages",
               "status": "In progress",
-              "task": "Test a fixed dock beside the camp’s middle berth. Check that the seal retracts for a passing camp and trace the crew route up to the coil support and switch."
+              "task": "An enclosed gallery runs through the fixed dock at the middle berth. The seal extends only after the camp arrives. The inner hatch stays shut. Check that the steps leave the walking lane clear."
             },
             {
               "name": "Permanent districts",
               "status": "In progress",
-              "task": "Try a separate district extending inward from the paired foundations below the middle bay. Check the view from Old Town with the camp lit and the district windows dark."
+              "task": "Five stepped towers extend inward from the higher pair of foundations, separate from the travelling camp. The district stays empty and unlit. Check the outline of the towers from Old Town with the camp lights on."
             }
           ]
         }
