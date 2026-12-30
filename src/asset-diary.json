@@ -847,6 +847,13 @@
         "title": "Pale satin jackets",
         "note": "From the stair landing, broad reflections on the satin jackets keep the far line distinct from the graphite saddles. Opposing chevrons show which way each line flows.",
         "alt": "Two pale satin pipes pass in front of a copper magnet. A dark chevron points left on the upper pipe and right on the lower one beside staggered black bellows with narrow orange bands."
+      },
+      {
+        "id": "acceptance",
+        "revision": "G05 v01",
+        "title": "Two removable jumpers",
+        "note": "We approved the installed lines and their service motion in Unreal. The return jumper releases a quarter of a second after the supply jumper, then both slide back and lock.",
+        "alt": "Two curved silver jumpers connect the pale insulated lines to a copper magnet. Dark forked supports hold the lines above a walkway with an amber handrail."
       }
     ]
   }

@@ -108,7 +108,7 @@
         "A Welder can finish a joint and leave the bay open to space for months. The lattice is the first delivery. It carries the superconducting magnets that will give the ring its grip on the charged gas from Io.",
         "The crews build each bay in stages. They can test the pipes, inspect the power connections and fit the last plate while the next crew is still welding bare steel. Only a closed ring can widen the catch. Only then do the permanent districts open."
       ],
-      "next": "We approved the ring eight magnet and its supports together in Unreal. The receiving truss has joined them in the shared kit. We chose five continuous portal frames for each span. Brushed alloy keeps the frames visible in the magnet’s shadow. The crew can clip their tethers to the eyes below the walkway lamps. We chose a pierced arch for the bearing bridge. A separate stair climbs from the truss walkway to the magnet deck. We settled on five round openings in the lower brace. We approved the bridge construction, including the sliding locks and the hinged crew gate. We chose gunmetal for the bridge’s structural faces. The nickel rims stand out against the dark arch. We accepted the B1 bearing bridge in Unreal. From the foot of the crew stair, you can see the stars between the copper magnets. We chose an overhead route for the insulated supply and return lines. Open forks support the pair. From the stair landing, the pale satin jackets stand out against the graphite saddles. Staggering the compensators leaves room for tools at both joints. The hoist and the other service runs remain open. The ring stays unpowered.",
+      "next": "We approved the ring eight magnet and its supports together in Unreal. The receiving truss has joined them in the shared kit. We chose five continuous portal frames for each span. Brushed alloy keeps the frames visible in the magnet’s shadow. The crew can clip their tethers to the eyes below the walkway lamps. We chose a pierced arch for the bearing bridge. A separate stair climbs from the truss walkway to the magnet deck. We settled on five round openings in the lower brace. We approved the bridge construction, including the sliding locks and the hinged crew gate. We chose gunmetal for the bridge’s structural faces. The nickel rims stand out against the dark arch. We accepted the B1 bearing bridge in Unreal. From the foot of the crew stair, you can see the stars between the copper magnets. We chose an overhead route for the insulated supply and return lines. Open forks support the pair. From the stair landing, the pale satin jackets stand out against the graphite saddles. Staggering the compensators leaves room for tools at both joints. We approved the installed lines and the motion of both jumpers in Unreal. The hoist and the other service runs remain open. The ring stays unpowered.",
       "groups": [
         {
           "name": "Structure",
@@ -166,11 +166,11 @@
           "parts": [
             {
               "name": "Insulated lines",
-              "status": "In progress",
-              "task": "The two overhead lines cross three magnet bays on A2 open forks. Each fork carries a shaped seat with split liners. We staggered the compensators so the crew can reach the tie studs at both seams. Keyed pipe sections come out separately at each magnet. We chose pale satin jackets and graphite saddles. Opposing chevrons mark supply and return. We still need to tone down the wear around the amber lock plate, check tool access from above and test the release. The lifting rig, working ports, pressure tests and controls remain open.",
+              "status": "Approved",
+              "task": "One reusable module carries the overhead supply and return lines across three magnet bays. Graphite saddles on A2 open forks hold the pale satin jackets. Opposing chevrons mark the flow. Staggered compensators leave room for tools at both seams. We checked tool clearance and tested both removable jumpers in Unreal. The return releases a quarter of a second after the supply, then both slide back and lock. The refrigeration plant and lifting rig are separate components.",
               "link": [
-                "/asset-diary/collimator/insulated-lines/#collimator-insulated-lines-finish",
-                "See the satin jackets and chevrons."
+                "/asset-diary/collimator/insulated-lines/#collimator-insulated-lines-acceptance",
+                "See the installed lines and jumpers."
               ]
             },
             {
