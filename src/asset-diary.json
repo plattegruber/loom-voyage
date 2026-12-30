@@ -833,6 +833,13 @@
         "title": "An open fork beneath the lines",
         "note": "We chose the open fork silhouette for the pipe supports. A triangular gap repeats beneath the lower pipe all the way along the deck.",
         "alt": "Unreal blockout of two pale pipes on forked supports with triangular openings. Two elbows curve towards the copper magnet above an amber handrail."
+      },
+      {
+        "id": "construction",
+        "revision": "G03 v01 A2",
+        "title": "Staggered compensators",
+        "note": "We staggered the two compensators to give the crew room to reach the tie studs on both lines.",
+        "alt": "Two pale pipes cross an open fork in front of the copper magnet. The ribbed joint on the upper pipe sits to the right of the lower one, with slim studs spanning each set of bellows."
       }
     ]
   }
