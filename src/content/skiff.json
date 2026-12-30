@@ -44,7 +44,7 @@
         "Take this cylinder from Post A to Post B. That is the whole order. The courier needs to know which parcel to collect, where to deliver it and how much it weighs. The reason for sending it stays with the sender.",
         "In the first route trial, two simple posts stand in for the correspondents. Argosy supplies fuel along the way. The cylinder has its own identity and mass. Once the catches close, the pilot has to brake for the weight of the hull, the remaining fuel and the parcel together."
       ],
-      "next": "The Skiff has passed its construction review in Unreal. Next we’ll check how light catches the moving fingers and where contact leaves a mark. The transfer film and photographs in the fleet guide show the earlier courier.",
+      "next": "The finish is set. For the final live review in Unreal, watch the gold fingers against the dark saddle as the parcel lifts. The transfer film and photographs in the fleet guide show the earlier courier.",
       "groups": [
         {
           "name": "Transfer gear",
@@ -112,12 +112,16 @@
             {
               "name": "Coatings and markings",
               "status": "In progress",
-              "task": "The first swatches show the red frame, gold catches and ivory cylinder together. Compare the coatings and service marks in hard sun and in the shade of the quay before settling on a finish."
+              "task": "Dark pockets beneath the saddle separate the gold moving parts from the frame. Check the markings in motion as the cage passes from hard sunlight into the shade of the quay.",
+              "link": [
+                "/asset-diary/skiff/courier/#skiff-07-finish",
+                "See the approved finish"
+              ]
             },
             {
               "name": "Contact wear",
               "status": "In progress",
-              "task": "Keep the seals dark and polish the faces that touch the parcel. Check where the fingers meet the end rings and where the cylinder settles into its saddle."
+              "task": "Keep wear light across the broad red faces. Leave the seals dark and the contact surfaces polished. In the live transfer, check the highlights where the fingers meet the end rings."
             }
           ]
         }
