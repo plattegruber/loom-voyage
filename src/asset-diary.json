@@ -782,6 +782,13 @@
         "title": "A stair above a pierced arch",
         "note": "We chose a curved brace with circular openings and a bronze pin. A separate stair climbs above it to the magnet deck, where the bridge meets two seats.",
         "alt": "Bridge concept with a suited crew member climbing beside an amber handrail. A pierced steel arch curves up to a bronze pin beneath the copper coil."
+      },
+      {
+        "id": "blockout",
+        "revision": "G02 v01 B1",
+        "title": "Five openings in the arch",
+        "note": "Five round openings follow the curve of the lower brace. The broad ribs between them keep the outline easy to follow even where one arch overlaps the next.",
+        "alt": "Unreal blockout of a rising stair above a curved brace with five round openings. A second arch is visible behind it."
       }
     ]
   }
