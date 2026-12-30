@@ -752,6 +752,13 @@
         "title": "Two lines beside the ram",
         "note": "The two pipes stay fixed as the amber collar travels along the slide. The clamp screws face outwards so a fitter can reach them with a socket.",
         "alt": "Two silver pipes bend around a telescoping ram. Clamps secure the pipes alongside the slide, between the bolted end cap and the truss frame."
+      },
+      {
+        "id": "finish",
+        "revision": "G04 v01 A",
+        "title": "Brushed alloy in the shadows",
+        "note": "Brushed alloy catches the light along the uprights. From the walkway, a crew member can count the frames even in the shadow of the magnet.",
+        "alt": "Blue light falls on the brushed metal uprights behind an amber handrail. A ladder climbs past the shaded walkway on the left."
       }
     ]
   }
