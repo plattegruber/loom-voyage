@@ -900,5 +900,21 @@
         "alt": "A cream ceramic shell surrounds the central magnet above the dock. Two drones climb away against Jupiter, with the next copper winding exposed on the right."
       }
     ]
+  },
+  {
+    "id": "skiff-07",
+    "slug": "courier",
+    "title": "Skiff 07",
+    "entry": "skiff",
+    "subject": "Mail courier",
+    "approvals": [
+      {
+        "id": "direction",
+        "revision": "G01 v01 A",
+        "title": "Open bearings",
+        "note": "The two lower corners stay open so the eye can follow each finger down to its shaft as the parcel lifts. This sketch sets the direction for the refit. The 01 stencil is a study marking.",
+        "alt": "A side diagram of the red cage shows two gold fingers holding an ivory cylinder. Both lower bearing caps are visible beside the saddle."
+      }
+    ]
   }
 ]

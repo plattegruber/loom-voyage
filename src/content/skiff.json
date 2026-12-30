@@ -44,7 +44,7 @@
         "Take this cylinder from Post A to Post B. That is the whole order. The courier needs to know which parcel to collect, where to deliver it and how much it weighs. The reason for sending it stays with the sender.",
         "In the first route trial, two simple posts stand in for the correspondents. Argosy supplies fuel along the way. The cylinder has its own identity and mass. Once the catches close, the pilot has to brake for the weight of the hull, the remaining fuel and the parcel together."
       ],
-      "next": "The refit keeps the 14-metre outline. First we’ll check that the occupied and empty cage read differently from across the quay. The transfer film and photographs in the fleet guide show the earlier courier.",
+      "next": "The refit keeps the 14-metre outline. The first decision is to leave the bearings exposed so the eye can follow a catch all the way down to its shaft. The transfer film and photographs in the fleet guide show the earlier courier.",
       "groups": [
         {
           "name": "Transfer gear",
@@ -52,7 +52,7 @@
             {
               "name": "Open red cage",
               "status": "In progress",
-              "task": "Keep the two beams outside the lift path. Check the saddle and the joints at each end against the full three-metre transfer window.",
+              "task": "Leave daylight between the red beams and the moving arms. Route the service lines behind the fixed bearing caps. Check the saddle and both end joints against the three-metre transfer window.",
               "link": [
                 "/wiki/skiff/#clear-to-lift",
                 "See the empty saddle"
@@ -61,10 +61,10 @@
             {
               "name": "Paired gold catches",
               "status": "In progress",
-              "task": "Keep both shafts and the four fingers on their existing pivots. Check the full 74° swing with the receiving jaws already gripping the centre.",
+              "task": "Leave the shaft ends visible. Keep the moving fingers brighter than the brass on the cylinder so the eye can follow them as they swing clear. Check the full 74° sweep with the receiving jaws in place.",
               "link": [
-                "/wiki/skiff/#film",
-                "Watch the transfer"
+                "/asset-diary/skiff/courier/#skiff-07-direction",
+                "See the open bearing study"
               ]
             },
             {
@@ -113,7 +113,7 @@
             {
               "name": "Contact wear",
               "status": "In progress",
-              "task": "Trace where the fingers meet the end rings and where the pod settles into its saddle. Check those contact patches against the unworn paint behind the guards."
+              "task": "Keep the seals dark and polish the faces that touch the parcel. Check where the fingers meet the end rings and where the cylinder settles into its saddle."
             }
           ]
         }
