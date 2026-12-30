@@ -108,7 +108,7 @@
         "A Welder can finish a joint and leave the bay open to space for months. The lattice is the first delivery. It carries the superconducting magnets that will give the ring its grip on the charged gas from Io.",
         "The crews build each bay in stages. They can test the pipes, inspect the power connections and fit the last plate while the next crew is still welding bare steel. Only a closed ring can widen the catch. Only then do the permanent districts open."
       ],
-      "next": "We approved the ring eight magnet and its supports together in Unreal. The receiving truss has now joined them in the shared kit. We chose five continuous portal frames for each span. The crew can clip their tethers to the eyes below the walkway lamps. Brushed alloy keeps the frames visible in the magnet’s shadow. We rehearsed the release of the drones once the pins seat. The hoist, bearing bridge and long service runs remain open. The ring stays unpowered.",
+      "next": "We approved the ring eight magnet and its supports together in Unreal. The receiving truss has joined them in the shared kit. We chose five continuous portal frames for each span. Brushed alloy keeps the frames visible in the magnet’s shadow. The crew can clip their tethers to the eyes below the walkway lamps. Next we’ll design the bearing bridge as a separate component. It must detach from the truss and give the crew a route to the magnet deck. The hoist and long service runs remain open. The ring stays unpowered.",
       "groups": [
         {
           "name": "Structure",
@@ -125,6 +125,15 @@
               "link": [
                 "/asset-diary/collimator/receiving-truss/#collimator-receiving-truss-acceptance",
                 "See the drones lift clear."
+              ]
+            },
+            {
+              "name": "Bearing bridge",
+              "status": "In progress",
+              "task": "The bridge needs to carry the crew from the sheltered truss walkway to the magnet deck. We’ll compare routes and check how a fitter can reach and release the joint at the truss. The route and fastening method are still open.",
+              "link": [
+                "/asset-diary/collimator/receiving-truss/#collimator-receiving-truss-finish",
+                "See where the crew starts."
               ]
             }
           ]
