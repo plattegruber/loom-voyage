@@ -921,6 +921,41 @@
           "title": "Sheltered galleries",
           "note": "We chose deep sills that group the warm windows into bands on approach. Up close, the separate panes, hatch and walkway show the size of the inhabited terrace.",
           "alt": "Recessed groups of warm windows flank a hatch on a dark terrace, with a narrow ochre guardrail along the maintenance walk."
+        },
+        {
+          "id": "gallery-ribs",
+          "revision": "G02 v06 R3-A",
+          "title": "Gallery ribs",
+          "note": "The windows disappear behind branching supports that reach from the deck to the hull overhead. We chose this gallery and its grouped lights as the starting point for the next frontage.",
+          "alt": "Two branching steel ribs stand in front of seven stepped bands of warm windows, with narrow walkways crossing the face of the gallery."
+        },
+        {
+          "id": "adjoining-galleries",
+          "revision": "G02 v07 N2-A",
+          "title": "Across the pier",
+          "note": "The left gallery branches high and the right one splits near the deck. Matching windows and crew hatches carry the same sense of scale across the pier.",
+          "alt": "Two inhabited terraces share a broad central pier. A long diagonal reaches from the right gallery to the pier above three steel feet."
+        },
+        {
+          "id": "gallery-frame",
+          "revision": "G02 v08 K2-A",
+          "title": "Gallery framework",
+          "note": "Open braces interrupt the plates above and below both galleries. A line of tiny inspection lights under the upper girder helps show how far the frame stretches.",
+          "alt": "Three sloping steel piers flank two illuminated terraces. Broad girders above and below the windows alternate between fitted panels and open braces."
+        },
+        {
+          "id": "district-windows",
+          "revision": "G02 v09 D2b",
+          "title": "District windows",
+          "note": "The small windows of the two central galleries now set the scale for all fourteen tiers. Groups of one to three rows carry the lights across the piers and around the curve of the hull.",
+          "alt": "Warm windows fill the stepped terraces around two braced galleries. A broad pale flyover curves below them."
+        },
+        {
+          "id": "flyover",
+          "revision": "G02 v10 F3",
+          "title": "The flyover below Tier 04",
+          "note": "The fine line below the upper rim resolves into a maintenance walkway on approach. Three hatches, each 2.40 m high, give a sense of the distance across the seven sections of hull.",
+          "alt": "A narrow walkway with railings and pipes runs above pale panels and deep diagonal braces. A ship appears beyond the curve."
       }
     ]
   },
