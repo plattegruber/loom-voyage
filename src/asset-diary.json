@@ -914,6 +914,13 @@
         "title": "Split Harbour",
         "note": "We chose Split Harbour as the North Star for Old Town. The terraces rise above the repair yards, leaving a strip of open sky around a departing Lantern beside the continuous forge spindle.",
         "alt": "Old Town concept showing twin spires above terraced homes, a Lantern between the upper docks and the forge spindle, and cranes on the lower repair deck."
+        },
+        {
+          "id": "sheltered-galleries",
+          "revision": "G02 v04 B2",
+          "title": "Sheltered galleries",
+          "note": "We chose deep sills that group the warm windows into bands on approach. Up close, the separate panes, hatch and walkway show the size of the inhabited terrace.",
+          "alt": "Recessed groups of warm windows flank a hatch on a dark terrace, with a narrow ochre guardrail along the maintenance walk."
       }
     ]
   },
