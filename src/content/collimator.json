@@ -63,11 +63,12 @@
       "heading": "Old town",
       "paragraphs": [
         "Shipwrights, pilots and forge crews live in the six-kilometre station. From its docks they can see the newer districts strung around the inner faces of the finished rings. Each district opened on the day its ring closed.",
+        "From the ring, a Lantern looks small enough to slip between the piers unnoticed. She measures 1.6 kilometres from bow to stern. The warm lights climbing the slope behind her mark the way home from the docks.",
         "A ship can wait years for a star. There is only one forge, and whoever holds it decides the order of departure."
       ],
       "image": {
-        "src": "/media/collimator/old-town.webp",
-        "alt": "The docks and spires of the station beside the forge star."
+        "src": "/media/asset-diary/collimator-old-town/direction.webp",
+        "alt": "Old Town concept showing twin spires above terraced homes, a Lantern between the upper docks and the forge spindle, and cranes on the lower repair deck."
       }
     },
     {
@@ -132,14 +133,100 @@
     },
     {
       "kind": "design-notes",
-      "heading": "What goes into the eighth ring",
-      "edition": "Ring eight",
+      "heading": "Old town and the eighth ring",
+      "edition": "Old town and ring eight",
       "paragraphs": [
+        "At the throat, shipwrights live within sight of the forge. A hundred kilometres away, the crews building the eighth ring still sleep in travelling camps.",
         "A Welder can finish a joint and leave the bay open to space for months. The lattice is the first delivery. It carries the superconducting magnets that will give the ring its grip on the charged gas from Io.",
         "The crews build each bay in stages. They can test the pipes, inspect the power connections and fit the last plate while the next crew is still welding bare steel. Only a closed ring can widen the catch. Only then do the permanent districts open."
       ],
-      "next": "We approved the ring eight magnet and its supports together in Unreal. The receiving truss has joined them in the shared kit. We chose five continuous portal frames for each span. Brushed alloy keeps the frames visible in the magnet’s shadow. The crew can clip their tethers to the eyes below the walkway lamps. We chose a pierced arch for the bearing bridge. A separate stair climbs from the truss walkway to the magnet deck. We settled on five round openings in the lower brace. We approved the bridge construction, including the sliding locks and the hinged crew gate. We chose gunmetal for the bridge’s structural faces. The nickel rims stand out against the dark arch. We accepted the B1 bearing bridge in Unreal. From the foot of the crew stair, you can see the stars between the copper magnets. We chose an overhead route for the insulated supply and return lines. Open forks support the pair. From the stair landing, the pale satin jackets stand out against the graphite saddles. Staggering the compensators leaves room for tools at both joints. We approved the installed lines and the motion of both jumpers in Unreal. Ten of the first fifteen components await owner review. We built editable models in Blender, textured them in Substance 3D Painter and inspected the first fifteen components together across three magnet bays in Unreal. We checked moving parts at 241 poses and tested a crew gauge 1.2 m wide and 2.4 m high at selected positions. Some fixed parts still overlap. The assembly is a visual study without engineering certification or gameplay integration. For the sixteenth component we chose removable ceramic armour that follows the magnet in one continuous curve. A strip of copper traces the opening on the dock side. We approved 29 removable panels per magnet, with 35 places for the drones to grip and 70 pins to guide the panels into their sockets. A used panel carries four pairs of scuffs where the drone touched down. We approved the installed armour in Unreal after watching a side panel and a roof panel settle onto their pins. Even a fully covered bay must wait for the ring to close before it can join the catch.",
+      "next": "Old Town and the eighth ring sit a hundred kilometres apart. At the throat, we’re using a departing Lantern to judge the scale of the shipyard. At the rim, we’re fitting the equipment that will close the ring. We approved the ring eight magnet and its supports together in Unreal. The receiving truss has joined them in the shared kit. We chose five continuous portal frames for each span. Brushed alloy keeps the frames visible in the magnet’s shadow. The crew can clip their tethers to the eyes below the walkway lamps. We chose a pierced arch for the bearing bridge. A separate stair climbs from the truss walkway to the magnet deck. We settled on five round openings in the lower brace. We approved the bridge construction, including the sliding locks and the hinged crew gate. We chose gunmetal for the bridge’s structural faces. The nickel rims stand out against the dark arch. We accepted the B1 bearing bridge in Unreal. From the foot of the crew stair, you can see the stars between the copper magnets. We chose an overhead route for the insulated supply and return lines. Open forks support the pair. From the stair landing, the pale satin jackets stand out against the graphite saddles. Staggering the compensators leaves room for tools at both joints. We approved the installed lines and the motion of both jumpers in Unreal. Ten of the first fifteen components await owner review. We built editable models in Blender, textured them in Substance 3D Painter and inspected the first fifteen components together across three magnet bays in Unreal. We checked moving parts at 241 poses and tested a crew gauge 1.2 m wide and 2.4 m high at selected positions. Some fixed parts still overlap. The assembly is a visual study without engineering certification or gameplay integration. For the sixteenth component we chose removable ceramic armour that follows the magnet in one continuous curve. A strip of copper traces the opening on the dock side. We approved 29 removable panels per magnet, with 35 places for the drones to grip and 70 pins to guide the panels into their sockets. A used panel carries four pairs of scuffs where the drone touched down. We approved the installed armour in Unreal after watching a side panel and a roof panel settle onto their pins. Even a fully covered bay must wait for the ring to close before it can join the catch.",
       "groups": [
+        {
+          "name": "Old Town · Station",
+          "parts": [
+            {
+              "name": "Old Town assembly",
+              "status": "In progress",
+              "task": "Split Harbour is our North Star. We’ll build the station in separate parts and fit them together for each review. Judge its scale first against a 1.6 km Lantern, then against a berth, a crane and a person at the lock.",
+              "link": [
+                "/asset-diary/collimator/old-town/#collimator-old-town-direction",
+                "See the approved concept."
+              ],
+              "reference": {
+                "id": "old-town-north-star",
+                "src": "/media/asset-diary/collimator-old-town/direction.webp",
+                "alt": "Old Town concept showing twin spires above terraced homes, a Lantern between the upper docks and the forge spindle, and cranes on the lower repair deck.",
+                "caption": "Old Town · Split Harbour, B1. This concept guides the scale and silhouette. The berth layout still needs a flight test."
+              }
+            },
+            {
+              "name": "Pressure hull",
+              "status": "In progress",
+              "task": "Keep the six-kilometre core legible beneath the wards. Check how the dock foundations meet the hull from the forge side."
+            },
+            {
+              "name": "Forge spindle",
+              "status": "In progress",
+              "task": "Keep the spindle continuous. Follow it from the hull to the forge and check the gap around the departing ship."
+            },
+            {
+              "name": "Stays and anchors",
+              "status": "In progress",
+              "task": "Check the six existing attachment points against the new silhouette and trace the load from each stay into the hull."
+            }
+          ]
+        },
+        {
+          "name": "Old Town · Living quarters",
+          "parts": [
+            {
+              "name": "Terraced wards",
+              "status": "In progress",
+              "task": "Group the warm lights along inhabited terraces. Test whether individual decks still give a sense of height when the windows disappear at a distance."
+            },
+            {
+              "name": "Twin spires",
+              "status": "In progress",
+              "task": "The pair marks the occupied side of the harbour. Compare the skyline from the rings and from the lower repair deck."
+            },
+            {
+              "name": "Galleries and lifts",
+              "status": "In progress",
+              "task": "Trace the journey from a berth to the wards. Check whether the crew can get home with one passage closed."
+            }
+          ]
+        },
+        {
+          "name": "Old Town · Shipyards",
+          "parts": [
+            {
+              "name": "Berths and cradles",
+              "status": "In progress",
+              "task": "Start with the ten existing berth positions. Check each approach with a Lantern at full scale and follow the ship as it clears the pier."
+            },
+            {
+              "name": "Transfer locks",
+              "status": "In progress",
+              "task": "Find the point where the gangway meets the ship. Check the seal, the turn through the hatch and the space a suited crew member needs."
+            },
+            {
+              "name": "Repair apron",
+              "status": "In progress",
+              "task": "Keep the low yard visible beneath the homes. Check the working space below a docked ship and leave room for tugs."
+            },
+            {
+              "name": "Cranes and handling gear",
+              "status": "In progress",
+              "task": "Compare a crane with the decks behind it. Check the reach of the hook and where the boom rests when a ship moves."
+            },
+            {
+              "name": "Services and work lights",
+              "status": "In progress",
+              "task": "Carry services across the joints between docks. Follow the lights from the working face to the nearest pressure door."
+            }
+          ]
+        },
         {
           "name": "Structure",
           "parts": [

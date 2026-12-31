@@ -902,6 +902,22 @@
     ]
   },
   {
+    "id": "collimator-old-town",
+    "slug": "old-town",
+    "title": "Old Town",
+    "entry": "collimator",
+    "subject": "Shipyard and settlement",
+    "approvals": [
+      {
+        "id": "direction",
+        "revision": "G01 v01 B1",
+        "title": "Split Harbour",
+        "note": "We chose Split Harbour as the North Star for Old Town. The terraces rise above the repair yards, leaving a strip of open sky around a departing Lantern beside the continuous forge spindle.",
+        "alt": "Old Town concept showing twin spires above terraced homes, a Lantern between the upper docks and the forge spindle, and cranes on the lower repair deck."
+      }
+    ]
+  },
+  {
     "id": "skiff-07",
     "slug": "courier",
     "title": "Skiff 07",
