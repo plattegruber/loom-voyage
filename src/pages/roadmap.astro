@@ -12,10 +12,10 @@ const stops = [
     film:'/films/skiff.mp4', filmTitle:'The mail Skiff', href:'https://control.loom.voyage/map/1', link:'Follow the fleet in Mission Control'
   },
   {
-    id:'refinery', short:'Fuel', name:'The living refinery', status:'In progress',
+    id:'refinery', short:'Fuel', name:'The living refinery', status:'Complete',
     lead:'Dredger 07 has already sailed. When can a Skiff use the fuel from its catch?',
-    story:'Split Keel ties up one of twenty-four lines for more than four days. While the ice cooks, ten connected tanks keep the mail moving and send the Dredgers back out. Welders and Drone Thrusters will join the queue later.',
-    test:'Send in twenty-five catches. The last one waits for whichever line finishes first. Restart the watch mid-shift. Each catch must keep its place and every gram must be accounted for.',
+    story:'Split Keel ties up one of twenty-four lines for more than four days. While the ice cooks, ten connected tanks keep the mail moving and send the Dredgers back out. Now the mail pilots also share their hangars with a Welder and a team of three Drone Thrusters.',
+    test:'With twenty-four lines occupied, the next catch waits. Only fuel that reaches the tanks can secure a pilot a place at the pump.',
     image:'/media/argosy/66/trim.webp', alt:'A Dredger fires white jets as it brakes with a captured piece of ice.',
     film:'/films/argosy-landfall.mp4', filmTitle:'Landfall', href:'https://control.loom.voyage/refinery', link:'Follow the refinery in Mission Control'
   },
@@ -59,7 +59,7 @@ const stops = [
     <nav class="track" aria-label="Roadmap milestones">
       {stops.map((s,i)=><a href={'#'+s.id}><i aria-hidden="true"></i><span class="mono">0{i+1}</span>{s.short}</a>)}
     </nav>
-    {stops.map((s,i)=><section class="stop" id={s.id} aria-labelledby={s.id+'-title'}>
+    {stops.map((s,i)=><Fragment><section class="stop" id={s.id} aria-labelledby={s.id+'-title'}>
       <div class="copy">
         <div class="mono stage">0{i+1} &nbsp; / &nbsp; {s.status}</div>
         <h2 id={s.id+'-title'}>{s.name}</h2>
@@ -74,7 +74,24 @@ const stops = [
         </a> : <img src={s.image} alt={s.alt} width="1600" height="900" loading="lazy"/>}
         <div class="test"><div class="mono">{s.status==='Complete'?'Result':'The test'}</div><p>{s.test}</p></div>
       </div>
-    </section>)}
+    </section>
+    {s.id==='refinery' && <section class="stop" id="second-shift" aria-labelledby="shift-title">
+      <div class="copy">
+        <div class="mono stage">Field study · Argosy</div>
+        <h2 id="shift-title">Second shift</h2>
+        <p class="lead">The little engine under the rack is testing the strength of a joint.</p>
+        <p>Each drone locks onto a pad before firing its main engine. Once the test is over, the first drone drops away for fuel. Its partners keep their places. Across the deck, a Welder finishes a seam and calls for H01.</p>
+        <a class="more" href="https://control.loom.voyage/works">Read the maintenance log <Icon name="up" size={16}/></a>
+      </div>
+      <div class="evidence">
+        <a class="take" data-film data-label="Second shift" href="/films/second-shift.mp4" aria-label="Play study · Second shift">
+          <img src="/media/argosy/66/second-shift.webp" alt="A DT-01 fires its engine while clamped to the underside of the service rack." width="1600" height="900" loading="lazy"/>
+          <span><Icon name="play" size={16}/>Film study · Second shift</span>
+        </a>
+        <div class="test"><div class="mono">Result</div><p>We restarted the watch during the Welder’s fuel transfer. It kept its place at H01, took only what it needed and returned to weld the second seam.</p></div>
+      </div>
+    </section>}
+    </Fragment>)}
     <section class="later" id="skiff-economics" aria-labelledby="skiff-economics-title">
       <div><div class="kicker mono">Future idea · After launch</div><h2 id="skiff-economics-title">What’s a minute worth?</h2></div>
       <p>Could you tell the price of fuel by watching the mail run? When <a href="/wiki/argosy/">Argosy</a> raises its price, a <a href="/wiki/skiff/">Skiff</a> pilot might settle for a slower crossing and coast most of the way. A rush fee or another paying job waiting at the far end could make a harder burn worth every kilo. Watch the same stretch of space on a busy day and count the flashes.</p>
