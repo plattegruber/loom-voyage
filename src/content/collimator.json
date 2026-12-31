@@ -62,7 +62,7 @@
     {
       "heading": "Old town",
       "paragraphs": [
-        "Shipwrights, pilots and forge crews live in the six-kilometre station. From its docks they can see the newer districts strung around the inner faces of the finished rings. Each district opened on the day its ring closed.",
+        "Shipwrights, pilots and forge crews live in the station’s six-kilometre core. From its docks they can see the newer districts strung around the inner faces of the finished rings. Each district opened on the day its ring closed.",
         "From the ring, a Lantern looks small enough to slip between the piers unnoticed. She measures 1.6 kilometres from bow to stern. The warm lights climbing the slope behind her mark the way home from the docks.",
         "A ship can wait years for a star. There is only one forge, and whoever holds it decides the order of departure."
       ],
@@ -148,7 +148,7 @@
             {
               "name": "Old Town assembly",
               "status": "In progress",
-              "task": "Split Harbour is our North Star. We’ll build the station in separate parts and fit them together for each review. Judge its scale first against a 1.6 km Lantern, then against a berth, a crane and a person at the lock.",
+              "task": "Split Harbour is our North Star. We’re modelling only the exterior. The whole station spans roughly 16 km around a 6 km core. We’ll fit the parts together for each review and check whether that scale comes across in flight. From the rings, compare the station with a 1.6 km Lantern. On approach, follow the ship to its berth, then look for the crane and a person at the lock.",
               "link": [
                 "/asset-diary/collimator/old-town/#collimator-old-town-direction",
                 "See the approved concept."
@@ -183,7 +183,7 @@
             {
               "name": "Terraced wards",
               "status": "In progress",
-              "task": "Group the warm lights along inhabited terraces. Test whether individual decks still give a sense of height when the windows disappear at a distance."
+              "task": "Group the warm lights along inhabited terraces. Check whether the ledges convey the height of the wards from a distance and whether individual windows come into view as the pilot draws closer."
             },
             {
               "name": "Twin spires",
@@ -193,7 +193,7 @@
             {
               "name": "Galleries and lifts",
               "status": "In progress",
-              "task": "Trace the journey from a berth to the wards. Check whether the crew can get home with one passage closed."
+              "task": "Follow the galleries and lift towers up the outside of the hull. Check whether a pilot can trace the route from a berth to the wards as the ship passes the docks."
             }
           ]
         },
@@ -208,7 +208,7 @@
             {
               "name": "Transfer locks",
               "status": "In progress",
-              "task": "Find the point where the gangway meets the ship. Check the seal, the turn through the hatch and the space a suited crew member needs."
+              "task": "Show where the gangway seals against the ship. Compare the hatch and its handholds with a suited crew member standing on the gangway."
             },
             {
               "name": "Repair apron",
