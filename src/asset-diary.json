@@ -963,6 +963,13 @@
           "title": "The last hatch on the flyover",
           "note": "At the right-hand junction, two supply lines turn back into the hull. The crew can see the valve wheels just above the end rail. Each wheel measures 280 mm across on a wall that rises to 154 m.",
           "alt": "A work light shines over the last hatch. Two pipes bend beneath the walkway and a pair of valve wheels stand above the rail."
+        },
+        {
+          "id": "crest",
+          "revision": "G02 v12 T3",
+          "title": "The 531 m crest",
+          "note": "Six framed bays follow the folds of the flyover above the terrace windows. The small pale rectangle near the middle surrounds a 21 m inspection deck with a 2.4 m hatch.",
+          "alt": "Tall ribs divide the sloping hull into fields of pale plates. A small inspection deck sits above rows of warm windows."
       }
     ]
   },
