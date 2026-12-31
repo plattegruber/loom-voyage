@@ -944,5 +944,49 @@
         "alt": "A Skiff flies above Jupiter. Gold catches hold a sealed cylinder in a red frame between the short drive drum and a long blue solar fin."
       }
     ]
+  },
+  {
+    "id": "dredger-07",
+    "slug": "returner",
+    "title": "Dredger 07",
+    "entry": "dredger",
+    "subject": "Comet catcher",
+    "approvals": [
+      {
+        "id": "direction",
+        "revision": "G01 v01 A",
+        "title": "Two strokes of orange",
+        "note": "We kept the original boat’s paired orange magazines. On a loaded return they are just about the only way to recognise the ship behind the ice. This is the starting hull, before the new hardware and finish.",
+        "alt": "The orange tug carries a round fragment between two short arms. The braking pods stand out on either side."
+      },
+      {
+        "id": "layout",
+        "revision": "G02 v01 A",
+        "title": "Six covers over a single drum",
+        "note": "The long silver cylinder under the covers holds ten folded strips of foil. Splitting the clasps leaves a dark joint between covers. You can follow each section as it swings down past the rail.",
+        "alt": "Six orange covers swing clear to expose the long silver sail drum above the outboard pod."
+      },
+      {
+        "id": "construction",
+        "revision": "G03 v03",
+        "title": "Inside the magazine",
+        "note": "With the fairing lifted away, you can see the reel, its keepers and the truss that carries it. The thin line along the truss continues past the fuel hatch to the outboard pod.",
+        "alt": "An exploded view separates the orange covers, the long silver reel and the triangular braces under it."
+      },
+      {
+        "id": "finish",
+        "revision": "G04 v03 C",
+        "title": "One new panel",
+        "note": "Look above the sail latches for the small MOD 03 plate. This replacement still wears its original orange. The older covers have faded almost to the colour of the stencils. A bare strip along the pod’s shoulder shows where the finish has worn through.",
+        "alt": "Worn edges on an outboard braking pod below the sail latches, orange housings and a replaced panel on Dredger 07."
+      },
+      {
+        "id": "acceptance",
+        "revision": "G05 v01",
+        "title": "A storm across ten mirrors",
+        "note": "Each narrow strip picks up a slightly different piece of Jupiter. The image breaks where their angles differ. In a separate Unreal view from 61 kilometres away, the boat itself was too small to resolve. A flash along the foil still gave it away.",
+        "alt": "Jupiter’s pale bands and a dark belt ripple across ten reflective strips beside the orange magazine in Unreal."
+      }
+    ]
   }
 ]
