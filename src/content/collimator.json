@@ -183,10 +183,10 @@
             {
               "name": "Terraced wards",
               "status": "In progress",
-              "task": "Three piers and two girders frame the 755 m frontage of Galleries 03 and 04. Windows measure 1.26 by 1.60 m across all fourteen tiers. We chose a plated span with three exposed braces and a maintenance walkway along 821 m of the flyover below Tier 04. The next study follows the walkway and its supply lines to the junction on the right.",
+              "task": "Three piers and two girders frame the 755 m frontage of Galleries 03 and 04. Windows measure 1.26 by 1.60 m across all fourteen tiers. Below Tier 04, the 821 m plated span meets a 124 m junction on the right. The supply lines turn into the hull beside the last hatch. Next, test how the framing changes where the face rises to 531 m. Keep the hatches, rails and fittings at crew scale.",
               "link": [
-                "/asset-diary/collimator/old-town/#collimator-old-town-flyover",
-                "See the flyover."
+                "/asset-diary/collimator/old-town/#collimator-old-town-junction",
+                "See the end of the walkway."
               ]
             },
             {
@@ -218,6 +218,15 @@
               "name": "Repair apron",
               "status": "In progress",
               "task": "Keep the low yard visible beneath the homes. Check the working space below a docked ship and leave room for tugs."
+            },
+            {
+              "name": "Lower cargo quay",
+              "status": "In progress",
+              "task": "We reserved a 500 m straight exit from the lower quay for Ring Eight trusses. Each truss measures 64.60 × 24.72 × 23.33 m with its fittings. Keep both faces clear for four DT-01 drones above and four below. Check how the supports release the load and how much room the drones need to turn and fire their engines.",
+              "link": [
+                "/asset-diary/collimator/receiving-truss/",
+                "See the receiving truss."
+              ]
             },
             {
               "name": "Cranes and handling gear",

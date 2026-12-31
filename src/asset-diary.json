@@ -956,6 +956,13 @@
           "title": "The flyover below Tier 04",
           "note": "The fine line below the upper rim resolves into a maintenance walkway on approach. Three hatches, each 2.40 m high, give a sense of the distance across the seven sections of hull.",
           "alt": "A narrow walkway with railings and pipes runs above pale panels and deep diagonal braces. A ship appears beyond the curve."
+        },
+        {
+          "id": "junction",
+          "revision": "G02 v11 J2",
+          "title": "The last hatch on the flyover",
+          "note": "At the right-hand junction, two supply lines turn back into the hull. The crew can see the valve wheels just above the end rail. Each wheel measures 280 mm across on a wall that rises to 154 m.",
+          "alt": "A work light shines over the last hatch. Two pipes bend beneath the walkway and a pair of valve wheels stand above the rail."
       }
     ]
   },
