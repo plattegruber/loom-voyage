@@ -12,6 +12,7 @@ export const componentPlan = entry => entry.sections.find(s=>s.kind==='design-no
 export const inProgress = plan => plan.groups.flatMap(g=>g.parts).filter(p=>p.status==='In progress').length;
 
 export const universal = [
+  ['Review every asset', 'Start every Loom asset in Loom Asset Studio. A temporary bay, a lifting fixture and a row of supports generated in Unreal get the same review as the ship beside them. Check each one in place and in motion.'],
   ['Make the job visible', 'Start with the shapes that tell us what a machine does. Leave a gap around a moving part or an open frame around a tank so its outline survives at a distance.'],
   ['Show how parts meet', 'Follow a brace into its seat or a pipe into its fitting. Show what holds the pieces together. Leave room to withdraw a pin, turn a tool or slide a moving part past its neighbour.'],
   ['Give the crew a way in', 'Trace a route from the docking point to the part that needs servicing. A handhold beside a hatch gives the eye a familiar measure of scale.'],
