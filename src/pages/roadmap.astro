@@ -52,7 +52,7 @@ const stops = [
       <div class="kicker mono">Development · The first broadcast</div>
       <h1>Roadmap</h1>
       <p>We’re building a world that keeps running when the cameras go dark. It starts with a little red ship waiting for fuel.</p>
-      <a class="button" href="#refinery">Meet the living refinery <Icon name="arrow" size={18}/></a>
+      <a class="button" href="#ashgrove">Watch Ashgrove grow <Icon name="arrow" size={18}/></a>
     </div>
   </section>
   <div class="wrap">
@@ -66,9 +66,10 @@ const stops = [
         <p class="lead">{s.lead}</p>
         <p>{s.story}</p>
         {s.id==='ashgrove' && <div id="drone-relief">
-          <div class="mono stage">7B · First truss crew</div>
+          <div class="mono stage">7B · Six crews on shift</div>
           <h3>Enough for one more lift?</h3>
-          <p>The truss is home at Old Town. Seven drones have enough propellant for the next lift. The eighth needs a trip to Argosy. It has to fly into radio range, ask for berth H02 and wait if a courier got there first. The crew can take another truss only when all eight are back on their mounts. Other teams can keep building.</p>
+          <p>One drone came back from Argosy just 213 grams short of the fuel it needed for its next lift. Its seven crewmates had to wait. Flying the return leg more slowly brought it home with ten kilograms to spare.</p>
+          <p>Each of the 48 drones keeps its own fuel reading. A pilot calls Argosy from the holding point and waits if a Skiff has berth H02. The rest of Old Town can keep building.</p>
         </div>}
         <a class="more" href={s.href}>{s.link} <Icon name="up" size={16}/></a>
       </div>
@@ -93,7 +94,32 @@ const stops = [
           <img src="/media/asset-diary/collimator-old-town/shift-04.webp" alt="A drone crew carries a truss over the orange rail at station 14." width="1280" height="720" loading="lazy"/>
           <span><Icon name="play" size={16}/>Film study · Six beds, one door</span>
         </a>
-        <div class="test"><div class="mono">Result</div><p>The six crews spent 85% less time waiting with their loads. All six cleared the bay on the same schedule. Next, the live dispatcher needs to hear that the lane is clear before it sends the next crew through, and track each truss to its place on Ring 8.</p></div>
+        <div class="test"><div class="mono">Result</div><p>That change cut loaded waiting time by 85% in the film study. In the simulation, crews now share a radio channel. Control waits for the previous truss to clear the crossing before releasing another. In an accelerated Unreal shift, all six crews installed a second truss.</p></div>
+      </div>
+    </section>}
+    {s.id==='ashgrove' && <section class="stop" id="magnet-works" aria-labelledby="magnet-title">
+      <div class="copy">
+        <div class="mono stage">7C · In progress</div>
+        <h2 id="magnet-title">The magnet works</h2>
+        <p class="lead">A saddle is ready a hundred kilometres away. Which winding belongs there?</p>
+        <p>The foreman calls Old Town on 407.125 MHz. The crew reads back the destination before it can leave. At the rim the carrier seats the magnet and lets go. A separate crew drives the pins.</p>
+        <a class="more" href="https://control.loom.voyage/ashgrove">Follow a bay in Mission Control <Icon name="up" size={16}/></a>
+      </div>
+      <div class="evidence">
+        <img src="/media/asset-diary/collimator-magnet/seated.webp" alt="The magnet seated on its supports in the Ring Eight assembly." width="1600" height="900" loading="lazy"/>
+        <div class="test"><div class="mono">First haul</div><p>The old flight plan called for about 432 kg of propellant per drone. Each carries 110 kg. The slower round trip to Bay 36 used 15.2 kg per drone in Unreal.</p></div>
+      </div>
+    </section>}
+    {s.id==='ashgrove' && <section class="stop" id="commissioning" aria-label="Remaining construction milestones">
+      <div class="copy">
+        <div class="mono stage">7D · Planned</div>
+        <h2>The other works</h2>
+        <p>Give the remaining factories their own orders and crews. If the cold lines arrive late, the next shift should be able to tell which bays are waiting and why.</p>
+      </div>
+      <div class="copy">
+        <div class="mono stage">7E · Planned</div>
+        <h2>Commissioning</h2>
+        <p>Trace the power bus and coolant connections across neighbouring bays. A crew can finish the armour while the magnet underneath is still dark. Collection waits for a closed ring.</p>
       </div>
     </section>}
     {s.id==='refinery' && <section class="stop" id="second-shift" aria-labelledby="shift-title">
@@ -138,8 +164,8 @@ const stops = [
   .track a{position:relative;font-size:15px;color:var(--dim);display:flex;gap:10px;align-items:baseline;padding:29px 0 12px}
   .track i{position:absolute;background:var(--bg);top:0;left:0;width:11px;height:11px;border:1px solid #838894;border-radius:100%;box-shadow:0 0 0 6px var(--bg)}
   .track a:last-child i{left:auto;right:0}
-  .track a[href="#refinery"] i,.track a:hover i{background:var(--gold);border-color:var(--gold)}
-  .track a[href="#refinery"],.track a:hover,.stage,.more,.later a{color:var(--gold)}
+  .track a[href="#ashgrove"] i,.track a:hover i{background:var(--gold);border-color:var(--gold)}
+  .track a[href="#ashgrove"],.track a:hover,.stage,.more,.later a{color:var(--gold)}
   .stop,.later{display:grid;grid-template-columns:40% 52%;gap:8%;align-items:center;padding:clamp(50px,6vw,98px) 0}
   .stop+.stop,.later{border-top:1px solid var(--line)}
   .stop:target .stage{display:flex;align-items:center;gap:10px}
