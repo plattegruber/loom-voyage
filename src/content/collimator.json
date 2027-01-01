@@ -168,7 +168,7 @@
             {
               "name": "Forge spindle",
               "status": "In progress",
-              "task": "Keep the spindle continuous. Between collars 03 and 04, test how joints and service platforms can show the scale of the 1,241 m gap."
+              "task": "Two rows of joints divide the 1,241 m gap between collars 03 and 04. Each service landing has a hatch the same size as the one on Pier 07. Check the marker lights at shallow angles before extending the pattern."
             },
             {
               "name": "Stays and anchors",
@@ -207,7 +207,11 @@
             {
               "name": "Berths and cradles",
               "status": "In progress",
-              "task": "Keep the ten berth positions. Test one 60 m service bay on Pier 07, using Pier 08 for comparison. On approach, keep the 1.6 km Lantern visible against the 16 km station from the opening shot. The four trial bays on Pier 09 remain on hold."
+              "task": "A higher approach keeps the waiting Lantern in sight. Pier 07 now has a 60 m service bay with a 2.4 m hatch. Test a platform linking the bay to the truss and inspect the fittings at crew height. Use Pier 08 for comparison. The four trial bays on Pier 09 remain on hold.",
+              "link": [
+                "/asset-diary/collimator/old-town/#collimator-old-town-pier-seven",
+                "See the service bay."
+              ]
             },
             {
               "name": "Transfer locks",
@@ -222,7 +226,7 @@
             {
               "name": "Lower cargo quay",
               "status": "In progress",
-              "task": "We reserved a 500 m straight exit from the lower quay for Ring Eight trusses. Each truss measures 64.60 × 24.72 × 23.33 m with its fittings. Keep both faces clear for four DT-01 drones above and four below. Check how the supports release the load and how much room the drones need to turn and fire their engines.",
+              "task": "We reserved a 500 m straight exit from the lower quay for Ring Eight trusses. Each truss measures 64.60 × 24.72 × 23.33 m with its fittings. Keep both faces clear for four DT-01 drones above and four below. Test a group of smaller work lights in place of one long bar on the lower deck. Keep the exit clear for tests of support release, manoeuvring and exhaust.",
               "link": [
                 "/asset-diary/collimator/receiving-truss/",
                 "See the receiving truss."

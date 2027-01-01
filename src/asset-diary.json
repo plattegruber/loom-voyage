@@ -1019,6 +1019,13 @@
           "title": "Light under the terraces",
           "note": "Reflected light reveals the ribs along the shadowed side of the arcade. A 2.4 m hatch at the foot of the first bay gives the wall a human scale.",
           "alt": "Warm lamps face the quay while a faint cool reflection outlines three dark bays and a small hatch near the deck."
+        },
+        {
+          "id": "pier-seven",
+          "revision": "G02 v20 H2",
+          "title": "A crew hatch on Pier 07",
+          "note": "A 60 m gallery fits on the side of the 3.7 km pier. Its 2.4 m hatch gives the crew areas a familiar size, repeated on two landings along the spindle.",
+          "alt": "A small central hatch opens onto a railed gallery with paired cabinets, overhead pipes and seven pairs of work lights."
       }
     ]
   },
