@@ -72,6 +72,21 @@
       }
     },
     {
+      "heading": "Six beds, one door",
+      "paragraphs": [
+        "In Old Town you can tell when a hoist is about to move by watching the crew ahead of it. As soon as their truss starts climbing towards bay 7A, the next hoist starts down.",
+        "Each of the six beds has a crew of eight DT-01s. Watch the crew at station 14. They pull their truss partway out, stop, then lift it another 26 metres to clear the orange rail. By the time they reach the shared aisle, the door is nearly theirs."
+      ],
+      "image": {
+        "src": "/media/asset-diary/collimator-old-town/shift-04.webp",
+        "alt": "The crew at station 14 lifts a truss over the orange rail with room to spare beneath its lower edge."
+      },
+      "clip": {
+        "src": "/films/old-town-shift.mp4",
+        "label": "Watch a shift at bay 7A in one minute"
+      }
+    },
+    {
       "heading": "At the open ends",
       "paragraphs": [
         "When the lattice advances, the builders take their camps with them. The welders work ahead of the plating crews. Beyond the last strut, a cable marks the circle that the eighth ring will someday follow.",
@@ -226,7 +241,7 @@
             {
               "name": "Ring factories and the city",
               "status": "In progress",
-              "task": "The ring is the largest construction project humanity has ever attempted. Its factories are the reason Old Town exists. Show immense working halls behind the quay, with power, freight and crew routes that continue into the city. Give each component a dedicated works. From a distance the industrial district should define the skyline. Closer in, follow material moving through production to a waiting carrier. Build deep production halls between the ribs that carry the inhabited terraces. Banks of machines wind the 46 m magnets. The nineteen bays are the last step of the line. The approved silhouette carries inhabited terraces around five great halls. Smaller tools work in parallel. Six carriers share three inclined tracks for 60 m chords, and four presses work independently. The central carrier sets its chord on a trestle before four pins withdraw. Each sling has a captive ball joint. All six hoists now use the four-point pickup and have their own receiving beds. Three beds use existing ties and three use local crossmembers. At the upper right bed, eight DT-01s fly a rigid grapple up to the centre upright of a 64.6 m production truss. The hoist releases it and the drones lift it a metre clear of the bed. The same truss passes through bay 7A and leaves with the drones still attached. Extend the pickup to the other five beds and follow the load through live dispatch to installation on the outer ring."
+              "task": "The ring is the largest construction project humanity has ever attempted. Its factories are the reason Old Town exists. Show immense working halls behind the quay, with power, freight and crew routes that continue into the city. Give each component a dedicated works. From a distance the industrial district should define the skyline. Closer in, follow material moving through production to a waiting carrier. Build deep production halls between the ribs that carry the inhabited terraces. Banks of machines wind the 46 m magnets. The nineteen bays are the last step of the line. The approved silhouette carries inhabited terraces around five great halls. Smaller tools work in parallel. Six hoists share three inclined tracks, and four presses work independently. Three receiving beds use existing ties and three have their own crossmembers. All six now handle the 64.6 m production truss that replaced the 60 m test chord. Eight DT-01s guide a rigid grapple onto the centre upright. Once the hoist lets go, the crew lifts the truss a metre clear. At station 14 the crew makes a second climb to clear the rail. Start the next hoist when the preceding load begins its climb to 7A. Admit one crew at a time to the shared aisle. Next, connect the live dispatcher to the actual clearance report and follow the same truss from its bed to installation on Ring 8. Final finishes remain open."
             },
             {
               "name": "Lower cargo quay",

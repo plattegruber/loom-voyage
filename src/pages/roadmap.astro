@@ -80,6 +80,22 @@ const stops = [
         <div class="test"><div class="mono">{s.status==='Complete'?'Result':'The test'}</div><p>{s.test}</p></div>
       </div>
     </section>
+    {s.id==='ashgrove' && <section class="stop" id="old-town-shift" aria-labelledby="old-town-shift-title">
+      <div class="copy">
+        <div class="mono stage">Field study · Old Town</div>
+        <h2 id="old-town-shift-title">Six beds, one door</h2>
+        <p class="lead">How soon should a crew pick up its next truss?</p>
+        <p>In the first rehearsal, the last crew spent nearly twelve minutes waiting with a truss in tow. We tried a simpler cue. When one load starts climbing towards 7A, the next hoist starts down.</p>
+        <a class="more" href="/wiki/collimator/#six-beds-one-door">Visit the truss hall <Icon name="up" size={16}/></a>
+      </div>
+      <div class="evidence">
+        <a class="take" data-film data-label="Six beds, one door" href="/films/old-town-shift.mp4" aria-label="Play study · Six beds, one door">
+          <img src="/media/asset-diary/collimator-old-town/shift-04.webp" alt="A drone crew carries a truss over the orange rail at station 14." width="1280" height="720" loading="lazy"/>
+          <span><Icon name="play" size={16}/>Film study · Six beds, one door</span>
+        </a>
+        <div class="test"><div class="mono">Result</div><p>The six crews spent 85% less time waiting with their loads. All six cleared the bay on the same schedule. Next, the live dispatcher needs to hear that the lane is clear before it sends the next crew through, and track each truss to its place on Ring 8.</p></div>
+      </div>
+    </section>}
     {s.id==='refinery' && <section class="stop" id="second-shift" aria-labelledby="shift-title">
       <div class="copy">
         <div class="mono stage">Field study · Argosy</div>
