@@ -1033,6 +1033,13 @@
         "title": "A vaulted freight quay",
         "note": "We chose two tiers of vaulted openings for the nineteen freight lanes. The open braces keep the sides light, while the recessed shutters show how far each bay reaches into the yard.",
         "alt": "Two rows of pale arched frames with amber sill lights and dark shutters beneath the windows of Old Town."
+      },
+      {
+        "id": "truss-release",
+        "revision": "PORT · G03 LIFT3 · Bays and motion",
+        "title": "A truss clears 7A",
+        "note": "The carrier waits while twelve shutter panels nest overhead. We approved the bays and their motion, and sent the factory district back for a wider study.",
+        "alt": "Drones carry a dark truss through the raised shutter of 7A, flanked by two closed freight bays."
       }
     ]
   },
