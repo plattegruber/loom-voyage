@@ -998,6 +998,13 @@
           "title": "Recessed lights on the lower quay",
           "note": "Two continuous strips of light gave way to 305 individual lamps. Each lens measures 1.32 by 0.68 m, small enough for the inhabited terraces above to stand out.",
           "alt": "Two banks of warm and cool lamps sit between dark piers under the overhanging terraces. Unlit sockets break up the rows."
+        },
+        {
+          "id": "quay-wall",
+          "revision": "G02 v17 W2",
+          "title": "Three piers on the lower quay",
+          "note": "Three braced piers divide an 890 m stretch of wall beneath the terraces. Two maintenance ledges with 2.4 m crew hatches give a sense of the height of the piers, which rise up to 206 m.",
+          "alt": "Diagonal braces run up the dark slots in the quay piers. Two narrow maintenance ledges sit at different heights below the rows of recessed lamps."
       }
     ]
   },
