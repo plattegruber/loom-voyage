@@ -1026,6 +1026,13 @@
           "title": "A crew hatch on Pier 07",
           "note": "A 60 m gallery fits on the side of the 3.7 km pier. Its 2.4 m hatch gives the crew areas a familiar size, repeated on two landings along the spindle.",
           "alt": "A small central hatch opens onto a railed gallery with paired cabinets, overhead pipes and seven pairs of work lights."
+      },
+      {
+        "id": "vault-quay",
+        "revision": "PORT · G02 B2",
+        "title": "A vaulted freight quay",
+        "note": "We chose two tiers of vaulted openings for the nineteen freight lanes. The open braces keep the sides light, while the recessed shutters show how far each bay reaches into the yard.",
+        "alt": "Two rows of pale arched frames with amber sill lights and dark shutters beneath the windows of Old Town."
       }
     ]
   },
