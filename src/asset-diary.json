@@ -1054,6 +1054,13 @@
         "title": "The works shape Old Town",
         "note": "Five open halls surround the freight quay. The inhabited terraces sweep down both sides, giving the district its approved outline.",
         "alt": "Wide Unreal blockout of Old Town with curving residential wings flanking two upper and three lower factory halls."
+      },
+      {
+        "id": "parallel",
+        "revision": "Factory machinery · G02 B · Parallel",
+        "title": "Six carriers on three tracks",
+        "note": "Each hoist carries a single 60 m chord. Staggering the lifts gives the hall a steady rhythm and leaves room to see the structure around each load.",
+        "alt": "Small ochre hoists carry open steel trusses on three parallel inclines inside the vast central hall."
       }
     ]
   },
