@@ -1040,6 +1040,13 @@
         "title": "A truss clears 7A",
         "note": "The carrier waits while twelve shutter panels nest overhead. We approved the bays and their motion, and sent the factory district back for a wider study.",
         "alt": "Drones carry a dark truss through the raised shutter of 7A, flanked by two closed freight bays."
+      },
+      {
+        "id": "factory-halls",
+        "revision": "Factory district · G01 B · Direction",
+        "title": "The city over the works",
+        "note": "The same ribs that frame the factory floors carry Old Town above them. The concept exaggerates the coils to show the trade of the hall. In production, rows of winders will handle 46 m magnets.",
+        "alt": "Concept of a hillside of lit homes carried on ivory arches above copper windings, braced frames and armour workshops."
       }
     ]
   },
