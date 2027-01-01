@@ -991,6 +991,13 @@
           "title": "Nine bays above the terraces",
           "note": "A double truss marks the bend between two spans above the terraces. The nine bays vary from 100 to 196 m across, with warm rows of windows visible in the shade below.",
           "alt": "Dark trusses and pale panels run across the hull above the illuminated terraces. Slender supports reach back to the wall beneath the projecting edge."
+        },
+        {
+          "id": "quay-lights",
+          "revision": "G02 v16 Q2",
+          "title": "Recessed lights on the lower quay",
+          "note": "Two continuous strips of light gave way to 305 individual lamps. Each lens measures 1.32 by 0.68 m, small enough for the inhabited terraces above to stand out.",
+          "alt": "Two banks of warm and cool lamps sit between dark piers under the overhanging terraces. Unlit sockets break up the rows."
       }
     ]
   },
