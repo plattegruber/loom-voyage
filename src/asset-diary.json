@@ -1075,7 +1075,14 @@
         "title": "Three inclines at work",
         "note": "Six hoists carry trusses through the hall at different rhythms. Three receiving beds rest on existing beams, and three have their own crossmembers.",
         "alt": "Six ochre carriers at staggered heights hold open trusses beneath the arches of Old Town."
-      }
+      },
+        {
+          "id": "transfer-04",
+          "revision": "Factory machinery · G03 · Transfer 04",
+          "title": "The first truss through 7A",
+          "note": "Eight DT-01s brake four metres short of the truss and ease the rigid grapple into place. Once the hoist lets go, they lift the truss clear of the bed and carry it through the freight doors.",
+          "alt": "Eight drones on a cross-shaped frame lift a dark truss away from its four supports in Old Town."
+        }
     ]
   },
   {
