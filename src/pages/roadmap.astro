@@ -20,10 +20,10 @@ const stops = [
     film:'/films/argosy-landfall.mp4', filmTitle:'Landfall', href:'https://control.loom.voyage/refinery', link:'Follow the refinery in Mission Control'
   },
   {
-    id:'ashgrove', short:'Construction', name:'Ashgrove at work', status:'Planned',
+    id:'ashgrove', short:'Construction', name:'Ashgrove at work', status:'In progress',
     lead:'Stand at the end of Ring Eight. Through a gap in the lattice you can see Jupiter. Come back after the shift and a beam cuts across your view.',
-    story:'The station will commission each part. Flightweave will guide the drones into position. Once they attach to a beam, its pilot will use JetSelect to fire their engines and fly the beam into place. Crews will then install the magnet, service lines and ceramic armour. The construction camp can then move on to the next bay.',
-    test:'Return after a restart. Find the same beam, trace who installed it and watch the next bay take shape.',
+    story:'Sixteen factories in Old Town supply Ring Eight. Eight Drone Thrusters take a load through the bore, brake at the workfront and bring the empty frame home. At the rim a Welder closes the seam. The line advances as crews fit the copper winding, service lines and ceramic armour.',
+    test:'7A passed. We stopped both halves of the simulation with a magnet in flight. The crew resumed the haul and finished Bay 36. The foreman recorded all 47 operations once, including 29 armour lifts.',
     image:'/media/collimator/panel-crews.webp', alt:'Drone crews carry ceramic panels to a half-covered copper winding.',
     film:'/films/collimator-capping.mp4', filmTitle:'Twenty-nine lifts', href:'/wiki/collimator/#components', link:'See the Ring Eight parts'
   },
@@ -65,6 +65,11 @@ const stops = [
         <h2 id={s.id+'-title'}>{s.name}</h2>
         <p class="lead">{s.lead}</p>
         <p>{s.story}</p>
+        {s.id==='ashgrove' && <div id="drone-relief">
+          <div class="mono stage">7B · In rehearsal</div>
+          <h3>Enough for one more lift?</h3>
+          <p>One truss run left each drone with 54 kg. The same trip would take nearly 56. A pilot can now decline the job in a test watch. Next we’ll follow a drone as it leaves the team, flies into radio range of Argosy and waits for a place at H02.</p>
+        </div>}
         <a class="more" href={s.href}>{s.link} <Icon name="up" size={16}/></a>
       </div>
       <div class="evidence">
