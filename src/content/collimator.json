@@ -168,7 +168,7 @@
             {
               "name": "Forge spindle",
               "status": "In progress",
-              "task": "Keep the spindle continuous. Follow it from the hull to the forge and check the gap around the departing ship."
+              "task": "Keep the spindle continuous. Between collars 03 and 04, test how joints and service platforms can show the scale of the 1,241 m gap."
             },
             {
               "name": "Stays and anchors",
@@ -183,10 +183,10 @@
             {
               "name": "Terraced wards",
               "status": "In progress",
-              "task": "Three piers and two girders frame the 755 m frontage of Galleries 03 and 04. Windows measure 1.26 by 1.60 m across all fourteen tiers. Below Tier 04, the 821 m plated span meets a 124 m junction. Four bays connect it to the six bays of the 531 m crest. Above the terraces, nine bays follow the 1.324 km upper band. Pale ledges pick out the feet of eight angled supports. Three braced piers divide the lower quay wall. Three banks hold 453 lamps, with the left bank partly hidden by the sloping terrace. The wall turns the corner into three bays. Under the terraces, a separate arcade light now holds 32 lamps. We’re checking the shadows along its side and how the full station looks beside a Lantern.",
+              "task": "Three piers and two girders frame the 755 m frontage of Galleries 03 and 04. Windows measure 1.26 by 1.60 m across all fourteen tiers. Below Tier 04, the 821 m plated span meets a 124 m junction. Four bays connect it to the six bays of the 531 m crest. Above the terraces, nine bays follow the 1.324 km upper band. Pale ledges pick out the feet of eight angled supports. Three braced piers divide the lower quay wall. Three banks hold 453 lamps, with the left bank partly hidden by the sloping terrace. The wall turns the corner into three bays. Under the terraces, a separate arcade light now holds 32 lamps. Reflected light picks out three ribs along the arcade. Check the streaks overhead as the camera moves.",
               "link": [
-                "/asset-diary/collimator/old-town/#collimator-old-town-quay-end",
-                "See the end of the quay."
+                "/asset-diary/collimator/old-town/#collimator-old-town-arcade-bounce",
+                "See the light along the arcade."
               ]
             },
             {
@@ -207,7 +207,7 @@
             {
               "name": "Berths and cradles",
               "status": "In progress",
-              "task": "Start with the ten existing berth positions. Check each approach with a Lantern at full scale and follow the ship as it clears the pier. Keep the four trial bays on Pier 09 on hold while we establish the scale of crew equipment on the inhabited terraces."
+              "task": "Keep the ten berth positions. Test one 60 m service bay on Pier 07, using Pier 08 for comparison. On approach, keep the 1.6 km Lantern visible against the 16 km station from the opening shot. The four trial bays on Pier 09 remain on hold."
             },
             {
               "name": "Transfer locks",
