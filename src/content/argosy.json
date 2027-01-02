@@ -489,7 +489,7 @@
             {
               "name": "H01 receiving port",
               "status": "In progress",
-              "task": "Both tankers return to H01 for refills. The loading cap stops the service head 19 mm short. Check the inlet fit on Keel and Fork, confirm flow only while coupled and clear the route for the Welder before releasing the berth.",
+              "task": "Keel and Fork call from outside H01. Only one gets clearance at a time. The pump fills the pilot’s own reserve first, then the cargo tanks. In a two-ship trial Keel took 2,360.560 kg and Fork took 4,425.198 kg. Both returned to Old Town. The berth stayed reserved until each hull cleared the lane.",
               "link": [
                 "/asset-diary/argosy/refuelling-bays/#argosy-bays-low-flight",
                 "See the earlier hangar trial"
@@ -503,7 +503,7 @@
             {
               "name": "Drone coupling and isolation",
               "status": "In progress",
-              "task": "Keel and Fork share a two-stage dispenser. Both have rehearsed the 1.18 m reach and release. Dispatch and metered transfers between drones and tankers remain open.",
+              "task": "The drone compares radio offers from Keel, Fork and Argosy. A locked mount carries the drone while the little arm travels 1.18 m. Both tankers have delivered measured fuel. A restart five seconds into a transfer on Fork left both fuel readings identical to the uninterrupted run.",
               "link": ["/asset-diary/drone-thruster/fuel-receiver/#dt-01-receiver-construction", "See the cartridge"]
             },
             {
