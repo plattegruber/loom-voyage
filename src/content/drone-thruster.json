@@ -49,8 +49,8 @@
             {
               "name": "Fuel receiver",
               "status": "In progress",
-              "task": "The offset yoke holds a recessed fuel inlet on two upper saddles. Keep the centre joint clear. Check the removable cartridge, shutoff and branch fitting against the frame and the service heads.",
-              "link": ["/asset-diary/drone-thruster/fuel-receiver/#dt-01-receiver-blockout", "See the offset yoke"]
+              "task": "The offset yoke supports a replaceable cartridge. A quarter-turn valve isolates the feed. Check the contact surfaces in motion and confirm the fit at Argosy.",
+              "link": ["/asset-diary/drone-thruster/fuel-receiver/#dt-01-receiver-construction", "See the cartridge"]
             }
           ]
         }
