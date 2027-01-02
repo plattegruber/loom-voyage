@@ -464,18 +464,18 @@
               ]
             },
             {
-              "name": "Keel · single tank",
+              "name": "Keel · hull study",
               "status": "In progress",
-              "task": "Argosy will operate two tankers at Old Town. Keel carries its fuel in one large barrel, with a smaller tank for its own flight. Check its outline, approach clearance and balance as it empties.",
+              "task": "Argosy will operate two tankers at Old Town. Both hulls are back on the drawing board. Rework Keel’s outline while keeping the shared DT-01 berth. The name and tank arrangement are provisional.",
               "link": [
                 "/asset-diary/argosy/dt-01-tanker/#argosy-dt-tanker-direction",
                 "See the shared docking concept"
               ]
             },
             {
-              "name": "Fork · twin tanks",
+              "name": "Fork · hull study",
               "status": "In progress",
-              "task": "Fork joins Keel as a second vessel. Two tanks flank the spine that carries the same drone berth. Check the space between the tanks, the sightline to the drone and how the load drains.",
+              "task": "Fork keeps the same docking sequence as Keel. Rework its hull alongside Keel and compare both from a distance and at the berth. The name and tank arrangement are provisional.",
               "link": [
                 "/asset-diary/argosy/dt-01-tanker/#argosy-dt-tanker-direction",
                 "See the shared docking concept"
