@@ -1193,6 +1193,13 @@
         "title": "Dock first, then fuel",
         "note": "The DT-01 uses its own grip to lock onto the tanker. A short arm slides out from the side to fill the drone, leaving the docking pad to carry the load.",
         "alt": "A DT-01 hangs from a circular pad under Argosy’s ivory hull. A small silver coupling bridges the gap to its left side."
+      },
+      {
+        "id": "single",
+        "revision": "G02 v03 · Keel",
+        "title": "A fuel trailer above Jupiter",
+        "note": "The long tank, narrow chassis and low drive units borrow their proportions from a road tanker. The DT-01 docks underneath the valve bank.",
+        "alt": "The single silver tanker above Jupiter, with a teal stripe, a rear ladder and a docking pad beneath the pipes."
       }
     ]
   }

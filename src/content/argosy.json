@@ -464,21 +464,21 @@
               ]
             },
             {
-              "name": "Keel · hull study",
+              "name": "Keel · single tanker",
               "status": "In progress",
-              "task": "Argosy’s two tankers take their shape from fuel semi-trailers. A long horizontal tank sits on a narrow frame. Check how much space the service gear needs underneath.",
+              "task": "One long, polished metal tank sits on a narrow frame. The single trailer profile is approved. Check the saddles, valve access and drive mounts against the drone berth.",
               "link": [
-                "/asset-diary/argosy/dt-01-tanker/#argosy-dt-tanker-direction",
-                "See the shared docking concept"
+                "/asset-diary/argosy/dt-01-tanker/#argosy-dt-tanker-single",
+                "See the single tanker profile"
               ]
             },
             {
-              "name": "Fork · hull study",
+              "name": "Fork · double tanker",
               "status": "In progress",
-              "task": "Fork shares Keel’s trailer profile and DT-01 berth. Compare tank shapes and the placement of drives while keeping the long tank visible. Both names and the final dimensions are provisional.",
+              "task": "Two shiny metal tanks sit side by side on one chassis. Check the gap between them, the shared frame and the approach to the drone berth.",
               "link": [
-                "/asset-diary/argosy/dt-01-tanker/#argosy-dt-tanker-direction",
-                "See the shared docking concept"
+                "/asset-diary/argosy/dt-01-tanker/#argosy-dt-tanker-single",
+                "See the single tanker profile"
               ]
             },
             {
