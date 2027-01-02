@@ -1214,6 +1214,20 @@
         "title": "Two tanks abreast",
         "note": "The newer model carries two full-length tanks on a common chassis. A crosswalk connects the ladders above the drive units.",
         "alt": "Two parallel silver tanker barrels with turquoise stripes, a shared frame and a short bridge between the ladders."
+      },
+      {
+        "id": "keel-steel",
+        "revision": "G04 v01 C · Keel",
+        "title": "The crew still buffs the tank",
+        "note": "The old stripe has chipped away and a bolted plate covers a repair on the valve locker. The crew still keeps the steel bright.",
+        "alt": "Silver tanker above a docked DT-01 with a faded Argosy mark and a repaired ivory service locker."
+      },
+      {
+        "id": "fork-decks",
+        "revision": "G03 v01 · Fork",
+        "title": "A crossing between tanks",
+        "note": "A crew member can climb either ladder and reach all ten hatches without descending to the frame. Each tank feeds the common berth below.",
+        "alt": "Two parallel silver tanks with round hatches and a ribbed crosswalk behind the ladders on a shared chassis."
       }
     ]
   }

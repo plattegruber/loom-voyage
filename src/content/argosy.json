@@ -466,19 +466,19 @@
             {
               "name": "Keel · single tanker",
               "status": "In progress",
-              "task": "Keel’s exposed valves, repaired locker and ladder are in place. Check how worn fittings catch the light beside the polished tank.",
+              "task": "Keel keeps its polished silver shell, worn teal stripe and patched valve locker. Check the older tanker under way and at the dock in Old Town.",
               "link": [
-                "/asset-diary/argosy/dt-01-tanker/#argosy-dt-tanker-service",
-                "An older tanker in good repair"
+                "/asset-diary/argosy/dt-01-tanker/#argosy-dt-tanker-keel-steel",
+                "The crew still buffs the tank"
               ]
             },
             {
               "name": "Fork · double tanker",
               "status": "In progress",
-              "task": "Fork carries two polished tanks side by side on one frame. The crosswalk joins their ladders. Check how both tanks feed the shared berth and how a mechanic gets inside.",
+              "task": "Fork’s tanks sit side by side on eighteen lined saddles. The crosswalk joins two service decks. Check how the new metal looks beside Keel’s older fittings.",
               "link": [
-                "/asset-diary/argosy/dt-01-tanker/#argosy-dt-tanker-twin",
-                "Two tanks abreast"
+                "/asset-diary/argosy/dt-01-tanker/#argosy-dt-tanker-fork-decks",
+                "A crossing between tanks"
               ]
             },
             {
