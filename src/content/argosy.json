@@ -457,7 +457,7 @@
             {
               "name": "Old Town dispenser",
               "status": "In progress",
-              "task": "A2 sets the sequence at Old Town. Each DT-01 locks onto its assigned tanker before the short arm comes out. Check the shape of the berth and the clearance around the drone during approach.",
+              "task": "Each DT-01 compares radio offers from Keel, Fork and Argosy. It locks on before the arm extends. In flight trials both tankers served the same drone, which returned to its original mount.",
               "link": [
                 "/asset-diary/argosy/dt-01-tanker/#argosy-dt-tanker-direction",
                 "See the approved docking concept"
@@ -489,7 +489,7 @@
             {
               "name": "H01 receiving port",
               "status": "In progress",
-              "task": "Test a recessed side inlet against the existing service arm. The earlier Bunker trial documents the berth. This tanker needs a separate fit check.",
+              "task": "Both tankers return to H01 for refills. The loading cap stops the service head 19 mm short. Check the inlet fit on Keel and Fork, confirm flow only while coupled and clear the route for the Welder before releasing the berth.",
               "link": [
                 "/asset-diary/argosy/refuelling-bays/#argosy-bays-low-flight",
                 "See the earlier hangar trial"
