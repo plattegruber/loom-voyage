@@ -457,7 +457,7 @@
             {
               "name": "Old Town dispenser",
               "status": "In progress",
-              "task": "Argosy owns the tanker that will serve DT-01 crews at Old Town. The first design decision is how to reach both sides of a parked crew. Check the truss and magnet carriers separately."
+              "task": "At Old Town a DT-01 flies to Argosy’s tanker and locks onto it. Only then does a short sliding arm come out to fill the drone. This replaces the long reach across a parked crew."
             },
             {
               "name": "Hull and fuel hold",
@@ -481,22 +481,22 @@
             {
               "name": "Mount and stowage",
               "status": "In progress",
-              "task": "Trace the load from the coupling back into the frame. Check the travel locks and the space needed to withdraw before departure."
+              "task": "The docking mount carries the drone. Check the approach, the grip and the clearance around the engine bell. Leave the fuel arm tucked away until the grip locks."
             },
             {
               "name": "Drone coupling and isolation",
               "status": "In progress",
-              "task": "Check the mating face on each drone, the order of capture and sealing, and how both sides isolate before release."
+              "task": "Seat the short arm straight against the drone’s fuel port. Close both valves and withdraw the arm completely before releasing the drone. The travel and mating surfaces still need a fit test."
             },
             {
               "name": "Feed lines and service lights",
               "status": "In progress",
-              "task": "Provide access to the valve and hose runs. Test whether the active connection can be picked out across the yard."
+              "task": "Keep the valve accessible. Check whether a viewer can distinguish a secure grip from fuel flowing, even across the yard."
             },
             {
               "name": "Finish and flight review",
               "status": "In progress",
-              "task": "Compare the surface to the P03 tank. Review a complete visit from loading at Argosy through service at Old Town and the return flight."
+              "task": "Compare the finish with the P03 tank. Review loading at Argosy, the drone’s approach and departure at Old Town and its return to its crew."
             }
           ]
         }
