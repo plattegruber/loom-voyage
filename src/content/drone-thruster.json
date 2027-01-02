@@ -49,7 +49,7 @@
             {
               "name": "Fuel receiver",
               "status": "In progress",
-              "task": "The offset yoke supports a replaceable cartridge. A quarter-turn valve isolates the feed. Check the contact surfaces in motion and confirm the fit at Argosy.",
+              "task": "The offset yoke carries a replaceable cartridge. The drone can refuel at Argosy’s H02 berth. Its quarter-turn valve opens after the head seats and closes before withdrawal.",
               "link": ["/asset-diary/drone-thruster/fuel-receiver/#dt-01-receiver-construction", "See the cartridge"]
             }
           ]
