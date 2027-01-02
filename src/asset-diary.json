@@ -1179,5 +1179,21 @@
         "alt": "Jupiter’s pale bands and a dark belt ripple across ten reflective strips beside the orange magazine in Unreal."
       }
     ]
+  },
+  {
+    "id": "argosy-dt-tanker",
+    "slug": "dt-01-tanker",
+    "title": "DT-01 tanker",
+    "entry": "argosy",
+    "subject": "Old Town service",
+    "approvals": [
+      {
+        "id": "direction",
+        "revision": "G01 v02 · A2",
+        "title": "Dock first, then fuel",
+        "note": "The DT-01 uses its own grip to lock onto the tanker. A short arm slides out from the side to fill the drone, leaving the docking pad to carry the load.",
+        "alt": "A DT-01 hangs from a circular pad under Argosy’s ivory hull. A small silver coupling bridges the gap to its left side."
+      }
+    ]
   }
 ]

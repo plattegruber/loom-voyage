@@ -457,7 +457,11 @@
             {
               "name": "Old Town dispenser",
               "status": "In progress",
-              "task": "At Old Town a DT-01 flies to Argosy’s tanker and locks onto it. Only then does a short sliding arm come out to fill the drone. This replaces the long reach across a parked crew."
+              "task": "A2 sets the sequence at Old Town. Each DT-01 locks onto Argosy’s tanker before the short arm comes out. Check the shape of the berth and the clearance around the drone during approach.",
+              "link": [
+                "/asset-diary/argosy/dt-01-tanker/#argosy-dt-tanker-direction",
+                "See the approved docking concept"
+              ]
             },
             {
               "name": "Hull and fuel hold",
