@@ -450,6 +450,55 @@
               "task": "Reserve the release lane before a tank moves. Check the workers’ approaches while the swarm is outside. Test white for available, red for occupied and amber before movement."
             }
           ]
+        },
+        {
+          "name": "DT-01 tanker · Old Town service",
+          "parts": [
+            {
+              "name": "Old Town dispenser",
+              "status": "In progress",
+              "task": "Argosy owns the tanker that will serve DT-01 crews at Old Town. The first design decision is how to reach both sides of a parked crew. Check the truss and magnet carriers separately."
+            },
+            {
+              "name": "Hull and fuel hold",
+              "status": "In progress",
+              "task": "Keep flight fuel separate from the load for the drones. Test a central hold inside the H01 clearance study and check the balance as the load drains."
+            },
+            {
+              "name": "Drives and station keeping",
+              "status": "In progress",
+              "task": "Check opposed main engines and smaller jets for positioning. Keep exhaust clear of workers, carriers and the folded dispenser."
+            },
+            {
+              "name": "H01 receiving port",
+              "status": "In progress",
+              "task": "Test a recessed side inlet against the existing service arm. The earlier Bunker trial documents the berth. This tanker needs a separate fit check.",
+              "link": [
+                "/asset-diary/argosy/refuelling-bays/#argosy-bays-low-flight",
+                "See the earlier hangar trial"
+              ]
+            },
+            {
+              "name": "Mount and stowage",
+              "status": "In progress",
+              "task": "Trace the load from the coupling back into the frame. Check the travel locks and the space needed to withdraw before departure."
+            },
+            {
+              "name": "Drone coupling and isolation",
+              "status": "In progress",
+              "task": "Check the mating face on each drone, the order of capture and sealing, and how both sides isolate before release."
+            },
+            {
+              "name": "Feed lines and service lights",
+              "status": "In progress",
+              "task": "Provide access to the valve and hose runs. Test whether the active connection can be picked out across the yard."
+            },
+            {
+              "name": "Finish and flight review",
+              "status": "In progress",
+              "task": "Compare the surface to the P03 tank. Review a complete visit from loading at Argosy through service at Old Town and the return flight."
+            }
+          ]
         }
       ]
     }
