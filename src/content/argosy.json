@@ -452,21 +452,34 @@
           ]
         },
         {
-          "name": "DT-01 tanker · Old Town service",
+          "name": "DT-01 tankers · Old Town service",
           "parts": [
             {
               "name": "Old Town dispenser",
               "status": "In progress",
-              "task": "A2 sets the sequence at Old Town. Each DT-01 locks onto Argosy’s tanker before the short arm comes out. Check the shape of the berth and the clearance around the drone during approach.",
+              "task": "A2 sets the sequence at Old Town. Each DT-01 locks onto its assigned tanker before the short arm comes out. Check the shape of the berth and the clearance around the drone during approach.",
               "link": [
                 "/asset-diary/argosy/dt-01-tanker/#argosy-dt-tanker-direction",
                 "See the approved docking concept"
               ]
             },
             {
-              "name": "Hull and fuel hold",
+              "name": "Keel · single tank",
               "status": "In progress",
-              "task": "Keep flight fuel separate from the load for the drones. Test a central hold inside the H01 clearance study and check the balance as the load drains."
+              "task": "Argosy will operate two tankers at Old Town. Keel carries its fuel in one large barrel, with a smaller tank for its own flight. Check its outline, approach clearance and balance as it empties.",
+              "link": [
+                "/asset-diary/argosy/dt-01-tanker/#argosy-dt-tanker-direction",
+                "See the shared docking concept"
+              ]
+            },
+            {
+              "name": "Fork · twin tanks",
+              "status": "In progress",
+              "task": "Fork joins Keel as a second vessel. Two tanks flank the spine that carries the same drone berth. Check the space between the tanks, the sightline to the drone and how the load drains.",
+              "link": [
+                "/asset-diary/argosy/dt-01-tanker/#argosy-dt-tanker-direction",
+                "See the shared docking concept"
+              ]
             },
             {
               "name": "Drives and station keeping",
