@@ -466,19 +466,19 @@
             {
               "name": "Keel · single tanker",
               "status": "In progress",
-              "task": "Keel is the older model. Its long metal tank still takes a shine. Look for signs of service in the fittings and fasteners. Check access to the valves above the drone berth.",
+              "task": "Keel’s exposed valves, repaired locker and ladder are in place. Check how worn fittings catch the light beside the polished tank.",
               "link": [
-                "/asset-diary/argosy/dt-01-tanker/#argosy-dt-tanker-single",
-                "See the single tanker profile"
+                "/asset-diary/argosy/dt-01-tanker/#argosy-dt-tanker-service",
+                "An older tanker in good repair"
               ]
             },
             {
               "name": "Fork · double tanker",
               "status": "In progress",
-              "task": "Fork is the new model. Two polished metal tanks sit side by side on one chassis. Check the space between the tanks and the approach to the shared drone berth.",
+              "task": "Fork carries two polished tanks side by side on one frame. The crosswalk joins their ladders. Check how both tanks feed the shared berth and how a mechanic gets inside.",
               "link": [
-                "/asset-diary/argosy/dt-01-tanker/#argosy-dt-tanker-single",
-                "See the single tanker profile"
+                "/asset-diary/argosy/dt-01-tanker/#argosy-dt-tanker-twin",
+                "Two tanks abreast"
               ]
             },
             {

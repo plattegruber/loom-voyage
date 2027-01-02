@@ -1200,6 +1200,20 @@
         "title": "A fuel trailer above Jupiter",
         "note": "The long tank, narrow chassis and low drive units borrow their proportions from a road tanker. The DT-01 docks underneath the valve bank.",
         "alt": "The single silver tanker above Jupiter, with a teal stripe, a rear ladder and a docking pad beneath the pipes."
+      },
+      {
+        "id": "service",
+        "revision": "G03 v01 · Keel",
+        "title": "An older tanker in good repair",
+        "note": "Keel’s crew can reach the exposed valve bank from the side. A replacement cartridge and a patch on the locker show where they’ve been at work.",
+        "alt": "Single polished silver tank with a ladder on its rounded end and a line of valves above the drone berth."
+      },
+      {
+        "id": "twin",
+        "revision": "G02 v04 · Fork",
+        "title": "Two tanks abreast",
+        "note": "The newer model carries two full-length tanks on a common chassis. A crosswalk connects the ladders above the drive units.",
+        "alt": "Two parallel silver tanker barrels with turquoise stripes, a shared frame and a short bridge between the ladders."
       }
     ]
   }
