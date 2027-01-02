@@ -42,6 +42,16 @@
               "link": ["/asset-diary/drone-thruster/dt-01/#dt-01-flight", "See DT-01 in flight"]
             }
           ]
+        },
+        {
+          "name": "Tanker service",
+          "parts": [
+            {
+              "name": "Fuel receiver",
+              "status": "In progress",
+              "task": "The flight model keeps its original frame. The drone’s fuel connection needs a separate design and close inspection on both tankers. Check how it mounts, how fuel reaches the tanks and what clears the moving jaws."
+            }
+          ]
         }
       ]
     }

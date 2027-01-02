@@ -503,7 +503,7 @@
             {
               "name": "Drone coupling and isolation",
               "status": "In progress",
-              "task": "Seat the short arm straight against the drone’s fuel port. Close both valves and withdraw the arm completely before releasing the drone. The travel and mating surfaces still need a fit test."
+              "task": "The drone locks before the short arm extends. Review the DT-01 receiver separately, then check the joint on Keel and Fork before either tanker passes its flight review. Close both valves and withdraw the arm before release."
             },
             {
               "name": "Feed lines and service lights",
