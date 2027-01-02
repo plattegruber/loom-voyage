@@ -503,8 +503,8 @@
             {
               "name": "Drone coupling and isolation",
               "status": "In progress",
-              "task": "Keel and Fork will use a two-stage dispenser to reach the recessed DT-01 inlet. Test the guide overlap on both tankers. Seat the drone before extending the head, then close both valves and retract fully before release.",
-              "link": ["/asset-diary/drone-thruster/fuel-receiver/#dt-01-receiver-direction", "See the recessed inlet"]
+              "task": "Keel and Fork share a two-stage dispenser for the DT-01. The drone locks before the head travels 1.18 m. Check the guides, contact seal and isolation hardware. Both stages must retract before release.",
+              "link": ["/asset-diary/drone-thruster/fuel-receiver/#dt-01-receiver-blockout", "See the offset yoke"]
             },
             {
               "name": "Feed lines and service lights",

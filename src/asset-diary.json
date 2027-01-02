@@ -1251,6 +1251,13 @@
         "title": "A recessed inlet",
         "note": "The inlet sits close to the X-brace to keep the drone compact. The drawing gives the extra reach to a two-stage dispenser on the tanker. The dimensions await a fit check.",
         "alt": "Side drawing of the blue telescoping dispenser reaching a compact inlet in orange beside the DT-01 frame."
+      },
+      {
+        "id": "blockout",
+        "revision": "G02 v01 B2",
+        "title": "An offset yoke",
+        "note": "Two upper saddles carry the inlet, leaving the centre of the X-brace visible. The tanker reaches it with two sliding sections that each travel 590 mm.",
+        "alt": "Unreal blockout of the recessed DT-01 inlet with its offset supports and a bent feed above the central joint."
       }
     ]
   }
