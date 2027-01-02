@@ -1237,5 +1237,21 @@
         "alt": "Two silver tanks on one chassis with twin teal stripes and wide black Argosy lettering, viewed from above."
       }
     ]
+  },
+  {
+    "id": "dt-01-receiver",
+    "slug": "fuel-receiver",
+    "title": "DT-01 fuel receiver",
+    "entry": "drone-thruster",
+    "subject": "Dockside fuel connection",
+    "approvals": [
+      {
+        "id": "direction",
+        "revision": "G01 v01 B",
+        "title": "A recessed inlet",
+        "note": "The inlet sits close to the X-brace to keep the drone compact. The drawing gives the extra reach to a two-stage dispenser on the tanker. The dimensions await a fit check.",
+        "alt": "Side drawing of the blue telescoping dispenser reaching a compact inlet in orange beside the DT-01 frame."
+      }
+    ]
   }
 ]

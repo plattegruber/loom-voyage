@@ -49,7 +49,8 @@
             {
               "name": "Fuel receiver",
               "status": "In progress",
-              "task": "The flight model keeps its original frame. The drone’s fuel connection needs a separate design and close inspection on both tankers. Check how it mounts, how fuel reaches the tanks and what clears the moving jaws."
+              "task": "The DT-01 will carry a recessed fuel inlet beside the X-brace. Check the feed bend, tool access and jaw clearance. Keel, Fork and Argosy bay H02 must reach the same inlet.",
+              "link": ["/asset-diary/drone-thruster/fuel-receiver/#dt-01-receiver-direction", "See the recessed inlet"]
             }
           ]
         }
